@@ -1,0 +1,7897 @@
+{
+ "module": "editors",
+ "generated_at": "2026-12-14T03:12:42.393Z",
+ "files_scanned": 9,
+ "message_count": 758,
+ "messages": [
+  {
+   "id": "artifactComments.heading",
+   "text": "Comments",
+   "description": null,
+   "files": [
+    "937025.d650609f36.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactHandoff.cancelFileCopy",
+   "text": "Cancel",
+   "description": null,
+   "files": [
+    "937025.d650609f36.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactHandoff.confirmConvertMarkdown",
+   "text": "Convert",
+   "description": null,
+   "files": [
+    "937025.d650609f36.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactHandoff.convertLibraryMarkdownDescription",
+   "text": "After the page is saved, the Markdown file will move to Trash. You can restore it for 30 days.",
+   "description": null,
+   "files": [
+    "937025.d650609f36.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactHandoff.convertMarkdown",
+   "text": "Convert to page",
+   "description": null,
+   "files": [
+    "937025.d650609f36.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactHandoff.convertMarkdownTitle",
+   "text": "Convert {filename} to a page?",
+   "description": null,
+   "files": [
+    "937025.d650609f36.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactHandoff.createFileCopy",
+   "text": "Create Page",
+   "description": null,
+   "files": [
+    "937025.d650609f36.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactHandoff.editDocxAsPageDescription",
+   "text": "ChatGPT will save a copy of the body text and basic formatting. Images and page layout stay in the original file.",
+   "description": null,
+   "files": [
+    "937025.d650609f36.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactHandoff.editFileAsPage",
+   "text": "Edit as Page",
+   "description": null,
+   "files": [
+    "937025.d650609f36.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactHandoff.editFileAsPageError",
+   "text": "Couldn\\u2019t copy this file\\u2019s text to a Page",
+   "description": null,
+   "files": [
+    "937025.d650609f36.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactHandoff.editFileAsPageTitle",
+   "text": "Create a Page from this file?",
+   "description": null,
+   "files": [
+    "937025.d650609f36.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactHandoff.fileCopyTooLarge",
+   "text": "This file is too large to copy to a Page",
+   "description": null,
+   "files": [
+    "937025.d650609f36.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactPreview.elementContextMenu.bringForward",
+   "text": "Bring forward",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactPreview.elementContextMenu.bringToFront",
+   "text": "Bring to front",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactPreview.elementContextMenu.copy",
+   "text": "Copy",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactPreview.elementContextMenu.delete",
+   "text": "Delete",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactPreview.elementContextMenu.duplicate",
+   "text": "Duplicate",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactPreview.elementContextMenu.paste",
+   "text": "Paste",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactPreview.elementContextMenu.pasteUnavailable",
+   "text": "Couldn\\u2019t access the clipboard. Press {shortcut} to paste",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactPreview.elementContextMenu.properties",
+   "text": "Properties\\u2026",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactPreview.elementContextMenu.requestEdits",
+   "text": "Request edits\\u2026",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactPreview.elementContextMenu.sendBackward",
+   "text": "Send backward",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactPreview.elementContextMenu.sendToBack",
+   "text": "Send to back",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactPreview.slideContextMenu.addComment",
+   "text": "Add comment",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactPreview.slideContextMenu.addSection",
+   "text": "Add section",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactPreview.slideContextMenu.addSlideBelow",
+   "text": "Add slide below",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactPreview.slideContextMenu.copyLink",
+   "text": "Copy link to slide",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactPreview.slideContextMenu.delete",
+   "text": "Delete",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactPreview.slideContextMenu.duplicate",
+   "text": "Duplicate",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactPreview.slideContextMenu.formattingOptions",
+   "text": "Formatting options",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactPreview.slideContextMenu.hide",
+   "text": "Hide",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactPreview.slideContextMenu.renameSection",
+   "text": "Rename section",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactPreview.slideContextMenu.show",
+   "text": "Show",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactPreview.spreadsheetContextMenu.disabledReason",
+   "text": "{reason}",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactPreview.spreadsheetContextMenu.label",
+   "text": "{label}",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifacts.presentation.editing.working",
+   "text": "Editing\\u2026",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifacts.presentation.generation.working",
+   "text": "Creating\\u2026",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactViewer.find.label",
+   "text": "Find in file",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js",
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "artifactViewer.find.placeholder",
+   "text": "Find in file\\u2026",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js",
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "artifactViewer.find.sheetLabel",
+   "text": "Find in sheet",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js",
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "artifactViewer.find.sheetPlaceholder",
+   "text": "Find in sheet\\u2026",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js",
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "artifactViewer.present.advance",
+   "text": "Advance slide",
+   "description": null,
+   "files": [
+    "107437.3827a7af20.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactViewer.present.controls",
+   "text": "Slideshow controls",
+   "description": null,
+   "files": [
+    "107437.3827a7af20.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactViewer.present.currentSlide",
+   "text": "Current slide",
+   "description": null,
+   "files": [
+    "107437.3827a7af20.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactViewer.present.endShow",
+   "text": "End show",
+   "description": null,
+   "files": [
+    "107437.3827a7af20.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactViewer.present.enterFullscreen",
+   "text": "Enter fullscreen",
+   "description": null,
+   "files": [
+    "107437.3827a7af20.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactViewer.present.exit",
+   "text": "Exit presentation",
+   "description": null,
+   "files": [
+    "107437.3827a7af20.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactViewer.present.exitFullscreen",
+   "text": "Exit fullscreen",
+   "description": null,
+   "files": [
+    "107437.3827a7af20.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactViewer.present.fullscreenChangeFailed",
+   "text": "Could not change fullscreen",
+   "description": null,
+   "files": [
+    "107437.3827a7af20.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactViewer.present.fullscreenFailed",
+   "text": "Could not enter fullscreen",
+   "description": null,
+   "files": [
+    "107437.3827a7af20.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactViewer.present.goToSlide",
+   "text": "Go to slide {number}: {title}",
+   "description": null,
+   "files": [
+    "107437.3827a7af20.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactViewer.present.mode.presentation",
+   "text": "Present",
+   "description": null,
+   "files": [
+    "107437.3827a7af20.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactViewer.present.mode.presentationDescription",
+   "text": "One view for your audience, without notes",
+   "description": null,
+   "files": [
+    "107437.3827a7af20.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactViewer.present.mode.withNotes",
+   "text": "Present with notes",
+   "description": null,
+   "files": [
+    "107437.3827a7af20.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactViewer.present.mode.withNotesDescription",
+   "text": "One view for sharing, another for your notes",
+   "description": null,
+   "files": [
+    "107437.3827a7af20.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactViewer.present.navigation",
+   "text": "Slide navigation",
+   "description": null,
+   "files": [
+    "107437.3827a7af20.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactViewer.present.next",
+   "text": "Next slide",
+   "description": null,
+   "files": [
+    "107437.3827a7af20.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactViewer.present.noNotes",
+   "text": "No speaker notes for this slide",
+   "description": null,
+   "files": [
+    "107437.3827a7af20.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactViewer.present.popupBlocked",
+   "text": "Allow pop-up windows to use presenter view",
+   "description": null,
+   "files": [
+    "107437.3827a7af20.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactViewer.present.position",
+   "text": "{current} of {total}",
+   "description": null,
+   "files": [
+    "107437.3827a7af20.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactViewer.present.presenterView",
+   "text": "Presenter view",
+   "description": null,
+   "files": [
+    "107437.3827a7af20.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactViewer.present.previous",
+   "text": "Previous slide",
+   "description": null,
+   "files": [
+    "107437.3827a7af20.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactViewer.present.slideFailed",
+   "text": "Could not display this slide",
+   "description": null,
+   "files": [
+    "107437.3827a7af20.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactViewer.present.slidePreviews",
+   "text": "Slide previews",
+   "description": null,
+   "files": [
+    "107437.3827a7af20.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactViewer.present.slideshow",
+   "text": "Slideshow",
+   "description": null,
+   "files": [
+    "107437.3827a7af20.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactViewer.present.slideshowWindow",
+   "text": "Slideshow",
+   "description": null,
+   "files": [
+    "107437.3827a7af20.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "artifactViewer.present.speakerNotes",
+   "text": "Speaker notes",
+   "description": null,
+   "files": [
+    "107437.3827a7af20.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgpt.appBlock.executionPolicy.disabled",
+   "text": "Code execution is disabled for this workspace",
+   "description": null,
+   "files": [
+    "937025.d650609f36.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgpt.appBlock.executionPolicy.error",
+   "text": "Unable to load workspace settings",
+   "description": null,
+   "files": [
+    "937025.d650609f36.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgpt.appBlock.executionPolicy.loading",
+   "text": "Loading app",
+   "description": null,
+   "files": [
+    "937025.d650609f36.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgpt.threadFindBar.chatFilter",
+   "text": "Search chat",
+   "description": null,
+   "files": [
+    "881428.3d2af42c4d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgpt.threadFindBar.invalidRegex",
+   "text": "Invalid regular expression",
+   "description": null,
+   "files": [
+    "881428.3d2af42c4d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgpt.threadFindBar.label",
+   "text": "Find in chat",
+   "description": null,
+   "files": [
+    "881428.3d2af42c4d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgpt.threadFindBar.placeholder",
+   "text": "Search chat\\u2026",
+   "description": null,
+   "files": [
+    "881428.3d2af42c4d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgpt.threadFindBar.regexTimeout",
+   "text": "Pattern took too long",
+   "description": null,
+   "files": [
+    "881428.3d2af42c4d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgpt.threadFindBar.regexUnavailable",
+   "text": "Regex search unavailable",
+   "description": null,
+   "files": [
+    "881428.3d2af42c4d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptFilePreview.fileInfo.byAuthor",
+   "text": "by {author}",
+   "description": null,
+   "files": [
+    "270393.fe9c827fb0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptFilePreview.fileInfo.chatgpt",
+   "text": "ChatGPT",
+   "description": null,
+   "files": [
+    "270393.fe9c827fb0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptFilePreview.fileInfo.close",
+   "text": "Close file info",
+   "description": null,
+   "files": [
+    "270393.fe9c827fb0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptFilePreview.fileInfo.collaborator",
+   "text": "a collaborator",
+   "description": null,
+   "files": [
+    "270393.fe9c827fb0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptFilePreview.fileInfo.created",
+   "text": "Created",
+   "description": null,
+   "files": [
+    "270393.fe9c827fb0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptFilePreview.fileInfo.editor",
+   "text": "Editor",
+   "description": null,
+   "files": [
+    "270393.fe9c827fb0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptFilePreview.fileInfo.loadFailed",
+   "text": "Couldn\\u2019t load file info",
+   "description": null,
+   "files": [
+    "270393.fe9c827fb0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptFilePreview.fileInfo.loading",
+   "text": "Loading file info\\u2026",
+   "description": null,
+   "files": [
+    "270393.fe9c827fb0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptFilePreview.fileInfo.owner",
+   "text": "Owner",
+   "description": null,
+   "files": [
+    "270393.fe9c827fb0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptFilePreview.fileInfo.relatedChats",
+   "text": "Related chats",
+   "description": null,
+   "files": [
+    "270393.fe9c827fb0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptFilePreview.fileInfo.retry",
+   "text": "Retry",
+   "description": null,
+   "files": [
+    "270393.fe9c827fb0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptFilePreview.fileInfo.size",
+   "text": "Size",
+   "description": null,
+   "files": [
+    "270393.fe9c827fb0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptFilePreview.fileInfo.title",
+   "text": "File info",
+   "description": null,
+   "files": [
+    "270393.fe9c827fb0.js",
+    "937025.d650609f36.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "chatgptFilePreview.fileInfo.type",
+   "text": "Type",
+   "description": null,
+   "files": [
+    "270393.fe9c827fb0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptFilePreview.fileInfo.type.excelSpreadsheet",
+   "text": "Excel spreadsheet",
+   "description": null,
+   "files": [
+    "270393.fe9c827fb0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptFilePreview.fileInfo.type.generic",
+   "text": "{category, select, file {File} text {Text} code {Code} audio {Audio} video {Video} image {Image} spreadsheet {Spreadsheet} presentation {Presentation} other {File}}",
+   "description": null,
+   "files": [
+    "270393.fe9c827fb0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptFilePreview.fileInfo.type.googleDocs",
+   "text": "Google Docs",
+   "description": null,
+   "files": [
+    "270393.fe9c827fb0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptFilePreview.fileInfo.type.googleSheets",
+   "text": "Google Sheets",
+   "description": null,
+   "files": [
+    "270393.fe9c827fb0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptFilePreview.fileInfo.type.googleSlides",
+   "text": "Google Slides",
+   "description": null,
+   "files": [
+    "270393.fe9c827fb0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptFilePreview.fileInfo.type.powerPoint",
+   "text": "PowerPoint",
+   "description": null,
+   "files": [
+    "270393.fe9c827fb0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptFilePreview.fileInfo.type.wordDocument",
+   "text": "Word document",
+   "description": null,
+   "files": [
+    "270393.fe9c827fb0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptFilePreview.fileInfo.untitledChat",
+   "text": "Untitled chat",
+   "description": null,
+   "files": [
+    "270393.fe9c827fb0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptFilePreview.fileInfo.updated",
+   "text": "Updated",
+   "description": null,
+   "files": [
+    "270393.fe9c827fb0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptFilePreview.fileInfo.viewer",
+   "text": "Viewer",
+   "description": null,
+   "files": [
+    "270393.fe9c827fb0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptFilePreview.fileInfo.you",
+   "text": "you",
+   "description": null,
+   "files": [
+    "270393.fe9c827fb0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptFilePreview.fileInfo.yourAccess",
+   "text": "Your access",
+   "description": null,
+   "files": [
+    "270393.fe9c827fb0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptFilePreview.versionHistory.chatgpt",
+   "text": "ChatGPT",
+   "description": null,
+   "files": [
+    "937025.d650609f36.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptFilePreview.versionHistory.close",
+   "text": "Close version history",
+   "description": null,
+   "files": [
+    "937025.d650609f36.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptFilePreview.versionHistory.collaborator",
+   "text": "Collaborator",
+   "description": null,
+   "files": [
+    "937025.d650609f36.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptFilePreview.versionHistory.currentVersion",
+   "text": "Current version",
+   "description": null,
+   "files": [
+    "937025.d650609f36.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptFilePreview.versionHistory.empty",
+   "text": "No saved versions",
+   "description": null,
+   "files": [
+    "937025.d650609f36.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptFilePreview.versionHistory.loadFailed",
+   "text": "Couldn\\u2019t load version history",
+   "description": null,
+   "files": [
+    "937025.d650609f36.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptFilePreview.versionHistory.loading",
+   "text": "Loading version history\\u2026",
+   "description": null,
+   "files": [
+    "937025.d650609f36.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptFilePreview.versionHistory.loadingPreview",
+   "text": "Loading file version\\u2026",
+   "description": null,
+   "files": [
+    "937025.d650609f36.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptFilePreview.versionHistory.previewFailed",
+   "text": "Couldn\\u2019t load this version",
+   "description": null,
+   "files": [
+    "937025.d650609f36.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptFilePreview.versionHistory.restoreFailed",
+   "text": "The file changed or this version couldn\\u2019t be restored. Try again",
+   "description": null,
+   "files": [
+    "937025.d650609f36.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptFilePreview.versionHistory.retry",
+   "text": "Retry",
+   "description": null,
+   "files": [
+    "937025.d650609f36.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptFilePreview.versionHistory.retryPreview",
+   "text": "Retry",
+   "description": null,
+   "files": [
+    "937025.d650609f36.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptFilePreview.versionHistory.showMore",
+   "text": "Show more",
+   "description": null,
+   "files": [
+    "937025.d650609f36.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptFilePreview.versionHistory.title",
+   "text": "Version history",
+   "description": null,
+   "files": [
+    "937025.d650609f36.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptFilePreview.versionHistory.today",
+   "text": "Today",
+   "description": null,
+   "files": [
+    "937025.d650609f36.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptFilePreview.versionHistory.version",
+   "text": "Version {version}",
+   "description": null,
+   "files": [
+    "937025.d650609f36.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptFilePreview.versionHistory.versionKind",
+   "text": "{action, select, create {Created} restore {Restored} other {Edited}}",
+   "description": null,
+   "files": [
+    "937025.d650609f36.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptFilePreview.versionHistory.yesterday",
+   "text": "Yesterday",
+   "description": null,
+   "files": [
+    "937025.d650609f36.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptTextDocumentPreview.cloudEnvironmentUnavailable",
+   "text": "Cloud environment unavailable. Open this file again when your chat is ready",
+   "description": null,
+   "files": [
+    "937025.d650609f36.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptTextDocumentPreview.downloadFailed",
+   "text": "Couldn\\u2019t download this file",
+   "description": null,
+   "files": [
+    "937025.d650609f36.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptTextDocumentPreview.readFailed",
+   "text": "Couldn\\u2019t load this file",
+   "description": null,
+   "files": [
+    "937025.d650609f36.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptTextDocumentPreview.retry",
+   "text": "Retry",
+   "description": null,
+   "files": [
+    "937025.d650609f36.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.artifacts.presentation.copyEmailAddress",
+   "text": "Copy email address",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.artifacts.presentation.copyLink",
+   "text": "Copy link",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.artifacts.presentation.editLink",
+   "text": "Edit link",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.artifacts.presentation.editLinkPreview",
+   "text": "Edit",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.link.urlField",
+   "text": "URL",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.link.urlInput",
+   "text": "Link URL",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.link.urlPlaceholder",
+   "text": "Paste a link\\u2026",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.pageFindBar.label",
+   "text": "Find in Page",
+   "description": null,
+   "files": [
+    "881428.3d2af42c4d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.pageFindBar.placeholder",
+   "text": "Find in Page\\u2026",
+   "description": null,
+   "files": [
+    "881428.3d2af42c4d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.threadFindBar.browserFilter",
+   "text": "Search browser page",
+   "description": null,
+   "files": [
+    "881428.3d2af42c4d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.threadFindBar.chatFilter",
+   "text": "Search chat",
+   "description": null,
+   "files": [
+    "881428.3d2af42c4d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.threadFindBar.close",
+   "text": "Close find",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js",
+    "879792.e6235dcd17.js",
+    "881428.3d2af42c4d.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "codex.threadFindBar.diffFilter",
+   "text": "Search diffs",
+   "description": null,
+   "files": [
+    "881428.3d2af42c4d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.threadFindBar.fileFilter",
+   "text": "Search file",
+   "description": null,
+   "files": [
+    "881428.3d2af42c4d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.threadFindBar.label",
+   "text": "Find in chat",
+   "description": null,
+   "files": [
+    "881428.3d2af42c4d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.threadFindBar.label.browser",
+   "text": "Find in page",
+   "description": null,
+   "files": [
+    "881428.3d2af42c4d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.threadFindBar.label.diff",
+   "text": "Find in diff",
+   "description": null,
+   "files": [
+    "881428.3d2af42c4d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.threadFindBar.nextResult",
+   "text": "Next result",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js",
+    "879792.e6235dcd17.js",
+    "881428.3d2af42c4d.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "codex.threadFindBar.noResults",
+   "text": "0 results",
+   "description": null,
+   "files": [
+    "881428.3d2af42c4d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.threadFindBar.placeholder",
+   "text": "Search chat\\u2026",
+   "description": null,
+   "files": [
+    "881428.3d2af42c4d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.threadFindBar.placeholder.browser",
+   "text": "Find in page\\u2026",
+   "description": null,
+   "files": [
+    "881428.3d2af42c4d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.threadFindBar.placeholder.review",
+   "text": "Search diff\\u2026",
+   "description": null,
+   "files": [
+    "881428.3d2af42c4d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.threadFindBar.previousResult",
+   "text": "Previous result",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js",
+    "879792.e6235dcd17.js",
+    "881428.3d2af42c4d.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "codex.threadFindBar.results",
+   "text": "{active} / {matches} results",
+   "description": "Find-in-thread label showing the active match index",
+   "files": [
+    "622962.39ae311159.js",
+    "879792.e6235dcd17.js",
+    "881428.3d2af42c4d.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "codex.threadFindBar.results.capped",
+   "text": "{active} / {matches}+ results",
+   "description": "Find-in-thread label showing the active match index when matches are capped",
+   "files": [
+    "881428.3d2af42c4d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.threadFindBar.unavailable",
+   "text": "Couldn\\u2019t search this page",
+   "description": null,
+   "files": [
+    "881428.3d2af42c4d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.visualization.loading",
+   "text": "Loading visualization",
+   "description": null,
+   "files": [
+    "107437.3827a7af20.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "hostedFile.environmentPaused",
+   "text": "This cloud environment is paused",
+   "description": null,
+   "files": [
+    "937025.d650609f36.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "hostedFile.reconnect",
+   "text": "Reconnect",
+   "description": null,
+   "files": [
+    "937025.d650609f36.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "hostedFile.reconnectFailed",
+   "text": "Couldn\\u2019t reconnect to the cloud environment",
+   "description": null,
+   "files": [
+    "937025.d650609f36.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "hostedFile.reconnecting",
+   "text": "Reconnecting\\u2026",
+   "description": null,
+   "files": [
+    "937025.d650609f36.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "libraryHtmlPreview.downloadHtml",
+   "text": "Download HTML",
+   "description": null,
+   "files": [
+    "937025.d650609f36.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "libraryHtmlPreview.printInBrowser",
+   "text": "To print or save a PDF, download this file and open it in your browser",
+   "description": null,
+   "files": [
+    "937025.d650609f36.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "markdown.metadata.showLess",
+   "text": "Show less",
+   "description": null,
+   "files": [
+    "937025.d650609f36.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "markdown.metadata.showMore",
+   "text": "Show more",
+   "description": null,
+   "files": [
+    "937025.d650609f36.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "markdown.metadata.title",
+   "text": "Metadata",
+   "description": null,
+   "files": [
+    "937025.d650609f36.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "markdown.video.actionFailed",
+   "text": "Could not complete this video action. Try again",
+   "description": null,
+   "files": [
+    "596154.a199bdb59d.js",
+    "759492.673a1d8c14.js",
+    "881428.3d2af42c4d.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "markdown.video.copyLink",
+   "text": "Copy link",
+   "description": null,
+   "files": [
+    "596154.a199bdb59d.js",
+    "759492.673a1d8c14.js",
+    "881428.3d2af42c4d.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "markdown.video.exitFullscreen",
+   "text": "Exit fullscreen",
+   "description": null,
+   "files": [
+    "596154.a199bdb59d.js",
+    "759492.673a1d8c14.js",
+    "881428.3d2af42c4d.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "markdown.video.expand",
+   "text": "Expand video",
+   "description": null,
+   "files": [
+    "596154.a199bdb59d.js",
+    "759492.673a1d8c14.js",
+    "881428.3d2af42c4d.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "markdown.video.fullscreen",
+   "text": "Fullscreen",
+   "description": null,
+   "files": [
+    "596154.a199bdb59d.js",
+    "759492.673a1d8c14.js",
+    "881428.3d2af42c4d.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "markdown.video.linkCopied",
+   "text": "Link copied",
+   "description": null,
+   "files": [
+    "596154.a199bdb59d.js",
+    "759492.673a1d8c14.js",
+    "881428.3d2af42c4d.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "markdown.video.mute",
+   "text": "Mute video",
+   "description": null,
+   "files": [
+    "596154.a199bdb59d.js",
+    "759492.673a1d8c14.js",
+    "881428.3d2af42c4d.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "markdown.video.options",
+   "text": "Video options",
+   "description": null,
+   "files": [
+    "596154.a199bdb59d.js",
+    "759492.673a1d8c14.js",
+    "881428.3d2af42c4d.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "markdown.video.pause",
+   "text": "Pause video",
+   "description": null,
+   "files": [
+    "596154.a199bdb59d.js",
+    "759492.673a1d8c14.js",
+    "881428.3d2af42c4d.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "markdown.video.pictureInPicture",
+   "text": "Picture in picture",
+   "description": null,
+   "files": [
+    "596154.a199bdb59d.js",
+    "759492.673a1d8c14.js",
+    "881428.3d2af42c4d.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "markdown.video.pipUnavailable",
+   "text": "Picture in picture is unavailable for this video",
+   "description": null,
+   "files": [
+    "596154.a199bdb59d.js",
+    "759492.673a1d8c14.js",
+    "881428.3d2af42c4d.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "markdown.video.play",
+   "text": "Play video",
+   "description": null,
+   "files": [
+    "596154.a199bdb59d.js",
+    "759492.673a1d8c14.js",
+    "881428.3d2af42c4d.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "markdown.video.progress",
+   "text": "{currentTime} / {duration}",
+   "description": null,
+   "files": [
+    "596154.a199bdb59d.js",
+    "759492.673a1d8c14.js",
+    "881428.3d2af42c4d.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "markdown.video.saveCopy",
+   "text": "Save video as\\u2026",
+   "description": null,
+   "files": [
+    "596154.a199bdb59d.js",
+    "759492.673a1d8c14.js",
+    "881428.3d2af42c4d.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "markdown.video.seek",
+   "text": "Seek in video",
+   "description": null,
+   "files": [
+    "596154.a199bdb59d.js",
+    "759492.673a1d8c14.js",
+    "881428.3d2af42c4d.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "markdown.video.speed",
+   "text": "Playback speed",
+   "description": null,
+   "files": [
+    "596154.a199bdb59d.js",
+    "759492.673a1d8c14.js",
+    "881428.3d2af42c4d.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "markdown.video.speedValue",
+   "text": "{rate, number}\\xd7",
+   "description": null,
+   "files": [
+    "596154.a199bdb59d.js",
+    "759492.673a1d8c14.js",
+    "881428.3d2af42c4d.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "markdown.video.volume",
+   "text": "Video volume",
+   "description": null,
+   "files": [
+    "596154.a199bdb59d.js",
+    "759492.673a1d8c14.js",
+    "881428.3d2af42c4d.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "pages.presentation.cursorAgentName",
+   "text": "ChatGPT",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "pages.sheetImport.cancel",
+   "text": "Cancel",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "pages.sheetImport.choose",
+   "text": "Choose a file or drop it here",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "pages.sheetImport.confirm",
+   "text": "Import",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "pages.sheetImport.delimitedLimit",
+   "text": "This table is too large. Upload an Excel copy or try a smaller file.",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "pages.sheetImport.description",
+   "text": "A copy will open as a new sheet",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "pages.sheetImport.download",
+   "text": "Download Excel copy",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "pages.sheetImport.downloadError",
+   "text": "Couldn\\u2019t open this link. Try uploading an Excel copy instead.",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "pages.sheetImport.downloadHint",
+   "text": "Download an Excel copy from Google Sheets, then drop it here to import it",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "pages.sheetImport.failed",
+   "text": "Couldn\\u2019t import this spreadsheet. Check the file and try again.",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "pages.sheetImport.fileError",
+   "text": "Choose one Excel (.xlsx), CSV or TSV file",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "pages.sheetImport.formats",
+   "text": "Excel (.xlsx), CSV or TSV",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "pages.sheetImport.hint",
+   "text": "Use a public link or upload an Excel copy of a private sheet",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "pages.sheetImport.link",
+   "text": "Paste a Google Sheets link",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "pages.sheetImport.linkError",
+   "text": "Paste a Google Sheets link that starts with https://docs.google.com/spreadsheets/",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "pages.sheetImport.open",
+   "text": "Import",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "pages.sheetImport.or",
+   "text": "or",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "pages.sheetImport.remove",
+   "text": "Remove file",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "pages.sheetImport.replace",
+   "text": "Choose another file",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "pages.sheetImport.retry",
+   "text": "Retry",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "pages.sheetImport.saveError",
+   "text": "Couldn\\u2019t confirm the sheet was saved. Retry to check again.",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "pages.sheetImport.title",
+   "text": "Import spreadsheet",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "pages.sheetImport.tooLarge",
+   "text": "This spreadsheet is too large to import. Try a smaller file.",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.addGradientStop",
+   "text": "Add color stop",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.alignObjects",
+   "text": "Align objects",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.allBorders",
+   "text": "All borders",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.axisLabels",
+   "text": "Axis labels",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.backgroundColor",
+   "text": "Background color",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.border",
+   "text": "Border",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.borderColor",
+   "text": "Border color",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.borderColorLabel",
+   "text": "Color",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.borderDashDot",
+   "text": "Dash-dot",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.borderDashDotDot",
+   "text": "Dash-dot-dot",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.borderDashed",
+   "text": "Dashed",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.borderDotted",
+   "text": "Dotted",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.borderNone",
+   "text": "No border",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.borderSolid",
+   "text": "Solid",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.borderStyle",
+   "text": "Border style",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.borderWeight",
+   "text": "Weight",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.bullets",
+   "text": "Bulleted list",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.canvasCrop",
+   "text": "Crop image",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.cellBorders",
+   "text": "Cell borders",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.chartBackground",
+   "text": "Background",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.chartColors",
+   "text": "Chart colors",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.chartOptions",
+   "text": "Chart options",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.chartType",
+   "text": "Chart type",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.chartTypeName",
+   "text": "{type, select, line {Line} pie {Pie} bar {Bar} doughnut {Doughnut} scatter {Scatter} bubble {Bubble} radar {Radar} treemap {Treemap} sunburst {Sunburst} map {Map} waterfall {Waterfall} line3D {3D line} pie3D {3D pie} area3D {3D area} bar3D {3D bar} funnel {Funnel} histogram {Histogram} boxWhisker {Box and whisker} stock {Stock} surface3D {3D surface} ofPie {Pie of pie} surface {Surface} pareto {Pareto} combo {Combination} other {Area}}",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.chooseTheme",
+   "text": "Choose presentation theme",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.close",
+   "text": "Close editing panel",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.color",
+   "text": "Color",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.colorFill",
+   "text": "Color fill",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.columnBorders",
+   "text": "Column borders",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.corners",
+   "text": "Corners",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.cropBottom",
+   "text": "Crop bottom",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.cropBottomLeft",
+   "text": "Crop bottom left",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.cropBottomRight",
+   "text": "Crop bottom right",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.cropImageAction",
+   "text": "Crop",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.cropImageUnavailable",
+   "text": "Image is not ready to crop. Try again.",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.cropLeft",
+   "text": "Crop left",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.cropRight",
+   "text": "Crop right",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.cropTop",
+   "text": "Crop top",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.cropTopLeft",
+   "text": "Crop top left",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.cropTopRight",
+   "text": "Crop top right",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.dimensions",
+   "text": "Dimensions",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.distributeHorizontally",
+   "text": "Distribute horizontally",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.distributeVertically",
+   "text": "Distribute vertically",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.edit",
+   "text": "More formatting options",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.fill",
+   "text": "Background",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.fillColor",
+   "text": "Fill color",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.fillGradientLabel",
+   "text": "Gradient",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.fillImageLabel",
+   "text": "Image",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.fillNoneLabel",
+   "text": "None",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.fillOpacity",
+   "text": "Fill opacity",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.finishCropOutside",
+   "text": "Finish cropping",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.generateFillRequest",
+   "text": "Generate an image for this background: ",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.generateImage",
+   "text": "Generate image",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.generateImageRequest",
+   "text": "Generate a replacement image: ",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.gradientAngle",
+   "text": "Angle",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.gradientColorNumber",
+   "text": "Color {number}",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.gradientColorOpacity",
+   "text": "Opacity for color {number}",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.gradientColors",
+   "text": "Colors",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.gradientFill",
+   "text": "Gradient fill",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.gradientLinear",
+   "text": "Linear",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.gradientRadial",
+   "text": "Radial",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.gradientStop",
+   "text": "Color stop {number}",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.gradientStopOpacity",
+   "text": "Opacity",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.gradientType",
+   "text": "Gradient type",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.gradientTypeLabel",
+   "text": "Type",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.gridLines",
+   "text": "Grid lines",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.headerColumn",
+   "text": "Header column",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.headerRow",
+   "text": "Header row",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.heightPrefix",
+   "text": "H",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.imageCropMode",
+   "text": "Crop",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.imageFill",
+   "text": "Image fill",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.imageFillMenu",
+   "text": "Fill",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.imageFillMode",
+   "text": "Fill",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.imageFit",
+   "text": "Fit",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.imageFramingMode",
+   "text": "Image sizing",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.imageHeight",
+   "text": "Height",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.imagePreviewFailed",
+   "text": "Image preview unavailable",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.imageUploadFailed",
+   "text": "This image could not be uploaded. Try again.",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.imageWidth",
+   "text": "Width",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.innerBorders",
+   "text": "Inner borders",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.insert.animation",
+   "text": "Animation",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.insert.animationPreview",
+   "text": "Use animations to visualize complex ideas",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.insert.area",
+   "text": "Area",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.insert.bar",
+   "text": "Bar",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.insert.chart",
+   "text": "Chart",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.insert.customVisualization",
+   "text": "Custom visualization",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.insert.funnel",
+   "text": "Funnel",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.insert.game",
+   "text": "Game",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.insert.gamePreview",
+   "text": "Build a playable interactive game",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.insert.histogram",
+   "text": "Histogram",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.insert.imageError",
+   "text": "Couldn\\u2019t load image. Try another file.",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.insert.interactiveChart",
+   "text": "Interactive chart",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.insert.interactiveChartPreview",
+   "text": "Explore patterns in data",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.insert.lineChart",
+   "text": "Line",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.insert.pie",
+   "text": "Pie",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.insert.scatter",
+   "text": "Scatter",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.insert.shapes",
+   "text": "Shapes",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.insert.table",
+   "text": "Table",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.insert.treemap",
+   "text": "Treemap",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.insert.waterfall",
+   "text": "Waterfall",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.itemCount",
+   "text": "{count} items",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.layout",
+   "text": "Layout",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.legend",
+   "text": "Legend",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.lineSpacingPoints",
+   "text": "Line spacing (pt)",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.linkChanged",
+   "text": "Couldn\\u2019t update this link. Select it again and retry",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.list",
+   "text": "List",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.lockAspectRatio",
+   "text": "Lock aspect ratio",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.mixed",
+   "text": "Mixed",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js",
+    "622962.39ae311159.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "presentationEditor.moveCrop",
+   "text": "Move crop area",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.noBorders",
+   "text": "No borders",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.noFill",
+   "text": "No fill",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.noList",
+   "text": "No list",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.numbered",
+   "text": "Numbered list",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.objectBottom",
+   "text": "Align objects bottom",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.objectCenter",
+   "text": "Align objects horizontally",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.objectLeft",
+   "text": "Align objects left",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.objectMiddle",
+   "text": "Align objects vertically",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.objectRight",
+   "text": "Align objects right",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.objectTop",
+   "text": "Align objects top",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.opacity",
+   "text": "Opacity",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.replaceImage",
+   "text": "Replace image",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.requestInput",
+   "text": "Describe your changes",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.requestPlaceholder",
+   "text": "Describe your changes\\u2026",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.rowBorders",
+   "text": "Row borders",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.selectionTitle",
+   "text": "{kind, select, slide {Slide {number}} text {Text} chart {Chart} table {Table} image {Image} other {Shape}}",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.selectShapeText",
+   "text": "Select text",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.seriesColor",
+   "text": "Color {number}",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.shadow",
+   "text": "Shadow",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.shadowAngle",
+   "text": "Angle",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.shadowBlur",
+   "text": "Blur",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.shadowColor",
+   "text": "Shadow color",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.shadowColorLabel",
+   "text": "Color",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.shadowCustom",
+   "text": "Custom",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.shadowDistance",
+   "text": "Distance",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.shadowHeavy",
+   "text": "Heavy",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.shadowLight",
+   "text": "Light",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.shadowMedium",
+   "text": "Medium",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.shadowOpacity",
+   "text": "Opacity",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.shadowSize",
+   "text": "Size",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.shadowStrong",
+   "text": "Strong",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.shadowStyle",
+   "text": "Shadow style",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.submitChanges",
+   "text": "Submit requested changes",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.tableFill",
+   "text": "Fill",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.tableOptions",
+   "text": "Table options",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.textAlignment",
+   "text": "Text alignment",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.textColor",
+   "text": "Text color",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.textOpacity",
+   "text": "Text opacity",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.theme",
+   "text": "Presentation theme",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.theme.berry",
+   "text": "Berry",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.theme.coral",
+   "text": "Coral",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.theme.midnight",
+   "text": "Midnight Sky",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.theme.moss",
+   "text": "Moss",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.theme.slate",
+   "text": "Slate",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.theme.sunset",
+   "text": "Sunset",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.toggleBorder",
+   "text": "Toggle border",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.toggleCorners",
+   "text": "Toggle corners",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.toggleShadow",
+   "text": "Toggle shadow",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.typography",
+   "text": "Typography",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.unlockAspectRatio",
+   "text": "Unlock aspect ratio",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.uploadImage",
+   "text": "Upload from computer",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.visualization.budget.bills",
+   "text": "Bills",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.visualization.budget.deliveries",
+   "text": "Deliveries",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.visualization.budget.food",
+   "text": "Food",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.visualization.budget.home",
+   "text": "Home",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.visualization.budget.shopping",
+   "text": "Shopping",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.visualization.budget.title",
+   "text": "Budget",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.visualization.budget.travel",
+   "text": "Travel",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.visualization.budget.work",
+   "text": "Work",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.visualizeTitle",
+   "text": "Visualize",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationEditor.widthPrefix",
+   "text": "W",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationPanel.pastingSlide",
+   "text": "Pasting slide\\u2026",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationPanel.zoomFit",
+   "text": "Fit",
+   "description": null,
+   "files": [
+    "622962.39ae311159.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "presentationWidget.generationPlaceholder",
+   "text": "Content generation placeholder",
+   "description": null,
+   "files": [
+    "107437.3827a7af20.js",
+    "622962.39ae311159.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "presentationWidget.title",
+   "text": "Interactive widget",
+   "description": null,
+   "files": [
+    "107437.3827a7af20.js",
+    "622962.39ae311159.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "settings.hotkeySetter.microphoneKey",
+   "text": "Microphone key",
+   "description": null,
+   "files": [
+    "107437.3827a7af20.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.accounting",
+   "text": "Accounting",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.alignBottom",
+   "text": "Align bottom",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.alignCenter",
+   "text": "Align center",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.alignLeft",
+   "text": "Align left",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.alignment",
+   "text": "Alignment",
+   "description": "Align or wrap text in spreadsheet cells",
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.alignmentCommand",
+   "text": "Alignment and wrapping",
+   "description": "Menu search command for aligning and wrapping text in spreadsheet cells",
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.alignMiddle",
+   "text": "Align middle",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.alignRight",
+   "text": "Align right",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.alignTop",
+   "text": "Align top",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.alternatingColors",
+   "text": "Alternating colors",
+   "description": "Unavailable action for alternating background colors in a spreadsheet range",
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.back",
+   "text": "Back to formatting",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.background",
+   "text": "Background",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.backgroundControl",
+   "text": "Background color",
+   "description": "Choose selected spreadsheet cell background color",
+   "files": [
+    "529162.01c19d35b6.js",
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "spreadsheetEditor.bold",
+   "text": "Bold",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.border",
+   "text": "Border",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.borderAll",
+   "text": "All borders",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.borderBottom",
+   "text": "Bottom border",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.borderColorControl",
+   "text": "Border color",
+   "description": "Select spreadsheet cell border color",
+   "files": [
+    "529162.01c19d35b6.js",
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "spreadsheetEditor.borderColorLabel",
+   "text": "Color",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.borderHorizontal",
+   "text": "Inner horizontal borders",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.borderInside",
+   "text": "Inner borders",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.borderLeft",
+   "text": "Left border",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.borderNone",
+   "text": "No borders",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.borderOptions",
+   "text": "Border options",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.borderOutside",
+   "text": "Outside borders",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.borderRight",
+   "text": "Right border",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.bordersCommand",
+   "text": "Borders",
+   "description": "Menu search command to draw or remove cell borders in a spreadsheet",
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.borderStyle",
+   "text": "Border style",
+   "description": "Choose the line style to use when drawing borders around spreadsheet cells",
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.borderStyleName",
+   "text": "{style, select, thin {Thin} medium {Medium} thick {Thick} dashed {Dashed} dotted {Dotted} other {Double}}",
+   "description": "Name of a spreadsheet cell border line style",
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.borderTop",
+   "text": "Top border",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.borderVertical",
+   "text": "Inner vertical borders",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.cellBorders",
+   "text": "Cell borders",
+   "description": "Choose which spreadsheet cell borders to draw",
+   "files": [
+    "529162.01c19d35b6.js",
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "spreadsheetEditor.chart.automatic",
+   "text": "Automatic",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.chart.axisLabels",
+   "text": "Axis labels",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.chart.binCount",
+   "text": "Fixed count",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.chart.bins",
+   "text": "Bins",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.chart.binWidth",
+   "text": "Fixed width",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.chart.colorNumber",
+   "text": "Color {number}",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.chart.colors",
+   "text": "Chart colors",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.chart.dataLabels",
+   "text": "Data labels",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.chart.doughnut",
+   "text": "Doughnut",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.chart.fixed",
+   "text": "Fixed",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.chart.gridLines",
+   "text": "Grid lines",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.chart.horizontal",
+   "text": "Horizontal",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.chart.legend",
+   "text": "Legend",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.chart.none",
+   "text": "None",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.chart.options",
+   "text": "Chart options",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.chart.orientation",
+   "text": "Orientation",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.chart.percentStacked",
+   "text": "100% stacked",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.chart.pieStyle",
+   "text": "Pie",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.chart.pointSize",
+   "text": "Point size",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.chart.stacked",
+   "text": "Stacked",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.chart.stacking",
+   "text": "Stacking",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.chart.style",
+   "text": "Style",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.chart.title",
+   "text": "Title",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.chart.type",
+   "text": "Chart type",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.chart.unavailable",
+   "text": "This chart setting is not available yet",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.chart.vertical",
+   "text": "Vertical",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.chartType",
+   "text": "Chart type",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.chartTypeLabel",
+   "text": "{type, select, bar {Bar chart} line {Line chart} pie {Pie chart} area {Area} scatter {Scatter} histogram {Histogram} waterfall {Waterfall} funnel {Funnel} treemap {Treemap} other {Chart}}",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.chooseImage",
+   "text": "Choose image",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.clip",
+   "text": "Clip",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.clipComingSoon",
+   "text": "Clip \\xb7 Coming soon",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.close",
+   "text": "Close editing panel",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.comment",
+   "text": "Add comment",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js",
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "spreadsheetEditor.conditional.applied",
+   "text": "Rule applied",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.conditional.apply",
+   "text": "Apply",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.conditional.beginsWith",
+   "text": "Text starts with",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.conditional.between",
+   "text": "Is between",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.conditional.bold",
+   "text": "Bold",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.conditional.cellColor",
+   "text": "Cell color",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.conditional.containsBlanks",
+   "text": "Is empty",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.conditional.containsText",
+   "text": "Text contains",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.conditional.createAnother",
+   "text": "Create another rule",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.conditional.endsWith",
+   "text": "Text ends with",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.conditional.equal",
+   "text": "Is equal to",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.conditional.formatCellsIf",
+   "text": "Format cells if",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.conditional.greaterThan",
+   "text": "Greater than",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.conditional.greaterThanOrEqual",
+   "text": "Greater than or equal to",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.conditional.italic",
+   "text": "Italic",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.conditional.lessThan",
+   "text": "Less than",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.conditional.lessThanOrEqual",
+   "text": "Less than or equal to",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.conditional.notBetween",
+   "text": "Is not between",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.conditional.notContainsBlanks",
+   "text": "Is not empty",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.conditional.notContainsText",
+   "text": "Text does not contain",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.conditional.notEqual",
+   "text": "Is not equal to",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.conditional.range",
+   "text": "Range",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.conditional.rules",
+   "text": "Rules",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.conditional.secondValue",
+   "text": "Second value",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.conditional.strikethrough",
+   "text": "Strikethrough",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.conditional.style",
+   "text": "Style",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.conditional.textColor",
+   "text": "Text color",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.conditional.underline",
+   "text": "Underline",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.conditional.unsupportedStyle",
+   "text": "This conditional text style is not supported yet",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.conditional.value",
+   "text": "Value",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.conditionalFormatting",
+   "text": "Conditional formatting",
+   "description": "Open rules for formatting cells based on their values",
+   "files": [
+    "529162.01c19d35b6.js",
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "spreadsheetEditor.conditionalTitle",
+   "text": "Conditional formatting",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.contextMenu.clearContents",
+   "text": "Clear contents",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.contextMenu.clearFormats",
+   "text": "Clear formatting",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.contextMenu.clipboardShortcut",
+   "text": "Use {shortcut} in the sheet to access your clipboard",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.contextMenu.convertToTable",
+   "text": "Convert to table",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.contextMenu.copy",
+   "text": "Copy",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.contextMenu.cut",
+   "text": "Cut",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.contextMenu.deleteColumns",
+   "text": "Delete {count, plural, one {column} other {# columns}}",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.contextMenu.deleteDimensions",
+   "text": "Delete",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.contextMenu.deleteRows",
+   "text": "Delete {count, plural, one {row} other {# rows}}",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.contextMenu.duplicateColumns",
+   "text": "Duplicate {count, plural, one {column} other {# columns}}",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.contextMenu.duplicateRows",
+   "text": "Duplicate {count, plural, one {row} other {# rows}}",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.contextMenu.fitColumns",
+   "text": "Fit column width",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.contextMenu.fitRows",
+   "text": "Fit row height",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.contextMenu.insertColumnsLeft",
+   "text": "Insert {count, plural, one {# column} other {# columns}} to the left",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.contextMenu.insertColumnsRight",
+   "text": "Insert {count, plural, one {# column} other {# columns}} to the right",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.contextMenu.insertDropdown",
+   "text": "Insert dropdown",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.contextMenu.insertRowsAbove",
+   "text": "Insert {count, plural, one {# row} other {# rows}} above",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.contextMenu.insertRowsBelow",
+   "text": "Insert {count, plural, one {# row} other {# rows}} below",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.contextMenu.paste",
+   "text": "Paste",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.contextMenu.traceDependents",
+   "text": "Trace dependents",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.contextMenu.tracePrecedents",
+   "text": "Trace precedents",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.createFilter",
+   "text": "Create a filter",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.currency",
+   "text": "Currency",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.currencyRounded",
+   "text": "Currency rounded",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.customCurrency",
+   "text": "Custom currency",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.customDateTime",
+   "text": "Custom date and time",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.customNumberFormat",
+   "text": "Custom number format",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.dataTitle",
+   "text": "Data",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.dataType",
+   "text": "Data type",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.dataType.automatic",
+   "text": "Automatic",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.dataType.checkbox",
+   "text": "Checkbox",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.dataType.date",
+   "text": "Date",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.dataType.dateTime",
+   "text": "Date & time",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.dataType.dropdown",
+   "text": "Dropdown",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.dataType.formatUnavailable",
+   "text": "Formatting these cells is not supported yet",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.dataType.none",
+   "text": "None",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.dataType.number",
+   "text": "Number",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.dataType.option",
+   "text": "Option {number}",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.dataType.plainText",
+   "text": "Plain text",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.dataType.time",
+   "text": "Time",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.dataType.validationOptions",
+   "text": "Data validation",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.decimals",
+   "text": "Decimals",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.decreaseDecimals",
+   "text": "Decrease decimal places",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.decreaseFontSize",
+   "text": "Decrease font size",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.defaultFont",
+   "text": "Default ({font})",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.download",
+   "text": "Download",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.dragFontSize",
+   "text": "Drag left or right to adjust the font size.",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.duration",
+   "text": "Duration",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.editFailed",
+   "text": "Couldn\\u2019t apply this change. Try selecting the cells again.",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.editSelection",
+   "text": "More formatting options",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.fillCommand",
+   "text": "Fill color",
+   "description": "Menu search command to choose a background color for selected spreadsheet cells",
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.fillOptions",
+   "text": "Fill",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.filterViews",
+   "text": "Filter views",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.financial",
+   "text": "Financial",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.find",
+   "text": "Find",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.fontCommand",
+   "text": "Font",
+   "description": "Menu search command to choose a font for selected spreadsheet cells",
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.fontFamily",
+   "text": "Font family",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.fontSize",
+   "text": "Font size",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.fontSizeLabel",
+   "text": "Size",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.format",
+   "text": "Format",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.formatAsCurrency",
+   "text": "Format as currency",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.formatAsPercent",
+   "text": "Format as percent",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.formatPanel",
+   "text": "Format",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js",
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "spreadsheetEditor.formatSection",
+   "text": "Format",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.formulaColors",
+   "text": "Formula colors",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.formulaTracing",
+   "text": "Formula tracing",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.functions",
+   "text": "Functions",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.generateImage",
+   "text": "Generate image",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.goTo.cancel",
+   "text": "Cancel",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.goTo.failed",
+   "text": "Couldn\\u2019t go to this range. Try again.",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.goTo.invalid",
+   "text": "Enter a valid reference on an existing sheet",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.goTo.placeholder",
+   "text": "A1, B2:D12, or 'Sheet 2'!A1",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.goTo.reference",
+   "text": "Cell or range",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.goToDependent",
+   "text": "Go to dependent",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.goToPrecedent",
+   "text": "Go to precedent",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.hideMenus",
+   "text": "Hide the menus",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.horizontalAlignment",
+   "text": "Horizontal alignment",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.horizontalLabel",
+   "text": "Horizontal",
+   "description": "Spreadsheet horizontal alignment controls",
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.imageLoadFailed",
+   "text": "Could not upload this image. Try again.",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.increaseDecimals",
+   "text": "Increase decimal places",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.increaseFontSize",
+   "text": "Increase font size",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.insertChart",
+   "text": "Insert chart",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.insertChartType",
+   "text": "{type, select, bar {Bar} line {Line} pie {Pie} area {Area} scatter {Scatter} histogram {Histogram} waterfall {Waterfall} funnel {Funnel} other {Treemap}}",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.insertCheckbox",
+   "text": "Checkbox",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.insertDataValidation",
+   "text": "Data validation",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.insertImage",
+   "text": "Insert image",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.insertionUnavailable",
+   "text": "Not yet available for spreadsheets",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.insertOptions",
+   "text": "Insert options",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.insertShapes",
+   "text": "Shapes",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.insertTable",
+   "text": "Table",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.insertText",
+   "text": "Text box",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.insertTools",
+   "text": "Shapes, Checkboxes, and more",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.inspectFormula",
+   "text": "Inspect formula",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.italic",
+   "text": "Italic",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.link.apply",
+   "text": "Apply",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.link.cancel",
+   "text": "Cancel",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.link.copy",
+   "text": "Copy link",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.link.destination",
+   "text": "Link to",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.link.edit",
+   "text": "Edit link",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.link.editInput",
+   "text": "Edit the cell text or formula to change this link.",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.link.hoverEdit",
+   "text": "Edit link",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.link.hoverRemove",
+   "text": "Remove link",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.link.missingSheet",
+   "text": "Choose an available sheet",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.link.placeholder",
+   "text": "Paste a link",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.link.preview",
+   "text": "Link preview",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.link.range",
+   "text": "Cell or range",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.link.remove",
+   "text": "Remove link",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.link.sheet",
+   "text": "Sheet",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.link.sheets",
+   "text": "Sheets and ranges",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.link.text",
+   "text": "Display text",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.link.unavailable",
+   "text": "Couldn\\u2019t open the linked sheet or range.",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.link.unsupported",
+   "text": "This sheet uses an older format that can\\u2019t save links",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.link.url",
+   "text": "URL",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.loadingImage",
+   "text": "Loading image\\u2026",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.merge",
+   "text": "Merge cells",
+   "description": "Combine the selected spreadsheet cells into one cell",
+   "files": [
+    "529162.01c19d35b6.js",
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "spreadsheetEditor.mergeAll",
+   "text": "Merge all",
+   "description": "Merge the entire spreadsheet selection into one cell",
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.mergeHorizontally",
+   "text": "Merge horizontally",
+   "description": "Merge spreadsheet cells within each row",
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.mergeType",
+   "text": "Select merge type",
+   "description": "Open spreadsheet cell merge options",
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.mergeVertically",
+   "text": "Merge vertically",
+   "description": "Merge spreadsheet cells within each column",
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.mixed",
+   "text": "Mixed",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.moreFonts",
+   "text": "More fonts",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.moreFormats",
+   "text": "More formats",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.noAvailableOptions",
+   "text": "No available options",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.noFontsFound",
+   "text": "No fonts found",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.noMatchingCommands",
+   "text": "No matching commands",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.numberFormat",
+   "text": "Number format",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.numberFormatSymbol",
+   "text": "$123",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.object.background",
+   "text": "Background",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.object.border",
+   "text": "Border",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.object.borderColor",
+   "text": "Border color",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.object.borderStyle",
+   "text": "Border style",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.object.color",
+   "text": "Color",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.object.customShadow",
+   "text": "Custom",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.object.dashed",
+   "text": "Dashed",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.object.dotted",
+   "text": "Dotted",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.object.fill",
+   "text": "Background",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.object.fillColor",
+   "text": "Fill color",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.object.heavyShadow",
+   "text": "Heavy",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.object.imageFill",
+   "text": "Image fill",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.object.imagePreview",
+   "text": "Selected image",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.object.lightShadow",
+   "text": "Light",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.object.mediumShadow",
+   "text": "Medium",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.object.noFill",
+   "text": "No fill",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.object.none",
+   "text": "None",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.object.opacity",
+   "text": "Opacity",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.object.previewUnavailable",
+   "text": "Image preview unavailable",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.object.shadow",
+   "text": "Shadow",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.object.solid",
+   "text": "Solid",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.object.solidFill",
+   "text": "Solid fill",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.object.strongShadow",
+   "text": "Strong",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.object.toggleBackground",
+   "text": "{enabled, select, true {Remove Background} other {Add Background}}",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.object.toggleBorder",
+   "text": "{enabled, select, true {Remove Border} other {Add Border}}",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.object.toggleShadow",
+   "text": "{enabled, select, true {Remove Shadow} other {Add Shadow}}",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.object.unavailable",
+   "text": "This drawing setting is not available yet",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.object.weight",
+   "text": "Weight",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.objectTitle",
+   "text": "{kind, select, chart {Chart} image {Image} other {Shape}}",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.overflow",
+   "text": "Overflow",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.paintFormat",
+   "text": "Paint format",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.paste.imageFailed",
+   "text": "Couldn\\u2019t paste the image",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.pasteSpecial.cancel",
+   "text": "Cancel",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.pasteSpecial.clipboardUnavailable",
+   "text": "Couldn\\u2019t read the clipboard. Allow clipboard access and try again.",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.pasteSpecial.copyCells",
+   "text": "Copy cells from a sheet and try again",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.pasteSpecial.formatting",
+   "text": "Formatting only",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.pasteSpecial.formattingDetail",
+   "text": "Keep the current values and formulas",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.pasteSpecial.formulas",
+   "text": "Formulas",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.pasteSpecial.formulasDetail",
+   "text": "Adjust references and copy formatting",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.pasteSpecial.formulasUnavailable",
+   "text": "Couldn\\u2019t read any formulas. Try Values only.",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.pasteSpecial.options",
+   "text": "Paste options",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.pasteSpecial.submit",
+   "text": "Paste",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.pasteSpecial.transpose",
+   "text": "Transpose",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.pasteSpecial.transposeDetail",
+   "text": "Swap the copied rows and columns",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.pasteSpecial.values",
+   "text": "Values only",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.pasteSpecial.valuesDetail",
+   "text": "Paste the full calculated result",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.percent",
+   "text": "Percent",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.print",
+   "text": "Print",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.redo",
+   "text": "Redo",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.repeatFormat",
+   "text": "Repeat last format",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.requestInput",
+   "text": "Describe your changes",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.requestPlaceholder",
+   "text": "Describe your changes\\u2026",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.resetFill",
+   "text": "Reset",
+   "description": "Remove the fill from the selected spreadsheet cells",
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.resetFillCommand",
+   "text": "Reset fill",
+   "description": "Menu search command to remove the background color from selected spreadsheet cells",
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.resize.apply",
+   "text": "Resize",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.resize.cancel",
+   "text": "Cancel",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.resize.height",
+   "text": "Row height (px)",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.resize.width",
+   "text": "Column width (px)",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.scientific",
+   "text": "Scientific",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.searchFonts",
+   "text": "Search fonts",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.searchMenus",
+   "text": "Search the menus",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.selectionActions",
+   "text": "Selection actions",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.sheetToolbar",
+   "text": "Sheet toolbar",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.showMenus",
+   "text": "Show the menus",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.strikethrough",
+   "text": "Strikethrough",
+   "description": "Unavailable spreadsheet text style with a line through the text",
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.submitChanges",
+   "text": "Submit requested changes",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.table.headerColumn",
+   "text": "Header column",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.table.headerRow",
+   "text": "Header row",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.table.options",
+   "text": "Table options",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.tableTitle",
+   "text": "Table",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.text",
+   "text": "Typography",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.textColor",
+   "text": "Text color",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.textColorControl",
+   "text": "Text color",
+   "description": "Choose selected spreadsheet text color",
+   "files": [
+    "529162.01c19d35b6.js",
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "spreadsheetEditor.textOptions",
+   "text": "Text options",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.textRotation",
+   "text": "Text rotation",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.textRotation.angles",
+   "text": "Preset angles",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.textRotation.apply",
+   "text": "Apply",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.textRotation.custom",
+   "text": "Custom angle",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.textRotation.none",
+   "text": "None",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.textRotation.options",
+   "text": "Text rotation options",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.textRotation.rotateDown",
+   "text": "Rotate down",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.textRotation.rotateUp",
+   "text": "Rotate up",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.textRotation.stack",
+   "text": "Stack vertically",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.textRotation.tiltDown",
+   "text": "Tilt down",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.textRotation.tiltUp",
+   "text": "Tilt up",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.textStyle",
+   "text": "Text style",
+   "description": "Open font, size, text color, alignment and wrapping options for spreadsheet cells",
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.toolbarSettings",
+   "text": "Toolbar settings",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.trace.details",
+   "text": "Formula details",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.trace.done",
+   "text": "Done \\xb7 F2",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.trace.failed",
+   "text": "Couldn\\u2019t trace this cell",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.trace.inputs",
+   "text": "Inputs",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.trace.moreDependents",
+   "text": "Showing the first {count, number} dependents",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.trace.noDependents",
+   "text": "No dependents found",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.trace.noPrecedents",
+   "text": "No precedents found",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.trace.outsideGrid",
+   "text": "{address} \\xb7 Outside grid",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.trace.rangeValue",
+   "text": "{value} \\xb7 {count, plural, one {# cell} other {# cells}}",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.trace.return",
+   "text": "Return to {address} \\xb7 F2",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.trace.usedBy",
+   "text": "Used by",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.underline",
+   "text": "Underline",
+   "description": "Underline text formatting control",
+   "files": [
+    "529162.01c19d35b6.js",
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "spreadsheetEditor.undo",
+   "text": "Undo",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.unmerge",
+   "text": "Unmerge cells",
+   "description": "Split merged spreadsheet cells back into individual cells",
+   "files": [
+    "529162.01c19d35b6.js",
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "spreadsheetEditor.uploadImage",
+   "text": "Upload from computer",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.validation.addValue",
+   "text": "Add option",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.validation.apply",
+   "text": "Apply",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.validation.between",
+   "text": "Between",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.validation.clear",
+   "text": "Clear validation",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.validation.custom",
+   "text": "Custom formula",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.validation.date",
+   "text": "Date",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.validation.decimal",
+   "text": "Decimal",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.validation.dropdown",
+   "text": "Show dropdown in cell",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.validation.equal",
+   "text": "Equal to",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.validation.error",
+   "text": "Invalid values",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.validation.errorMessage",
+   "text": "Error message",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.validation.errorStyle",
+   "text": "Alert style",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.validation.errorTitle",
+   "text": "Error title",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.validation.first",
+   "text": "Value or first bound",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.validation.formula",
+   "text": "Formula",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.validation.greaterThan",
+   "text": "Greater than",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.validation.greaterThanOrEqual",
+   "text": "Greater than or equal to",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.validation.ignoreBlanks",
+   "text": "Allow blank cells",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.validation.information",
+   "text": "Information",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.validation.lessThan",
+   "text": "Less than",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.validation.lessThanOrEqual",
+   "text": "Less than or equal to",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.validation.list",
+   "text": "List",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.validation.listMode",
+   "text": "List source",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.validation.none",
+   "text": "Any value",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.validation.notBetween",
+   "text": "Not between",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.validation.notEqual",
+   "text": "Not equal to",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.validation.operator",
+   "text": "Condition",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.validation.prompt",
+   "text": "Input message",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.validation.promptMessage",
+   "text": "Input message text",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.validation.promptTitle",
+   "text": "Input message title",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.validation.remove",
+   "text": "Remove",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.validation.removeValue",
+   "text": "Remove option {number}",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.validation.rule",
+   "text": "Allowed values",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.validation.second",
+   "text": "Second bound",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.validation.showError",
+   "text": "Show error alert",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.validation.showPrompt",
+   "text": "Show input message",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.validation.source",
+   "text": "Cell range or formula",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.validation.stop",
+   "text": "Stop",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.validation.textLength",
+   "text": "Text length",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.validation.time",
+   "text": "Time",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.validation.value",
+   "text": "Option {number}",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.validation.values",
+   "text": "Enter values",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.validation.warning",
+   "text": "Warning",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.validation.whole",
+   "text": "Whole number",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.validationTitle",
+   "text": "Data validation",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.verticalLabel",
+   "text": "Vertical",
+   "description": "Spreadsheet vertical alignment controls",
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.workflows",
+   "text": "Workflows",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.wrappingLabel",
+   "text": "Wrapping",
+   "description": "Controls for wrapping text in a spreadsheet cell",
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.wrapText",
+   "text": "Wrap text",
+   "description": null,
+   "files": [
+    "529162.01c19d35b6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "spreadsheetEditor.zoom",
+   "text": "Zoom",
+   "description": null,
+   "files": [
+    "879792.e6235dcd17.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "textFileEditor.find.label",
+   "text": "Find in file",
+   "description": null,
+   "files": [
+    "881428.3d2af42c4d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "textFileEditor.find.placeholder",
+   "text": "Find in file\\u2026",
+   "description": null,
+   "files": [
+    "881428.3d2af42c4d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "thread.fileTreePanel.noMatchingFiles",
+   "text": "No matching files",
+   "description": null,
+   "files": [
+    "596154.a199bdb59d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "threadSidePanel.workspaceBrowser.empty",
+   "text": "No files in this folder",
+   "description": null,
+   "files": [
+    "596154.a199bdb59d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "viewerHeader.libraryBreadcrumb",
+   "text": "Library",
+   "description": null,
+   "files": [
+    "270393.fe9c827fb0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "viewerHeader.libraryBreadcrumb.space",
+   "text": "Space",
+   "description": null,
+   "files": [
+    "270393.fe9c827fb0.js"
+   ],
+   "file_count": 1
+  }
+ ],
+ "imports": [],
+ "hot_props": [
+  {
+   "name": "children",
+   "count": 1633
+  },
+  {
+   "name": "id",
+   "count": 1139
+  },
+  {
+   "name": "className",
+   "count": 1096
+  },
+  {
+   "name": "defaultMessage",
+   "count": 867
+  },
+  {
+   "name": "label",
+   "count": 626
+  },
+  {
+   "name": "x",
+   "count": 533
+  },
+  {
+   "name": "y",
+   "count": 524
+  },
+  {
+   "name": "value",
+   "count": 490
+  },
+  {
+   "name": "width",
+   "count": 439
+  },
+  {
+   "name": "height",
+   "count": 433
+  },
+  {
+   "name": "kind",
+   "count": 432
+  },
+  {
+   "name": "type",
+   "count": 382
+  },
+  {
+   "name": "disabled",
+   "count": 362
+  },
+  {
+   "name": "onChange",
+   "count": 266
+  },
+  {
+   "name": "controller",
+   "count": 265
+  },
+  {
+   "name": "color",
+   "count": 265
+  },
+  {
+   "name": "onClick",
+   "count": 223
+  },
+  {
+   "name": "title",
+   "count": 218
+  },
+  {
+   "name": "style",
+   "count": 209
+  },
+  {
+   "name": "icon",
+   "count": 204
+  },
+  {
+   "name": "config",
+   "count": 185
+  },
+  {
+   "name": "ref",
+   "count": 169
+  },
+  {
+   "name": "size",
+   "count": 165
+  },
+  {
+   "name": "left",
+   "count": 152
+  },
+  {
+   "name": "name",
+   "count": 152
+  },
+  {
+   "name": "null",
+   "count": 151
+  },
+  {
+   "name": "top",
+   "count": 149
+  },
+  {
+   "name": "target",
+   "count": 146
+  },
+  {
+   "name": "role",
+   "count": 142
+  },
+  {
+   "name": "frame",
+   "count": 141
+  },
+  {
+   "name": "onSelect",
+   "count": 123
+  },
+  {
+   "name": "C1",
+   "count": 113
+  },
+  {
+   "name": "snapshot",
+   "count": 108
+  },
+  {
+   "name": "asset",
+   "count": 103
+  },
+  {
+   "name": "onKeyDown",
+   "count": 101
+  },
+  {
+   "name": "sheetName",
+   "count": 97
+  },
+  {
+   "name": "enabled",
+   "count": 96
+  },
+  {
+   "name": "onClose",
+   "count": 91
+  },
+  {
+   "name": "min",
+   "count": 91
+  },
+  {
+   "name": "body",
+   "count": 88
+  },
+  {
+   "name": "bounds",
+   "count": 85
+  },
+  {
+   "name": "open",
+   "count": 81
+  },
+  {
+   "name": "camera",
+   "count": 81
+  },
+  {
+   "name": "side",
+   "count": 79
+  },
+  {
+   "name": "right",
+   "count": 77
+  },
+  {
+   "name": "bottom",
+   "count": 76
+  },
+  {
+   "name": "slideId",
+   "count": 75
+  },
+  {
+   "name": "text",
+   "count": 75
+  },
+  {
+   "name": "preventScroll",
+   "count": 72
+  },
+  {
+   "name": "max",
+   "count": 71
+  },
+  {
+   "name": "variant",
+   "count": 70
+  },
+  {
+   "name": "disabledReason",
+   "count": 67
+  },
+  {
+   "name": "isEditing",
+   "count": 66
+  },
+  {
+   "name": "viewBox",
+   "count": 62
+  },
+  {
+   "name": "index",
+   "count": 61
+  },
+  {
+   "name": "canvas",
+   "count": 61
+  },
+  {
+   "name": "A1",
+   "count": 61
+  },
+  {
+   "name": "ariaLabel",
+   "count": 60
+  },
+  {
+   "name": "onOpenChange",
+   "count": 59
+  },
+  {
+   "name": "capabilities",
+   "count": 59
+  },
+  {
+   "name": "fill",
+   "count": 58
+  },
+  {
+   "name": "tableId",
+   "count": 57
+  },
+  {
+   "name": "options",
+   "count": 56
+  },
+  {
+   "name": "point",
+   "count": 55
+  },
+  {
+   "name": "message",
+   "count": 54
+  },
+  {
+   "name": "testId",
+   "count": 54
+  },
+  {
+   "name": "source",
+   "count": 53
+  },
+  {
+   "name": "run",
+   "count": 53
+  },
+  {
+   "name": "shape",
+   "count": 52
+  },
+  {
+   "name": "mode",
+   "count": 52
+  },
+  {
+   "name": "center",
+   "count": 51
+  },
+  {
+   "name": "key",
+   "count": 51
+  },
+  {
+   "name": "e",
+   "count": 50
+  },
+  {
+   "name": "rowHeights",
+   "count": 50
+  },
+  {
+   "name": "freezePanes",
+   "count": 49
+  },
+  {
+   "name": "onPointerDown",
+   "count": 48
+  },
+  {
+   "name": "inkBounds",
+   "count": 48
+  },
+  {
+   "name": "visualBounds",
+   "count": 48
+  },
+  {
+   "name": "paint",
+   "count": 48
+  },
+  {
+   "name": "optical",
+   "count": 48
+  },
+  {
+   "name": "insets",
+   "count": 48
+  },
+  {
+   "name": "anchors",
+   "count": 48
+  },
+  {
+   "name": "ink",
+   "count": 48
+  },
+  {
+   "name": "response",
+   "count": 47
+  },
+  {
+   "name": "path",
+   "count": 46
+  },
+  {
+   "name": "action",
+   "count": 46
+  },
+  {
+   "name": "shiftKey",
+   "count": 46
+  },
+  {
+   "name": "foreground",
+   "count": 45
+  },
+  {
+   "name": "selection",
+   "count": 45
+  },
+  {
+   "name": "active",
+   "count": 45
+  },
+  {
+   "name": "align",
+   "count": 44
+  },
+  {
+   "name": "columnWidths",
+   "count": 44
+  },
+  {
+   "name": "zoom",
+   "count": 44
+  },
+  {
+   "name": "pressed",
+   "count": 44
+  },
+  {
+   "name": "hover",
+   "count": 43
+  },
+  {
+   "name": "content",
+   "count": 42
+  },
+  {
+   "name": "formatting",
+   "count": 42
+  },
+  {
+   "name": "placeholder",
+   "count": 42
+  },
+  {
+   "name": "palette",
+   "count": 42
+  },
+  {
+   "name": "row",
+   "count": 41
+  },
+  {
+   "name": "start",
+   "count": 41
+  },
+  {
+   "name": "values",
+   "count": 40
+  },
+  {
+   "name": "wideGamut",
+   "count": 40
+  },
+  {
+   "name": "axis",
+   "count": 40
+  },
+  {
+   "name": "chartId",
+   "count": 40
+  },
+  {
+   "name": "description",
+   "count": 38
+  },
+  {
+   "name": "signal",
+   "count": 36
+  },
+  {
+   "name": "error",
+   "count": 36
+  },
+  {
+   "name": "state",
+   "count": 36
+  },
+  {
+   "name": "elementId",
+   "count": 35
+  },
+  {
+   "name": "rangeAddress",
+   "count": 34
+  },
+  {
+   "name": "items",
+   "count": 34
+  },
+  {
+   "name": "portalContainer",
+   "count": 33
+  },
+  {
+   "name": "tabIndex",
+   "count": 33
+  },
+  {
+   "name": "col",
+   "count": 33
+  },
+  {
+   "name": "backgroundColor",
+   "count": 32
+  },
+  {
+   "name": "ctrlKey",
+   "count": 32
+  },
+  {
+   "name": "altKey",
+   "count": 32
+  },
+  {
+   "name": "asChild",
+   "count": 31
+  },
+  {
+   "name": "cursor",
+   "count": 31
+  },
+  {
+   "name": "onCancel",
+   "count": 31
+  },
+  {
+   "name": "offset",
+   "count": 31
+  },
+  {
+   "name": "isActive",
+   "count": 30
+  },
+  {
+   "name": "t",
+   "count": 30
+  },
+  {
+   "name": "slideRect",
+   "count": 30
+  },
+  {
+   "name": "viewport",
+   "count": 29
+  },
+  {
+   "name": "src",
+   "count": 29
+  },
+  {
+   "name": "onFocus",
+   "count": 29
+  },
+  {
+   "name": "command",
+   "count": 29
+  },
+  {
+   "name": "format",
+   "count": 29
+  },
+  {
+   "name": "onEdit",
+   "count": 29
+  },
+  {
+   "name": "direction",
+   "count": 29
+  },
+  {
+   "name": "commit",
+   "count": 29
+  },
+  {
+   "name": "onPointerMove",
+   "count": 28
+  },
+  {
+   "name": "threadId",
+   "count": 28
+  },
+  {
+   "name": "runtime",
+   "count": 28
+  },
+  {
+   "name": "annotationMode",
+   "count": 28
+  },
+  {
+   "name": "transform",
+   "count": 27
+  },
+  {
+   "name": "fontSize",
+   "count": 27
+  },
+  {
+   "name": "end",
+   "count": 27
+  },
+  {
+   "name": "strokeWidth",
+   "count": 27
+  },
+  {
+   "name": "viewportInsets",
+   "count": 27
+  },
+  {
+   "name": "panels",
+   "count": 27
+  },
+  {
+   "name": "data",
+   "count": 26
+  },
+  {
+   "name": "position",
+   "count": 26
+  },
+  {
+   "name": "scope",
+   "count": 26
+  },
+  {
+   "name": "fileColors",
+   "count": 25
+  },
+  {
+   "name": "address",
+   "count": 25
+  },
+  {
+   "name": "range",
+   "count": 25
+  },
+  {
+   "name": "edit",
+   "count": 25
+  },
+  {
+   "name": "metaKey",
+   "count": 25
+  },
+  {
+   "name": "pointerId",
+   "count": 24
+  },
+  {
+   "name": "onCloseAutoFocus",
+   "count": 24
+  },
+  {
+   "name": "panelControls",
+   "count": 24
+  },
+  {
+   "name": "theme",
+   "count": 24
+  },
+  {
+   "name": "container",
+   "count": 23
+  },
+  {
+   "name": "author",
+   "count": 23
+  },
+  {
+   "name": "query",
+   "count": 23
+  },
+  {
+   "name": "onSubmit",
+   "count": 23
+  },
+  {
+   "name": "font",
+   "count": 23
+  },
+  {
+   "name": "actions",
+   "count": 23
+  },
+  {
+   "name": "presentationVersion",
+   "count": 23
+  },
+  {
+   "name": "n",
+   "count": 22
+  },
+  {
+   "name": "triggerButton",
+   "count": 22
+  },
+  {
+   "name": "accountId",
+   "count": 22
+  },
+  {
+   "name": "k",
+   "count": 22
+  },
+  {
+   "name": "onBlur",
+   "count": 22
+  },
+  {
+   "name": "anchor",
+   "count": 22
+  },
+  {
+   "name": "reviewTools",
+   "count": 22
+  },
+  {
+   "name": "hostId",
+   "count": 22
+  },
+  {
+   "name": "isVisible",
+   "count": 21
+  },
+  {
+   "name": "uniform",
+   "count": 21
+  },
+  {
+   "name": "userId",
+   "count": 21
+  },
+  {
+   "name": "onPointerUp",
+   "count": 21
+  },
+  {
+   "name": "focus",
+   "count": 21
+  },
+  {
+   "name": "trigger",
+   "count": 21
+  },
+  {
+   "name": "radius",
+   "count": 21
+  },
+  {
+   "name": "preview",
+   "count": 20
+  },
+  {
+   "name": "number",
+   "count": 20
+  },
+  {
+   "name": "bytes",
+   "count": 20
+  },
+  {
+   "name": "topologyKey",
+   "count": 20
+  },
+  {
+   "name": "count",
+   "count": 20
+  },
+  {
+   "name": "controls",
+   "count": 20
+  },
+  {
+   "name": "checked",
+   "count": 20
+  },
+  {
+   "name": "rotation",
+   "count": 20
+  },
+  {
+   "name": "onInteractionAttempt",
+   "count": 20
+  },
+  {
+   "name": "submenu",
+   "count": 20
+  },
+  {
+   "name": "__scopeSlider",
+   "count": 20
+  },
+  {
+   "name": "pageId",
+   "count": 20
+  },
+  {
+   "name": "r",
+   "count": 19
+  },
+  {
+   "name": "default",
+   "count": 19
+  },
+  {
+   "name": "current",
+   "count": 19
+  },
+  {
+   "name": "accelerator",
+   "count": 19
+  },
+  {
+   "name": "clientX",
+   "count": 19
+  },
+  {
+   "name": "sideOffset",
+   "count": 19
+  },
+  {
+   "name": "collisionBoundaryElement",
+   "count": 19
+  },
+  {
+   "name": "apply",
+   "count": 19
+  },
+  {
+   "name": "renderHeader",
+   "count": 19
+  },
+  {
+   "name": "slideIds",
+   "count": 18
+  },
+  {
+   "name": "canvasRef",
+   "count": 18
+  },
+  {
+   "name": "clientY",
+   "count": 18
+  },
+  {
+   "name": "pending",
+   "count": 18
+  },
+  {
+   "name": "step",
+   "count": 18
+  },
+  {
+   "name": "layout",
+   "count": 18
+  },
+  {
+   "name": "onCommit",
+   "count": 18
+  },
+  {
+   "name": "A2",
+   "count": 18
+  },
+  {
+   "name": "onHyperlinkClick",
+   "count": 18
+  },
+  {
+   "name": "display",
+   "count": 18
+  },
+  {
+   "name": "compact",
+   "count": 18
+  },
+  {
+   "name": "requestId",
+   "count": 18
+  },
+  {
+   "name": "file",
+   "count": 18
+  },
+  {
+   "name": "lat",
+   "count": 18
+  },
+  {
+   "name": "lon",
+   "count": 18
+  },
+  {
+   "name": "alt",
+   "count": 17
+  },
+  {
+   "name": "placement",
+   "count": 17
+  },
+  {
+   "name": "inputFocused",
+   "count": 17
+  },
+  {
+   "name": "panes",
+   "count": 17
+  },
+  {
+   "name": "event",
+   "count": 17
+  },
+  {
+   "name": "artifactKind",
+   "count": 17
+  },
+  {
+   "name": "opacity",
+   "count": 17
+  },
+  {
+   "name": "generation",
+   "count": 17
+  },
+  {
+   "name": "rowCount",
+   "count": 16
+  },
+  {
+   "name": "selectionRect",
+   "count": 16
+  },
+  {
+   "name": "presets",
+   "count": 16
+  },
+  {
+   "name": "revision",
+   "count": 16
+  },
+  {
+   "name": "fillColor",
+   "count": 16
+  },
+  {
+   "name": "dpr",
+   "count": 16
+  },
+  {
+   "name": "commentsSidebarOpen",
+   "count": 16
+  },
+  {
+   "name": "onLostPointerCapture",
+   "count": 16
+  },
+  {
+   "name": "settled",
+   "count": 16
+  },
+  {
+   "name": "intent",
+   "count": 16
+  },
+  {
+   "name": "scale",
+   "count": 16
+  },
+  {
+   "name": "shortcutScopeElement",
+   "count": 16
+  },
+  {
+   "name": "onToggle",
+   "count": 16
+  },
+  {
+   "name": "floatingBar",
+   "count": 16
+  },
+  {
+   "name": "stroke",
+   "count": 16
+  },
+  {
+   "name": "onRequestChanges",
+   "count": 16
+  },
+  {
+   "name": "intl",
+   "count": 16
+  },
+  {
+   "name": "queryKey",
+   "count": 15
+  },
+  {
+   "name": "section",
+   "count": 15
+  },
+  {
+   "name": "focusRing",
+   "count": 15
+  },
+  {
+   "name": "editorElement",
+   "count": 15
+  },
+  {
+   "name": "bold",
+   "count": 15
+  },
+  {
+   "name": "italic",
+   "count": 15
+  },
+  {
+   "name": "hideLabel",
+   "count": 15
+  },
+  {
+   "name": "underline",
+   "count": 15
+  },
+  {
+   "name": "onPointerCancel",
+   "count": 15
+  },
+  {
+   "name": "visible",
+   "count": 15
+  },
+  {
+   "name": "background",
+   "count": 15
+  },
+  {
+   "name": "annotationsEnabled",
+   "count": 15
+  }
+ ],
+ "literal_count": 6161,
+ "literals_file": ".work/261209/literals/editors.json"
+}

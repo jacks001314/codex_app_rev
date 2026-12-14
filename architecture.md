@@ -1,5 +1,14 @@
 # 应用架构与分层
 
+> **26.1209 增量（2026-12-14）**：安装根为
+> `OpenAI.Codex_26.1209.2433.0_x64__2p2nqsd0c76g0`，应用版本 `26.1209.21633`，build `38623`，
+> Chromium **159.0.8154.59**。本版**改动档案拓扑**：渲染层整体从 `app.asar` 拆到
+> `app\resources\webview.asar`（436,625,240 B），`app.asar` 只剩主进程
+> （27,378,501 B）；两档合计 464.0 MB。`webview/index.html` 加载 **5 个入口 chunk**
+> （`883398`、`203305`、`421959`、`356023`、`348410`），async 映射 **9,397 JS / 1,655 CSS
+> id，缺失 0**。读取工具必须同时打开两个档案（`code/tools/reader-261209.mjs`）。详见
+> [changelog-26.1209.md](changelog-26.1209.md) §2 与 `manifest.json` 的 `packaging` / `paths`。
+
 > **26.1117 增量（2026-11-24）**：安装根为
 > `OpenAI.Codex_26.1117.4957.0_x64__2p2nqsd0c76g0`，应用版本 `26.1117.41037`，
 > build `29803`，`app.asar` **443,800,006 B（423.2 MiB）**，Chromium
@@ -151,7 +160,7 @@ pluginMention  resourceMention  sitesProjectMention  skillMention
 
 ### 4.1 26.1103：Rspack
 
-26.1103 的 `webview/index.html` 只加载四个数字 chunk：
+26.1103 的 `webview/index.html` 只加载四个数字 chunk（来自 26.1103 包，未入库，仅保留元数据）：
 
 | chunk | 大小 | 作用 |
 | --- | ---: | --- |

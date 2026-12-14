@@ -1,0 +1,7337 @@
+{
+ "module": "composer",
+ "generated_at": "2026-12-14T03:12:40.524Z",
+ "files_scanned": 11,
+ "message_count": 698,
+ "messages": [
+  {
+   "id": "appUndo.attachmentRemoved",
+   "text": "Attachment restored",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.approvalReplyError",
+   "text": "Couldn\\u2019t send your decision. Check the connection and try again.",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.collapseNotification",
+   "text": "Collapse {title}",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.collapseNotificationStack",
+   "text": "Collapse activity stack",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.compactPatchAdditions",
+   "text": "+{count}",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.compactPatchDeletions",
+   "text": "-{count}",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.compactPatchFileCount",
+   "text": "{count, plural, one {# file} other {# files}}",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.dismissNotification",
+   "text": "Dismiss {title}",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.expandNotification",
+   "text": "Expand {title}",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.expandNotificationStack",
+   "text": "Expand activity stack, {count, plural, one {# item} other {# items}}",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.firstAwake.body",
+   "text": "I'm here to help keep your ChatGPT sessions moving",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.firstAwake.title",
+   "text": "Hi, I'm {petName}",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.hideActivity",
+   "text": "Hide activity",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.inlineSubtitleSeparator",
+   "text": "\\u2022",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.muteMicrophone",
+   "text": "Mute microphone",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.muteOutput",
+   "text": "Mute voice chat",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.notificationFollowUpError",
+   "text": "Unable to send reply",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.notificationFollowUpInput",
+   "text": "Follow up on {title}",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.notificationFollowUpPlaceholder",
+   "text": "Follow up",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.notificationList",
+   "text": "Activity notifications",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.openNotification",
+   "text": "Open notification",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.questionStatusIcon",
+   "text": "Question",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.quickChatBarError",
+   "text": "Unable to start chat",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.realtime.connectionError",
+   "text": "Connection failed",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.realtime.sessionAlreadyStarting",
+   "text": "Voice chat is already active or starting in another window",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.realtime.startInterrupted",
+   "text": "Voice chat was interrupted before the session could start",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.realtime.startUnavailable",
+   "text": "Voice chat is not ready ({reason})",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.realtime.workspaceNotReady",
+   "text": "Voice chat cannot start until the workspace is ready",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.replyNotification",
+   "text": "Reply to {title}",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.session.calledTool",
+   "text": "Called tool",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.session.calledToolName",
+   "text": "Called {toolName}",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.session.callingTool",
+   "text": "Calling tool",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.session.callingToolName",
+   "text": "Calling {toolName}",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.session.editedFiles",
+   "text": "Edited {fileCount, plural, one {# file} other {# files}}",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.session.editingFiles",
+   "text": "Editing {fileCount, plural, one {# file} other {# files}}",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.session.newThread",
+   "text": "New chat",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.session.ranCommand",
+   "text": "Ran command",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.session.runningCommand",
+   "text": "Running command",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.session.searchedWeb",
+   "text": "Searched web",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.showActivity",
+   "text": "Show activity, {count, plural, one {# item} other {# items}}",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.startingRealtimeVoice",
+   "text": "Starting voice chat",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.startRealtimeVoice",
+   "text": "Start new voice chat",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.statusFailed",
+   "text": "Blocked",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.statusInfo",
+   "text": "Info",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.statusReview",
+   "text": "Ready",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.statusRunning",
+   "text": "Running",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.statusRunningSubtitle",
+   "text": "Thinking",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.statusWaiting",
+   "text": "Needs input",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.steering",
+   "text": "Steering",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.stopNotification",
+   "text": "Stop {title}",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.stopNotificationError",
+   "text": "Unable to stop activity",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.stopRealtimeVoice",
+   "text": "Stop voice chat",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.unmuteMicrophone",
+   "text": "Unmute microphone",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.unmuteOutput",
+   "text": "Unmute voice chat",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.waitingRequest.allow",
+   "text": "Allow",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.waitingRequest.allowNetwork",
+   "text": "Allow network",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.waitingRequest.allowOnce",
+   "text": "Allow once",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.waitingRequest.allowTarget",
+   "text": "Allow {target}",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.waitingRequest.answerRequest",
+   "text": "Answer request",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.waitingRequest.answerTarget",
+   "text": "Answer {target}",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.waitingRequest.apply",
+   "text": "Apply",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.waitingRequest.applyChanges",
+   "text": "Apply changes",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.waitingRequest.askQuestion",
+   "text": "Ask a question",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.waitingRequest.cancel",
+   "text": "Cancel",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.waitingRequest.command",
+   "text": "Command",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.waitingRequest.connect",
+   "text": "Connect",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.waitingRequest.connector",
+   "text": "Connector",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.waitingRequest.connectTarget",
+   "text": "Connect {target}",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.waitingRequest.deny",
+   "text": "Deny",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.waitingRequest.enableTool",
+   "text": "Enable {toolName}",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.waitingRequest.fileAccess",
+   "text": "File access",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.waitingRequest.fileCount",
+   "text": "{count, plural, one {# file} other {# files}}",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.waitingRequest.implementPlan",
+   "text": "Implement plan",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.waitingRequest.installTool",
+   "text": "Install {toolName}",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.waitingRequest.moreAccessTarget",
+   "text": "ChatGPT needs more {target} access",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.waitingRequest.networkAccess",
+   "text": "Network access",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.waitingRequest.oneFileChanged",
+   "text": "1 file changed",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.waitingRequest.openLink",
+   "text": "Open link",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.waitingRequest.option",
+   "text": "Option",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.waitingRequest.plan",
+   "text": "Plan",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.waitingRequest.plugin",
+   "text": "Plugin",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.waitingRequest.reconnect",
+   "text": "Reconnect",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.waitingRequest.reconnectTarget",
+   "text": "Reconnect {target}",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.waitingRequest.review",
+   "text": "Review",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.waitingRequest.reviewCommand",
+   "text": "Review command",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.waitingRequest.runCommand",
+   "text": "Run command",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.waitingRequest.runOnce",
+   "text": "Run once",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.waitingRequest.tool",
+   "text": "tool",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.waitingRequest.toolServer",
+   "text": "Tool server",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.waitingRequest.unsupportedRequest",
+   "text": "This request can\\u2019t be shown yet",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "avatarOverlay.waitingRequest.updateAccess",
+   "text": "Update access",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgpt.moderation.cyber.daybreak.sign_in.cancel",
+   "text": "Cancel sign-in",
+   "description": null,
+   "files": [
+    "491653.440caa1080.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgpt.moderation.cyber.daybreak.sign_in.error",
+   "text": "We couldn\\u2019t sign you in. Try again.",
+   "description": null,
+   "files": [
+    "491653.440caa1080.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgpt.moderation.cyber.daybreak.sign_in.label",
+   "text": "Sign in",
+   "description": null,
+   "files": [
+    "491653.440caa1080.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptConversations.composer.contextMenu.add",
+   "text": "Add",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptConversations.composer.projectSelector.change",
+   "text": "Change project: {projectName}",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptConversations.composer.projectSelector.changeTooltip",
+   "text": "Change project",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptConversations.composer.projectSelector.choose",
+   "text": "Choose project",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptConversations.composer.projectSelector.error",
+   "text": "Projects couldn't be loaded",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptConversations.composer.projectSelector.loading",
+   "text": "Loading projects\\u2026",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptConversations.composer.projectSelector.none",
+   "text": "No project",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptConversations.composer.projectSelector.unnamed",
+   "text": "Project",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cloudEnvironmentPicker.github.connect.provider",
+   "text": "Connect {provider} to see your environments",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cloudEnvironmentPicker.github.reconnect.provider",
+   "text": "Reconnect {provider} to see your environments",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cloudEnvironmentPicker.repositories.connect",
+   "text": "Connect your repository accounts to see your environments",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cloudV2.savedConfigs.repositorySummary",
+   "text": "{repository} +{count}",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.composer.searchStartingBranches",
+   "text": "Search branches",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.environmentSelector.noEnvironment",
+   "text": "No environment",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.review.noDiff.gitInit.createRepository",
+   "text": "Create git repository",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.review.noDiff.gitInit.creating",
+   "text": "Creating\\u2026",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.review.noDiff.gitInit.error",
+   "text": "Git init failed: {message}",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.review.noDiff.gitInit.success",
+   "text": "Git repository created",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.ui.bulletSeparator",
+   "text": "\\xb7",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js",
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "composer.appshotCapture.firstUse.cancel",
+   "text": "Cancel",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.appshotCapture.firstUse.continue",
+   "text": "Enable",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.appshotCapture.firstUse.description",
+   "text": "Appshots let you attach your current window to a message. They include all window text, even what\\u2019s scrolled out of view.",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.appshotCapture.firstUse.title",
+   "text": "Enable Appshots",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.atMentionList.agents",
+   "text": "Agents",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.atMentionList.agentsLoading",
+   "text": "Loading agents\\u2026",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.atMentionList.appLogoAlt",
+   "text": "{name} logo",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.atMentionList.apps",
+   "text": "Apps",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.atMentionList.chatGptConversationDetail",
+   "text": "ChatGPT conversation",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.atMentionList.chatGptConversations",
+   "text": "ChatGPT conversations",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.atMentionList.chatGptConversationsLoading",
+   "text": "Loading ChatGPT conversations\\u2026",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.atMentionList.chats",
+   "text": "Chats",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.atMentionList.chats.loading",
+   "text": "Searching chats\\u2026",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.atMentionList.cloudFilesUnavailable",
+   "text": "Files are available when a Cloud workspace is connected",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.atMentionList.contextActions",
+   "text": "Add",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.atMentionList.customAgents",
+   "text": "Custom agents",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.atMentionList.emptyQuery",
+   "text": "Type to search for files",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.atMentionList.files",
+   "text": "Files",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.atMentionList.filesAndChats",
+   "text": "Files and chats",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.atMentionList.filesAndChats.emptyQuery",
+   "text": "Type to search files or chats",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.atMentionList.fileSearchError",
+   "text": "Unable to search files",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.atMentionList.liveAgents",
+   "text": "Live agents",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.atMentionList.loading",
+   "text": "Searching files\\u2026",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.atMentionList.mcpServers",
+   "text": "MCP servers",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.atMentionList.mcpServersLoading",
+   "text": "Loading\\u2026",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.atMentionList.noResourceResults",
+   "text": "No results found",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.atMentionList.noResults",
+   "text": "No results",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.atMentionList.pages",
+   "text": "Pages",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.atMentionList.pagesSearchFailed",
+   "text": "Couldn\\u2019t search Pages",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.atMentionList.plugins",
+   "text": "Plugins",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js",
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "composer.atMentionList.pluginsLoading",
+   "text": "Loading plugins\\u2026",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.atMentionList.searching",
+   "text": "Searching\\u2026",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.atMentionList.searchResults",
+   "text": "Results",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.atMentionList.skills",
+   "text": "Skills",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js",
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "composer.atMentionList.skillsLoading",
+   "text": "Loading skills\\u2026",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.atMentionList.spaces",
+   "text": "Spaces",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.atMentionList.spacesLoadFailed",
+   "text": "Couldn\\u2019t load Spaces",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.atMentionTabs.all",
+   "text": "All",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.atMentionTabs.chats",
+   "text": "Chats",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.atMentionTabs.files",
+   "text": "Files",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.atMentionTabs.label",
+   "text": "Mention categories",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.atMentionTabs.people",
+   "text": "People",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.cloudImage.prepare",
+   "text": "This image could not be prepared for upload. Try another image.",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.cloudImage.signIn",
+   "text": "Sign in to upload images to this Cloud chat.",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.cloudImage.size",
+   "text": "The prepared image is empty or exceeds the 32 MiB limit. Try a smaller image.",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.cloudImage.unsupported",
+   "text": "Cloud chat cannot use this image upload for your account.",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.cloudImage.upload",
+   "text": "The image could not be uploaded. Try sending it again.",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.computerFolder.choose",
+   "text": "Open folder\\u2026",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.computerFolder.defaultLabel",
+   "text": "Choose folder",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.computerFolder.label",
+   "text": "Folder",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.computerFolder.noFoldersFound",
+   "text": "No folders found",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.computerFolder.reset",
+   "text": "Don't work in a folder",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.computerFolder.searchPlaceholder",
+   "text": "Search folders",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.computerUseAppApproval.title.chatgpt",
+   "text": "Allow ChatGPT to use {appDisplayName}?",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.contextAction.recordAudio",
+   "text": "Audio",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.contextAction.recordAudioDescription",
+   "text": "Record and send audio",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.customCliTooltip",
+   "text": "Using a custom CLI executable",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.existingWorkspace.fromTask",
+   "text": "From {taskTitle}",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.existingWorkspace.label",
+   "text": "Existing workspace",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.existingWorktree",
+   "text": "Existing Worktree",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.fileAttachment.browserFileCopyError",
+   "text": "Unable to attach file",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.fileAttachment.remoteFolderUnsupported",
+   "text": "Folders can only be attached to local conversations",
+   "description": "Toast shown when a local folder cannot be attached to a conversation running on a remote host",
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.fileAttachment.uploadError",
+   "text": "Unable to upload file",
+   "description": "Toast shown when copying a local file to a remote host fails",
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.fileAttachment.uploadError.fileTooLarge",
+   "text": "File is too large to upload (maximum {maximumFileSize, number} MB)",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.footer.branchSwitch.detachedHead",
+   "text": "Detached HEAD",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.footer.branchSwitch.loading",
+   "text": "Loading branch\\u2026",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.imagePicker.chooseFile",
+   "text": "Choose a file",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.imagePicker.next",
+   "text": "Show more templates",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.imagePicker.previous",
+   "text": "Show previous templates",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.imageUploadFailed",
+   "text": "Failed to upload image",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.intelligenceDropdown.speed.rowAriaLabel",
+   "text": "Speed {speed}",
+   "description": null,
+   "files": [
+    "491653.440caa1080.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.intelligenceDropdown.tooltip",
+   "text": "Select model",
+   "description": null,
+   "files": [
+    "491653.440caa1080.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.intelligencePicker.fastMode.advanced.offerSpeed",
+   "text": "{speedMultiplier, number}x speed",
+   "description": null,
+   "files": [
+    "491653.440caa1080.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.intelligencePicker.fastMode.advanced.subtitle.withMultiplier",
+   "text": "{speedMultiplier, number}x speed, more usage",
+   "description": null,
+   "files": [
+    "491653.440caa1080.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.intelligencePicker.fastMode.advanced.title",
+   "text": "Fast",
+   "description": null,
+   "files": [
+    "491653.440caa1080.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.intelligencePicker.fastMode.auto.tooltip.description",
+   "text": "More usage when Fast runs.",
+   "description": null,
+   "files": [
+    "491653.440caa1080.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.intelligencePicker.fastMode.auto.tooltip.title",
+   "text": "Fast on eligible models",
+   "description": null,
+   "files": [
+    "491653.440caa1080.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.intelligencePicker.fastMode.moreUsage.tooltip",
+   "text": "More usage",
+   "description": null,
+   "files": [
+    "491653.440caa1080.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.intelligencePicker.fastMode.speed.tooltip.withMultiplier",
+   "text": "{speedMultiplier, number}x speed",
+   "description": null,
+   "files": [
+    "491653.440caa1080.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.intelligencePicker.fastMode.toggle.enable.ariaLabel",
+   "text": "Enable fast mode",
+   "description": null,
+   "files": [
+    "491653.440caa1080.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.intelligencePicker.standardMode.toggle.enable.ariaLabel",
+   "text": "Enable standard mode",
+   "description": null,
+   "files": [
+    "491653.440caa1080.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.localCwdDropdown.changeProjectAccessibleLabel",
+   "text": "Change project: {projectName}",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.localCwdDropdown.changeProjectTooltip",
+   "text": "Change the project for this chat",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.localCwdDropdown.chooseProject",
+   "text": "Choose project",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.localCwdDropdown.chooseProjectAccessibleLabel",
+   "text": "Choose project",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.localCwdDropdown.clearProject",
+   "text": "Don't work in a project",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.localCwdDropdown.newChat",
+   "text": "New chat",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.localCwdDropdown.newProject",
+   "text": "New project",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.localCwdDropdown.newRemoteProject",
+   "text": "New remote project",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.localCwdDropdown.noActiveRoot",
+   "text": "Select your project",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.localCwdDropdown.noProject",
+   "text": "Choose project",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.localCwdDropdown.noProjectsFound",
+   "text": "No projects found",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.localCwdDropdown.searchPlaceholder",
+   "text": "Search projects",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.localCwdDropdown.selectProjectTooltip",
+   "text": "Select a project to run your chat in",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.localCwdDropdown.tooltip",
+   "text": "Select project",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mcpConfirmation.button.accept",
+   "text": "Accept",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mcpConfirmation.button.decline",
+   "text": "Decline",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mcpFormElicitation.accept",
+   "text": "Accept",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mcpFormElicitation.back",
+   "text": "Back",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mcpFormElicitation.booleanNo",
+   "text": "No",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mcpFormElicitation.booleanYes",
+   "text": "Yes",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mcpFormElicitation.cancel",
+   "text": "Cancel",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mcpFormElicitation.cancel.ariaLabel",
+   "text": "Cancel",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mcpFormElicitation.customChoice",
+   "text": "Something else",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mcpFormElicitation.customPlaceholder",
+   "text": "Or write your own response",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mcpFormElicitation.deny",
+   "text": "Deny",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mcpFormElicitation.invalidField",
+   "text": "Check this answer and try again",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mcpFormElicitation.moreAcceptActions",
+   "text": "More actions",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mcpFormElicitation.next",
+   "text": "Next",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mcpFormElicitation.numberRange",
+   "text": "{kind, select, integer {Enter a whole number} other {Enter a number}}{bounds, select, exact { equal to {minimum}} both { from {minimum} to {maximum}} minimum { of at least {minimum}} maximum { of at most {maximum}} other {}}",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mcpFormElicitation.preview",
+   "text": "Preview",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mcpFormElicitation.previewUnavailable",
+   "text": "Couldn't open preview",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mcpFormElicitation.progress",
+   "text": "{current} of {total}",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mcpFormElicitation.requiredFormat",
+   "text": "Use a valid {format, select, email {email address} uri {URL} date {date} datetime {date and time, such as 2026-01-30T14:30:00Z} other {value}}",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mcpFormElicitation.selectionCount",
+   "text": "{bounds, select, exact {Choose exactly {minimum, plural, one {# item} other {# items}}} both {Choose {minimum}\\u2013{maximum} items} minimum {Choose at least {minimum, plural, one {# item} other {# items}}} other {Choose up to {maximum, plural, one {# item} other {# items}}}}",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mcpFormElicitation.textLength",
+   "text": "{bounds, select, exact {Use exactly {minimum, plural, one {# character} other {# characters}}} both {Use {minimum}\\u2013{maximum} characters} minimum {Use at least {minimum, plural, one {# character} other {# characters}}} other {Use up to {maximum, plural, one {# character} other {# characters}}}}",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mentionSearch.placeholder",
+   "text": "type to search",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mentionSearch.tabHint",
+   "text": "Press Tab to search",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mentionSearch.tabHintWithSearchHint",
+   "text": "Press Tab to search {searchHint}",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mode.agentMode.fullAccessConfirm.cyberModelRiskDescription",
+   "text": "Cyber models carry a higher risk of dangerous actions. Ensure proper safeguards are in place before granting full access.",
+   "description": null,
+   "files": [
+    "307804.ad2af5d143.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mode.agentMode.fullAccessConfirm.cyberModelWarningTitle",
+   "text": "Enable Full Access for Cyber model?",
+   "description": null,
+   "files": [
+    "307804.ad2af5d143.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mode.agentMode.fullAccessConfirm.files.description",
+   "text": "Read, create, modify, upload, or delete files anywhere on this computer",
+   "description": null,
+   "files": [
+    "307804.ad2af5d143.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mode.agentMode.fullAccessConfirm.files.title",
+   "text": "Files and folders",
+   "description": null,
+   "files": [
+    "307804.ad2af5d143.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mode.agentMode.fullAccessConfirm.goBack",
+   "text": "Cancel",
+   "description": null,
+   "files": [
+    "307804.ad2af5d143.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mode.agentMode.fullAccessConfirm.internet.description",
+   "text": "Access websites, send data, and use enabled plugins",
+   "description": null,
+   "files": [
+    "307804.ad2af5d143.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mode.agentMode.fullAccessConfirm.internet.title",
+   "text": "Internet and connected apps",
+   "description": null,
+   "files": [
+    "307804.ad2af5d143.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mode.agentMode.fullAccessConfirm.terminal.description",
+   "text": "Run commands, install software, and change system settings",
+   "description": null,
+   "files": [
+    "307804.ad2af5d143.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mode.agentMode.fullAccessConfirm.terminal.title",
+   "text": "Terminal commands",
+   "description": null,
+   "files": [
+    "307804.ad2af5d143.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mode.agentMode.fullAccessConfirm.turnOnButton",
+   "text": "Confirm",
+   "description": null,
+   "files": [
+    "307804.ad2af5d143.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mode.agentMode.fullAccessConfirm.warningDescription.chatgptMode",
+   "text": "ChatGPT will be able to run commands, use the internet, and create and edit files anywhere on this computer without your permission. This includes but is not limited to:",
+   "description": null,
+   "files": [
+    "307804.ad2af5d143.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mode.agentMode.fullAccessConfirm.warningDescription.codeMode",
+   "text": "Codex will be able to run commands, use the internet, and create and edit files anywhere on this computer without your permission. This includes but is not limited to:",
+   "description": null,
+   "files": [
+    "307804.ad2af5d143.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mode.agentMode.fullAccessConfirm.warningTitle",
+   "text": "Turn on Full Access?",
+   "description": null,
+   "files": [
+    "307804.ad2af5d143.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mode.contactAdmin",
+   "text": "To get more access, contact your admin",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mode.continueIn",
+   "text": "Continue in",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mode.currentWorktree",
+   "text": "{host, select, local {This local worktree} remote {This remote worktree} other {This remote worktree}}",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mode.local",
+   "text": "Work locally",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mode.local.learnMore",
+   "text": "Learn more",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mode.local.short",
+   "text": "Local",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mode.localRemoteWhereRun",
+   "text": "Select where to run the chat",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mode.localSlashCommand.description",
+   "text": "Run this chat locally",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mode.newLocalWorktree",
+   "text": "New local worktree",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mode.rateLimit.heading",
+   "text": "Usage remaining",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mode.rateLimit.loading",
+   "text": "Loading usage\\u2026",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mode.rateLimit.modelSectionLabel",
+   "text": "{modelName} limit:",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mode.rateLimit.openUsageSettings",
+   "text": "Open usage settings",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mode.rateLimit.resetsAvailable",
+   "text": "{availableRateLimitResetCount, plural, one {# available reset} other {# available resets}}",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mode.remote",
+   "text": "Remote",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mode.remoteWorktree",
+   "text": "New remote worktree",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mode.remoteWorktree.forRepository",
+   "text": "New remote {repoName} worktree",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mode.remoteWorktree.menuForRepository",
+   "text": "New remote worktree \\xb7 {repoName}",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mode.startInRemote",
+   "text": "Remote",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mode.startTask.header",
+   "text": "Work in",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mode.upgradeForMoreUsage",
+   "text": "Upgrade for more usage",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mode.upgradeToPlus",
+   "text": "Upgrade to Plus",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mode.upgradeToPro",
+   "text": "Upgrade to Pro",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mode.workLocally",
+   "text": "Work locally",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mode.workLocally.currentBranchFallback",
+   "text": "your branch",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mode.workLocally.tooltip",
+   "text": "Work on {branchName}",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mode.workRemotely.tooltipWithoutPath",
+   "text": "Work on {hostDisplayName}",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mode.worktree.additionalFolders",
+   "text": "Work locally in {count, plural, one {# other folder} other {# other folders}}",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mode.worktree.forRepository",
+   "text": "New {repoName} worktree",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mode.worktree.menuForRepository",
+   "text": "New local worktree \\xb7 {repoName}",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mode.worktree.submoduleWarning",
+   "text": "This repo has git submodules. Worktree creation may fail",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mode.worktree.tooltip.forMultiRootProject",
+   "text": "Create a copy of {repoName} to work in parallel. Other project source folders will be accessed directly.",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mode.worktree.tooltip.forRepository",
+   "text": "Create a copy of {repoName} to work in parallel.",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mode.worktreeSegment",
+   "text": "Worktree",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.mode.worktreeSlashCommand.description",
+   "text": "Run this chat in a new worktree",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.modelPicker.auto.manualTurn",
+   "text": "Start a new chat to use Auto.",
+   "description": null,
+   "files": [
+    "491653.440caa1080.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.modelPicker.auto.sideChatUnavailable",
+   "text": "Auto is not available for this side chat.",
+   "description": null,
+   "files": [
+    "491653.440caa1080.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.modelPicker.autoMode.keyboardControl.ariaLabel",
+   "text": "Auto mode",
+   "description": null,
+   "files": [
+    "491653.440caa1080.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.modelPicker.autoMode.keyboardControl.instructions",
+   "text": "Use Left and Right arrow keys to adjust Auto mode",
+   "description": null,
+   "files": [
+    "491653.440caa1080.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.modelPicker.daybreak.blueDescription",
+   "text": "Enable Daybreak for more permissive cybersecurity capabilities",
+   "description": null,
+   "files": [
+    "491653.440caa1080.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.modelPicker.daybreak.blueDescriptionSafetyTraining",
+   "text": "Enable Daybreak for more permissive capabilities across models. Eligible chats may be used for safety training.",
+   "description": null,
+   "files": [
+    "491653.440caa1080.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.modelPicker.daybreak.disable",
+   "text": "Turn off Daybreak",
+   "description": null,
+   "files": [
+    "491653.440caa1080.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.modelPicker.daybreak.enable",
+   "text": "Turn on Daybreak",
+   "description": null,
+   "files": [
+    "491653.440caa1080.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.modelPicker.daybreak.hardwareKeySigninAction",
+   "text": "Use the hardware security key you approved for Daybreak. <signin>Sign in again</signin>",
+   "description": null,
+   "files": [
+    "491653.440caa1080.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.modelPicker.daybreak.label",
+   "text": "Daybreak",
+   "description": null,
+   "files": [
+    "491653.440caa1080.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.modelPicker.daybreak.modelDisabled",
+   "text": "Turn on Daybreak to use this model",
+   "description": null,
+   "files": [
+    "491653.440caa1080.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.modelPicker.daybreak.modelUnavailable",
+   "text": "Turn off Daybreak to use this model",
+   "description": null,
+   "files": [
+    "491653.440caa1080.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.modelPicker.daybreak.redDescription",
+   "text": "Enable Daybreak for more permissive capabilities across models, as well as access to specialized cyber models",
+   "description": null,
+   "files": [
+    "491653.440caa1080.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.modelPicker.daybreak.remoteAccessUnavailable",
+   "text": "Couldn\\u2019t check Daybreak access on {hostName}. Reopen the menu to try again.",
+   "description": null,
+   "files": [
+    "491653.440caa1080.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.modelPicker.daybreak.remoteHardwareKeySigninRequired",
+   "text": "To access Daybreak, sign in to Codex on {hostName} with your hardware key.",
+   "description": null,
+   "files": [
+    "491653.440caa1080.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.modelPicker.daybreak.securitySetupRequired",
+   "text": "Set up a security key to use Daybreak. <settings>Go to Security settings</settings>",
+   "description": null,
+   "files": [
+    "491653.440caa1080.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.modelPicker.default.description",
+   "text": "Recommended set of models",
+   "description": null,
+   "files": [
+    "491653.440caa1080.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.modelPicker.default.label",
+   "text": "Default",
+   "description": null,
+   "files": [
+    "491653.440caa1080.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.modelPicker.lockedModel.ariaLabel",
+   "text": "{model}, locked",
+   "description": null,
+   "files": [
+    "491653.440caa1080.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.modelPicker.lockedModel.status",
+   "text": "Locked, opens access options",
+   "description": null,
+   "files": [
+    "491653.440caa1080.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.modelPicker.lockedModel.unlockLabel",
+   "text": "Unlock {model}",
+   "description": null,
+   "files": [
+    "491653.440caa1080.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.modelPicker.modelList.experiments",
+   "text": "Experiments",
+   "description": null,
+   "files": [
+    "491653.440caa1080.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.modelPicker.modelList.heading",
+   "text": "Select model",
+   "description": null,
+   "files": [
+    "491653.440caa1080.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.modelPicker.modelList.noMatches",
+   "text": "No models found",
+   "description": null,
+   "files": [
+    "491653.440caa1080.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.modelPicker.modelList.older",
+   "text": "Older models",
+   "description": null,
+   "files": [
+    "491653.440caa1080.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.modelPicker.modelList.open.ariaLabel",
+   "text": "Select model",
+   "description": null,
+   "files": [
+    "491653.440caa1080.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.modelPicker.power.keepHolding",
+   "text": "Keep holding to enable",
+   "description": null,
+   "files": [
+    "491653.440caa1080.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.modelPicker.power.ultraUsageWarning",
+   "text": "Consumes usage limits faster",
+   "description": null,
+   "files": [
+    "491653.440caa1080.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.modelPicker.power.usageReminder",
+   "text": "Consumes usage faster",
+   "description": null,
+   "files": [
+    "491653.440caa1080.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.modelPicker.rateLimitedModel.status",
+   "text": "Usage limit reached",
+   "description": null,
+   "files": [
+    "491653.440caa1080.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.modelPicker.resetToDefault",
+   "text": "Reset to default",
+   "description": null,
+   "files": [
+    "491653.440caa1080.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.modelPicker.workPower.keyboardControl.ariaLabel",
+   "text": "Power",
+   "description": null,
+   "files": [
+    "491653.440caa1080.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.modelPicker.workPower.keyboardControl.instructions",
+   "text": "Use Left and Right arrow keys to adjust power",
+   "description": null,
+   "files": [
+    "491653.440caa1080.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.modelPicker.workPower.keyboardControl.value.v2",
+   "text": "{value}, {position} of {total}.{showUsageReminder, select, true { Consumes usage faster} other {}}",
+   "description": null,
+   "files": [
+    "491653.440caa1080.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.newTask.blankEnvironment",
+   "text": "Default environment",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.newTask.chooseLocation",
+   "text": "Choose location",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.newTask.cloudWithDefaultEnvironment",
+   "text": "<cloud>Cloud</cloud> <environment>Default environment</environment>",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.newTask.cloudWithEnvironment",
+   "text": "<cloud>Cloud</cloud> <environment>{environmentName}</environment>",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.newTask.cloudWithoutEnvironmentLabel",
+   "text": "Cloud <environment>No environment</environment>",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.newTask.computerConnectionRouteStatus",
+   "text": "{connectionType, select, ssh {SSH} wsl {WSL} environmentService {Environment service} other {Remote control}}, {status, select, connected {Connected} connecting {Connecting} restarting {Restarting} disconnected {Disconnected} offline {Offline} error {Connection failed} other {Couldn\\u2019t check status}}",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.newTask.computers.connectionStatus",
+   "text": "{status, select, connected {Connected} offline {Offline} other {Status unknown}}",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.newTask.computers.empty",
+   "text": "No matching computers",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.newTask.computers.makePrimary",
+   "text": "Make primary",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.newTask.computers.notAuthorized",
+   "text": "Not authorized",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.newTask.computers.retry",
+   "text": "Couldn\\u2019t load computers. Retry",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.newTask.computers.retryPartial",
+   "text": "Couldn\\u2019t refresh all computers. Retry",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.newTask.computerStatusTooltip",
+   "text": "{status, select, connected {Ready to use} connecting {Connecting\\u2026} restarting {Restarting\\u2026} disconnected {Disconnected} offline {Offline} error {Connection failed} other {Couldn\\u2019t check status}}",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.newTask.configureLocalEnvironment",
+   "text": "Additional settings",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.newTask.createEnvironment",
+   "text": "Create environment",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.newTask.defaultCloud",
+   "text": "Cloud",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.newTask.environmentGroup",
+   "text": "Cloud",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.newTask.location",
+   "text": "Location",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.newTask.manageComputers",
+   "text": "Manage",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.newTask.manageEnvironments",
+   "text": "Manage environments",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.newTask.manageRemote",
+   "text": "Manage",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.newTask.manageSsh",
+   "text": "Manage",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.newTask.moreCloudEnvironments",
+   "text": "More",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.newTask.newWorktree",
+   "text": "New worktree",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.newTask.noMatchingRemoteComputers",
+   "text": "No matching remote computers",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.newTask.noMatchingSshHosts",
+   "text": "No matching SSH hosts",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.newTask.otherDevicesWithDevice",
+   "text": "<group>Remote</group> <device>{deviceName}</device>",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.newTask.remoteCloudTooltip",
+   "text": "The agent runs in the cloud and uses {name} for commands",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.newTask.remoteConnectionFailed",
+   "text": "Connection failed",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.newTask.remoteGroup",
+   "text": "Remote",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.newTask.runAgentOnDevice",
+   "text": "Run agent on device",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.newTask.searchCloudPlaceholder",
+   "text": "Work in",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.newTask.searchEnvironments",
+   "text": "Search environments",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.newTask.searchLocations",
+   "text": "Search locations",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.newTask.searchRemotes",
+   "text": "Search remote computers",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.newTask.selectedExecutors",
+   "text": "{count} computers",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.newTask.sshGroup",
+   "text": "SSH",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.newTask.thisComputer",
+   "text": "This computer",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.newTask.workInCloud",
+   "text": "Work in the cloud",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.newTask.workOnRemoteComputer",
+   "text": "Work on a remote computer",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.newTask.worktree",
+   "text": "Worktree",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.newTask.workViaSsh",
+   "text": "Work via SSH",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.openAIForm.addFiles",
+   "text": "Upload files",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.openAIForm.addFolder",
+   "text": "Choose folder",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.openAIForm.fileSelectionFailed",
+   "text": "These files or folders could not be added",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.openAIForm.fileTypeRejected",
+   "text": "Choose a file of an allowed type",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.openAIForm.moreFiles",
+   "text": "Show more files",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.openAIForm.previousFiles",
+   "text": "Show previous files",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.openAIForm.removeFile",
+   "text": "Remove {filename}",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.openAIForm.unsupported.description",
+   "text": "{serverName} requested this form. You can skip it and keep going, or dismiss the request",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.openAIForm.unsupported.dismiss",
+   "text": "Dismiss",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.openAIForm.unsupported.skip",
+   "text": "Skip",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.openAIForm.unsupported.title",
+   "text": "This form isn\\u2019t supported in this version",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.openAIForm.uploadTile",
+   "text": "Upload",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.openAIForm.viewAll",
+   "text": "View all",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.permissionsDropdown.custom.autoReview.shortLabel",
+   "text": "Custom \\xb7 Auto-review",
+   "description": null,
+   "files": [
+    "307804.ad2af5d143.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.permissionsDropdown.custom.autoReview.tooltip",
+   "text": "Change permissions, automatic review enabled",
+   "description": null,
+   "files": [
+    "307804.ad2af5d143.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.permissionsDropdown.custom.description",
+   "text": "Uses permissions defined in config.toml",
+   "description": null,
+   "files": [
+    "307804.ad2af5d143.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.permissionsDropdown.custom.optionLabel",
+   "text": "Custom (config.toml)",
+   "description": null,
+   "files": [
+    "307804.ad2af5d143.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.permissionsDropdown.custom.shortLabel",
+   "text": "Custom",
+   "description": null,
+   "files": [
+    "307804.ad2af5d143.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.permissionsDropdown.default.approvalOptionLabel",
+   "text": "Ask for approval",
+   "description": null,
+   "files": [
+    "307804.ad2af5d143.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.permissionsDropdown.default.description",
+   "text": "Always ask to edit external files and use the internet",
+   "description": null,
+   "files": [
+    "307804.ad2af5d143.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.permissionsDropdown.disabledByConfig.tooltip",
+   "text": "Disabled in config.toml",
+   "description": null,
+   "files": [
+    "307804.ad2af5d143.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.permissionsDropdown.disabledByRequirements.tooltip",
+   "text": "Disabled by requirements.toml",
+   "description": null,
+   "files": [
+    "307804.ad2af5d143.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.permissionsDropdown.fullAccess.description",
+   "text": "Unrestricted access to the internet and any file on your computer",
+   "description": null,
+   "files": [
+    "307804.ad2af5d143.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.permissionsDropdown.fullAccess.optionLabel",
+   "text": "Full access",
+   "description": null,
+   "files": [
+    "307804.ad2af5d143.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.permissionsDropdown.guardianApproval.description",
+   "text": "Only ask for actions detected as potentially unsafe",
+   "description": null,
+   "files": [
+    "307804.ad2af5d143.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.permissionsDropdown.guardianApproval.optionLabel",
+   "text": "Approve for me",
+   "description": null,
+   "files": [
+    "307804.ad2af5d143.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.permissionsDropdown.loading.shortLabel",
+   "text": "Permissions",
+   "description": null,
+   "files": [
+    "307804.ad2af5d143.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.permissionsDropdown.managed.optionLabel",
+   "text": "Managed",
+   "description": null,
+   "files": [
+    "307804.ad2af5d143.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.permissionsDropdown.managed.tooltip",
+   "text": "Managed by enterprise policy",
+   "description": null,
+   "files": [
+    "307804.ad2af5d143.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.permissionsDropdown.profile.description",
+   "text": "Uses the permissions defined by this profile",
+   "description": null,
+   "files": [
+    "307804.ad2af5d143.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.permissionsDropdown.serverDefault.description",
+   "text": "Uses permissions resolved from your configuration",
+   "description": null,
+   "files": [
+    "307804.ad2af5d143.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.permissionsDropdown.title.chatgptDesktop",
+   "text": "How should ChatGPT actions be approved?",
+   "description": null,
+   "files": [
+    "307804.ad2af5d143.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.permissionsDropdown.trigger.tooltip",
+   "text": "Change permissions",
+   "description": null,
+   "files": [
+    "307804.ad2af5d143.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.permissionSelection.updateError",
+   "text": "Could not update permissions",
+   "description": null,
+   "files": [
+    "307804.ad2af5d143.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.realtime.microphonePermissionError",
+   "text": "Microphone access is required to start voice chat",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.remote.branch",
+   "text": "{branch}",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.remote.branchStartingPoint",
+   "text": "What branch should this chat start from?",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.remote.currentBranch",
+   "text": "{branch} (current)",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.remote.currentEditsSuffix.useLocal",
+   "text": "with local code changes",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.remote.errorLoadingBranches",
+   "text": "Error loading branches",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.remote.localBranchesSectionHeading",
+   "text": "Local branches",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.remote.localFileStateHeading",
+   "text": "Local file state",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.remote.remoteBranchesSectionHeading",
+   "text": "Remote branches",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.remote.retryLoadingBranches",
+   "text": "Retry loading branches",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.settingsRequest.cancel",
+   "text": "Cancel",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.settingsRequest.effort",
+   "text": "Reasoning effort",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.settingsRequest.limit",
+   "text": "Subagent limit",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.settingsRequest.makeDefault",
+   "text": "Make this my default",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.settingsRequest.occupiedSubagentLimit",
+   "text": "Enter {minimum, number} or more to cover the subagents already loaded or starting.",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.settingsRequest.subtitle",
+   "text": "ChatGPT suggested these changes based on your request.",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.settingsRequest.title",
+   "text": "Update settings for better results?",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.settingsRequest.updateDefaults",
+   "text": "Update my defaults",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.settingsRequest.updateSession",
+   "text": "Update for this session",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.slashCommands.dialogDescription",
+   "text": "Search and run slash commands",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.slashCommands.dialogLabel",
+   "text": "Slash command menu",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.slashCommands.inputPlaceholder",
+   "text": "Search",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.slashCommands.noResults",
+   "text": "No commands",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.team.searchPlaceholder",
+   "text": "Search",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.toolSuggestion.notNow",
+   "text": "Not now",
+   "description": null,
+   "files": [
+    "847740.46cb82fff3.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.urlAction.continue",
+   "text": "Continue",
+   "description": null,
+   "files": [
+    "847740.46cb82fff3.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.urlAction.openLink",
+   "text": "Open link",
+   "description": null,
+   "files": [
+    "847740.46cb82fff3.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.urlAction.requestedBy",
+   "text": "Requested by {serverName}",
+   "description": null,
+   "files": [
+    "847740.46cb82fff3.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.urlAction.title",
+   "text": "Action required",
+   "description": null,
+   "files": [
+    "847740.46cb82fff3.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.urlAction.urlLabel",
+   "text": "URL",
+   "description": null,
+   "files": [
+    "847740.46cb82fff3.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.userVerification.approve",
+   "text": "Approve with Touch ID",
+   "description": null,
+   "files": [
+    "847740.46cb82fff3.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.userVerification.authenticationFailed",
+   "text": "Biometric verification did not succeed. The request was cancelled",
+   "description": null,
+   "files": [
+    "847740.46cb82fff3.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.userVerification.authenticationFailedPending",
+   "text": "Biometric verification did not succeed. You can try again",
+   "description": null,
+   "files": [
+    "847740.46cb82fff3.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.userVerification.biometricsUnavailable",
+   "text": "Biometric verification is currently unavailable on this device",
+   "description": null,
+   "files": [
+    "847740.46cb82fff3.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.userVerification.cancel",
+   "text": "Cancel",
+   "description": null,
+   "files": [
+    "847740.46cb82fff3.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.userVerification.cancelled",
+   "text": "Identity verification was cancelled",
+   "description": null,
+   "files": [
+    "847740.46cb82fff3.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.userVerification.copyMobileLink",
+   "text": "Copy link",
+   "description": null,
+   "files": [
+    "847740.46cb82fff3.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.userVerification.credentialMissing",
+   "text": "No verification credential is available on this device",
+   "description": null,
+   "files": [
+    "847740.46cb82fff3.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.userVerification.deny",
+   "text": "Deny",
+   "description": null,
+   "files": [
+    "847740.46cb82fff3.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.userVerification.explanation",
+   "text": "Review this request before approving it with Touch ID",
+   "description": null,
+   "files": [
+    "847740.46cb82fff3.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.userVerification.failed",
+   "text": "Identity verification could not be completed. The request was cancelled",
+   "description": null,
+   "files": [
+    "847740.46cb82fff3.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.userVerification.failedPending",
+   "text": "Identity verification could not be completed. The request is still pending",
+   "description": null,
+   "files": [
+    "847740.46cb82fff3.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.userVerification.hideMobileQrCode",
+   "text": "Hide QR code",
+   "description": null,
+   "files": [
+    "847740.46cb82fff3.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.userVerification.interrupted",
+   "text": "Identity verification was interrupted",
+   "description": null,
+   "files": [
+    "847740.46cb82fff3.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.userVerification.interruptedPending",
+   "text": "Identity verification was interrupted. Try again",
+   "description": null,
+   "files": [
+    "847740.46cb82fff3.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.userVerification.mobileHandoffContinueTitle",
+   "text": "Continue this request",
+   "description": null,
+   "files": [
+    "847740.46cb82fff3.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.userVerification.mobileHandoffOpenInstructions",
+   "text": "Open the link and use the same ChatGPT account to continue",
+   "description": null,
+   "files": [
+    "847740.46cb82fff3.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.userVerification.mobileHandoffPending",
+   "text": "Opening the link doesn\\u2019t approve or cancel this request",
+   "description": null,
+   "files": [
+    "847740.46cb82fff3.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.userVerification.mobileHandoffQrInstructions",
+   "text": "Scan the QR code with your phone\\u2019s camera and use the same ChatGPT account to continue",
+   "description": null,
+   "files": [
+    "847740.46cb82fff3.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.userVerification.mobileHandoffQrLabel",
+   "text": "QR code to open this request on your phone",
+   "description": null,
+   "files": [
+    "847740.46cb82fff3.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.userVerification.mobileHandoffQrUnavailable",
+   "text": "The QR code couldn\\u2019t be displayed. Copy the link to open this request on your phone.",
+   "description": null,
+   "files": [
+    "847740.46cb82fff3.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.userVerification.mobileHandoffTitle",
+   "text": "Open this request on your phone",
+   "description": null,
+   "files": [
+    "847740.46cb82fff3.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.userVerification.openMobileLink",
+   "text": "Open link",
+   "description": null,
+   "files": [
+    "847740.46cb82fff3.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.userVerification.providerUnavailable",
+   "text": "Identity verification is unavailable for this request",
+   "description": null,
+   "files": [
+    "847740.46cb82fff3.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.userVerification.requestedBy",
+   "text": "Identity verification requested by {serverName}",
+   "description": null,
+   "files": [
+    "847740.46cb82fff3.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.userVerification.showMobileQrCode",
+   "text": "Show QR code",
+   "description": null,
+   "files": [
+    "847740.46cb82fff3.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.userVerification.timeout",
+   "text": "Identity verification timed out. The request was cancelled",
+   "description": null,
+   "files": [
+    "847740.46cb82fff3.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.userVerification.timeoutPending",
+   "text": "Identity verification timed out. You can try again",
+   "description": null,
+   "files": [
+    "847740.46cb82fff3.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.userVerification.waiting",
+   "text": "Waiting for Touch ID\\u2026",
+   "description": null,
+   "files": [
+    "847740.46cb82fff3.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.walletRequest.amountWithCurrencyCode",
+   "text": "{amount}\\xa0{currencyCode}",
+   "description": null,
+   "files": [
+    "677929.86d4b748ee.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.walletRequest.approveOnPhone",
+   "text": "Approve in ChatGPT on your phone",
+   "description": null,
+   "files": [
+    "677929.86d4b748ee.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.walletRequest.approvePurchase",
+   "text": "Approve",
+   "description": null,
+   "files": [
+    "677929.86d4b748ee.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.walletRequest.backToReview",
+   "text": "Back to purchase review",
+   "description": null,
+   "files": [
+    "677929.86d4b748ee.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.walletRequest.cancel",
+   "text": "Cancel",
+   "description": null,
+   "files": [
+    "677929.86d4b748ee.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.walletRequest.closeTaxTooltip",
+   "text": "Close tax information",
+   "description": null,
+   "files": [
+    "677929.86d4b748ee.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.walletRequest.condition",
+   "text": "Condition",
+   "description": null,
+   "files": [
+    "677929.86d4b748ee.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.walletRequest.deliveryDetails",
+   "text": "Delivery",
+   "description": null,
+   "files": [
+    "677929.86d4b748ee.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.walletRequest.deposit",
+   "text": "Deposit",
+   "description": null,
+   "files": [
+    "677929.86d4b748ee.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.walletRequest.destinationDetails",
+   "text": "Shipping address",
+   "description": null,
+   "files": [
+    "677929.86d4b748ee.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.walletRequest.enlargePurchaseQr",
+   "text": "Enlarge QR code",
+   "description": null,
+   "files": [
+    "847740.46cb82fff3.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.walletRequest.estimatedTaxDescription",
+   "text": "Final tax will be calculated at the moment of sale. May vary slightly.",
+   "description": null,
+   "files": [
+    "677929.86d4b748ee.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.walletRequest.estimatedTaxInfo",
+   "text": "About estimated tax",
+   "description": null,
+   "files": [
+    "677929.86d4b748ee.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.walletRequest.estimatedTaxTitle",
+   "text": "Tax is estimated",
+   "description": null,
+   "files": [
+    "677929.86d4b748ee.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.walletRequest.freeTrial",
+   "text": "Free trial",
+   "description": null,
+   "files": [
+    "677929.86d4b748ee.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.walletRequest.installment",
+   "text": "1st installment",
+   "description": null,
+   "files": [
+    "677929.86d4b748ee.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.walletRequest.invalidRequest",
+   "text": "This approval request couldn\\u2019t be displayed",
+   "description": null,
+   "files": [
+    "677929.86d4b748ee.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.walletRequest.itemQuantity",
+   "text": "{name} \\xd7 {quantity}",
+   "description": null,
+   "files": [
+    "677929.86d4b748ee.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.walletRequest.items",
+   "text": "Items",
+   "description": null,
+   "files": [
+    "677929.86d4b748ee.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.walletRequest.itemsAndMerchant",
+   "text": "<items>+ {count, plural, one {# other item} other {# other items}}</items> \\xb7 Paying {merchant}",
+   "description": null,
+   "files": [
+    "677929.86d4b748ee.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.walletRequest.loading",
+   "text": "Loading payment details\\u2026",
+   "description": null,
+   "files": [
+    "847740.46cb82fff3.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.walletRequest.maskedCard",
+   "text": "\\u2022\\u2022\\u2022\\u2022 {lastFour}",
+   "description": null,
+   "files": [
+    "677929.86d4b748ee.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.walletRequest.merchant",
+   "text": "Paying {merchant}",
+   "description": null,
+   "files": [
+    "677929.86d4b748ee.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.walletRequest.oneTimePayment",
+   "text": "One-time payment",
+   "description": null,
+   "files": [
+    "677929.86d4b748ee.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.walletRequest.openLaptopAndApprove",
+   "text": "If your laptop is closed, open it. Then select \\u201CApprove\\u201D to use Touch ID.",
+   "description": null,
+   "files": [
+    "677929.86d4b748ee.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.walletRequest.openLaptopAndRetryTouchId",
+   "text": "If your laptop is closed, open it. Then select \\u201CTry Touch ID again\\u201D.",
+   "description": null,
+   "files": [
+    "677929.86d4b748ee.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.walletRequest.otherItems",
+   "text": "+ {count, plural, one {# other item} other {# other items}}",
+   "description": null,
+   "files": [
+    "677929.86d4b748ee.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.walletRequest.payLater",
+   "text": "Pay later",
+   "description": null,
+   "files": [
+    "677929.86d4b748ee.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.walletRequest.paymentDetails",
+   "text": "Payment details",
+   "description": null,
+   "files": [
+    "677929.86d4b748ee.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.walletRequest.paymentType",
+   "text": "Type",
+   "description": null,
+   "files": [
+    "677929.86d4b748ee.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.walletRequest.phoneHandoffQrUnavailable",
+   "text": "The QR code couldn\\u2019t be displayed. Open ChatGPT on your phone using the same account to continue.",
+   "description": null,
+   "files": [
+    "847740.46cb82fff3.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.walletRequest.phoneHandoffTitle",
+   "text": "Scan code or open ChatGPT on your phone to complete your purchase",
+   "description": null,
+   "files": [
+    "847740.46cb82fff3.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.walletRequest.priceBreakdown",
+   "text": "Price breakdown",
+   "description": null,
+   "files": [
+    "677929.86d4b748ee.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.walletRequest.productDetails",
+   "text": "Item details",
+   "description": null,
+   "files": [
+    "677929.86d4b748ee.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.walletRequest.purchaseDetails",
+   "text": "Purchase details",
+   "description": null,
+   "files": [
+    "677929.86d4b748ee.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.walletRequest.recurringPayment",
+   "text": "Recurring payment",
+   "description": null,
+   "files": [
+    "677929.86d4b748ee.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.walletRequest.retryTouchId",
+   "text": "Try Touch ID again",
+   "description": null,
+   "files": [
+    "677929.86d4b748ee.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.walletRequest.returnDetails",
+   "text": "Returns",
+   "description": null,
+   "files": [
+    "677929.86d4b748ee.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.walletRequest.reviewPurchase",
+   "text": "Review purchase",
+   "description": null,
+   "files": [
+    "847740.46cb82fff3.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.walletRequest.seller",
+   "text": "Sold by {seller}",
+   "description": null,
+   "files": [
+    "677929.86d4b748ee.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.walletRequest.sellerDetails",
+   "text": "Seller details",
+   "description": null,
+   "files": [
+    "677929.86d4b748ee.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.walletRequest.shipping",
+   "text": "Shipping",
+   "description": null,
+   "files": [
+    "677929.86d4b748ee.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.walletRequest.subscription",
+   "text": "Subscription",
+   "description": null,
+   "files": [
+    "677929.86d4b748ee.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.walletRequest.summaryItemQuantity",
+   "text": "{quantity} \\xd7 {name}",
+   "description": null,
+   "files": [
+    "677929.86d4b748ee.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.walletRequest.termsAndConditions",
+   "text": "Terms and conditions",
+   "description": null,
+   "files": [
+    "677929.86d4b748ee.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.walletRequest.total",
+   "text": "Total",
+   "description": null,
+   "files": [
+    "677929.86d4b748ee.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.walletRequest.unavailable",
+   "text": "This purchase can\\u2019t be approved right now",
+   "description": null,
+   "files": [
+    "677929.86d4b748ee.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.walletRequest.verifying",
+   "text": "Verifying\\u2026",
+   "description": null,
+   "files": [
+    "677929.86d4b748ee.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.walletRequest.viewOnSellersWebsite",
+   "text": "View on seller\\u2019s website",
+   "description": null,
+   "files": [
+    "677929.86d4b748ee.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.walletRequest.wallet",
+   "text": "Wallet",
+   "description": null,
+   "files": [
+    "677929.86d4b748ee.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.worktreeEnvironment.create",
+   "text": "Create environment",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.worktreeEnvironment.default",
+   "text": "Default environment",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.worktreeEnvironment.error",
+   "text": "Error loading environments",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.worktreeEnvironment.loading",
+   "text": "Loading environments\\u2026",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.worktreeEnvironment.noEnvironmentOption",
+   "text": "Work without environment",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.worktreeEnvironment.projectSetupDescription",
+   "text": "Give Codex access to your project\\u2019s full dependencies and setup",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.worktreeEnvironment.reset",
+   "text": "Reset environment",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.worktreeEnvironment.search",
+   "text": "Search environments",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.worktreeEnvironment.settings",
+   "text": "Environment settings",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.worktreeEnvironment.setUpProject",
+   "text": "Set up project",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.worktreeEnvironment.title",
+   "text": "Environment",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.worktreeEnvironment.titleForRepository",
+   "text": "Environment \\xb7 {repoName}",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.worktreeEnvironment.tooltip",
+   "text": "Select a local environment",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.worktreeEnvironment.unavailableSelection",
+   "text": "Selected environment unavailable",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.worktreeOptions.branch",
+   "text": "Branch",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.worktreeOptions.environment",
+   "text": "Environment",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.worktreeSlashCommand.disableDescription",
+   "text": "Turn worktree mode off",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.worktreeSlashCommand.enableDescription",
+   "text": "Turn worktree mode on",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "computerUse.label",
+   "text": "Computer use",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "computerUse.nativeApps.desktop.loading",
+   "text": "Loading desktop apps\\u2026",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "computerUse.nativeApps.desktop.title",
+   "text": "Desktop apps",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "computerUse.nativeApps.mac.loading",
+   "text": "Loading Mac apps\\u2026",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "computerUse.nativeApps.mac.title",
+   "text": "Mac apps",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "computerUse.nativeApps.microsoftExcel.detail",
+   "text": "Live workbook control",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "computerUse.nativeApps.microsoftPowerPoint.detail",
+   "text": "Live presentation control",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "computerUse.nativeApps.microsoftWord.detail",
+   "text": "Live document control",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "connectionStatus.disabledSettings",
+   "text": "Computer disabled. Enable it in Settings",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dictation.setup.checking",
+   "text": "Checking macOS permissions\\u2026",
+   "description": null,
+   "files": [
+    "95371.8828edb230.js",
+    "96823.6a88cf2e66.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "dictation.setup.checkingShortcut",
+   "text": "Checking shortcut\\u2026",
+   "description": null,
+   "files": [
+    "95371.8828edb230.js",
+    "96823.6a88cf2e66.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "dictation.setup.demo.again",
+   "text": "Press and hold to try again",
+   "description": null,
+   "files": [
+    "95371.8828edb230.js",
+    "96823.6a88cf2e66.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "dictation.setup.demo.allowMicrophone",
+   "text": "Allow your microphone",
+   "description": null,
+   "files": [
+    "95371.8828edb230.js",
+    "96823.6a88cf2e66.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "dictation.setup.demo.busy",
+   "text": "Microphone in use",
+   "description": null,
+   "files": [
+    "95371.8828edb230.js",
+    "96823.6a88cf2e66.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "dictation.setup.demo.done",
+   "text": "Just like that",
+   "description": null,
+   "files": [
+    "95371.8828edb230.js",
+    "96823.6a88cf2e66.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "dictation.setup.demo.finishing",
+   "text": "Finishing up",
+   "description": null,
+   "files": [
+    "95371.8828edb230.js",
+    "96823.6a88cf2e66.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "dictation.setup.demo.hold",
+   "text": "Press and hold to speak",
+   "description": null,
+   "files": [
+    "95371.8828edb230.js",
+    "96823.6a88cf2e66.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "dictation.setup.demo.inserted",
+   "text": "Release to insert",
+   "description": null,
+   "files": [
+    "95371.8828edb230.js",
+    "96823.6a88cf2e66.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "dictation.setup.demo.listening",
+   "text": "Listening",
+   "description": null,
+   "files": [
+    "95371.8828edb230.js",
+    "96823.6a88cf2e66.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "dictation.setup.demo.loadFailed",
+   "text": "Couldn\\u2019t load the dictation trial",
+   "description": null,
+   "files": [
+    "95371.8828edb230.js",
+    "96823.6a88cf2e66.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "dictation.setup.demo.loading",
+   "text": "Getting ready",
+   "description": null,
+   "files": [
+    "95371.8828edb230.js",
+    "96823.6a88cf2e66.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "dictation.setup.demo.loadingGuidance",
+   "text": "Just a moment",
+   "description": null,
+   "files": [
+    "95371.8828edb230.js",
+    "96823.6a88cf2e66.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "dictation.setup.demo.noteTitle",
+   "text": "Weekend plans",
+   "description": null,
+   "files": [
+    "95371.8828edb230.js",
+    "96823.6a88cf2e66.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "dictation.setup.demo.retry",
+   "text": "Try again",
+   "description": null,
+   "files": [
+    "95371.8828edb230.js",
+    "96823.6a88cf2e66.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "dictation.setup.demo.starting",
+   "text": "Getting ready",
+   "description": null,
+   "files": [
+    "95371.8828edb230.js",
+    "96823.6a88cf2e66.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "dictation.setup.demo.try",
+   "text": "Try it",
+   "description": null,
+   "files": [
+    "95371.8828edb230.js",
+    "96823.6a88cf2e66.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "dictation.setup.demo.tryKey",
+   "text": "Hold the {shortcut} button to try dictation",
+   "description": null,
+   "files": [
+    "95371.8828edb230.js",
+    "96823.6a88cf2e66.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "dictation.setup.demo.wait",
+   "text": "Just a moment",
+   "description": null,
+   "files": [
+    "95371.8828edb230.js",
+    "96823.6a88cf2e66.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "dictation.setup.error",
+   "text": "Couldn\\u2019t complete dictation setup. Try again.",
+   "description": null,
+   "files": [
+    "95371.8828edb230.js",
+    "96823.6a88cf2e66.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "dictation.setup.openSettings",
+   "text": "Open Settings",
+   "description": null,
+   "files": [
+    "95371.8828edb230.js",
+    "96823.6a88cf2e66.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "dictation.setup.permissionsRequired",
+   "text": "Allow all three permissions below, then try again",
+   "description": null,
+   "files": [
+    "95371.8828edb230.js",
+    "96823.6a88cf2e66.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "dictation.setup.readFailed",
+   "text": "Couldn\\u2019t check macOS permissions. Try again.",
+   "description": null,
+   "files": [
+    "95371.8828edb230.js",
+    "96823.6a88cf2e66.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "dictation.setup.retry",
+   "text": "Try again",
+   "description": null,
+   "files": [
+    "95371.8828edb230.js",
+    "96823.6a88cf2e66.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "dictation.setup.shortcutConflict",
+   "text": "This shortcut is already in use. Choose another shortcut in Settings \\u2192 Voice, then return to setup.",
+   "description": null,
+   "files": [
+    "95371.8828edb230.js",
+    "96823.6a88cf2e66.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "dictation.setup.shortcutNotReady",
+   "text": "Your shortcut hasn\\u2019t connected yet. Try again, or reopen the app if macOS asks you to.",
+   "description": null,
+   "files": [
+    "95371.8828edb230.js",
+    "96823.6a88cf2e66.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "dictation.setup.shortcutUnavailable",
+   "text": "Couldn\\u2019t enable this shortcut. Close other app instances using dictation, or choose another shortcut in Settings \\u2192 Voice.",
+   "description": null,
+   "files": [
+    "95371.8828edb230.js",
+    "96823.6a88cf2e66.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "dictation.setup.trialShortcut",
+   "text": "Use Fn for this demo. Your shortcut in other apps is {shortcut}.",
+   "description": null,
+   "files": [
+    "95371.8828edb230.js",
+    "96823.6a88cf2e66.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "dictation.setup.unavailable",
+   "text": "Global dictation isn\\u2019t available in this app right now",
+   "description": null,
+   "files": [
+    "95371.8828edb230.js",
+    "96823.6a88cf2e66.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "dictation.setupPrototype.accessibility",
+   "text": "Accessibility",
+   "description": null,
+   "files": [
+    "95371.8828edb230.js",
+    "96823.6a88cf2e66.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "dictation.setupPrototype.accessibilityReason",
+   "text": "Allows ChatGPT to insert dictated text into the app you\\u2019re using",
+   "description": null,
+   "files": [
+    "95371.8828edb230.js",
+    "96823.6a88cf2e66.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "dictation.setupPrototype.allow",
+   "text": "Allow",
+   "description": null,
+   "files": [
+    "95371.8828edb230.js",
+    "96823.6a88cf2e66.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "dictation.setupPrototype.done",
+   "text": "Done",
+   "description": null,
+   "files": [
+    "95371.8828edb230.js",
+    "96823.6a88cf2e66.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "dictation.setupPrototype.inputMonitoring",
+   "text": "Input Monitoring",
+   "description": null,
+   "files": [
+    "95371.8828edb230.js",
+    "96823.6a88cf2e66.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "dictation.setupPrototype.inputMonitoringReason",
+   "text": "Allows ChatGPT to recognize your shortcut across apps",
+   "description": null,
+   "files": [
+    "95371.8828edb230.js",
+    "96823.6a88cf2e66.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "dictation.setupPrototype.microphone",
+   "text": "Microphone",
+   "description": null,
+   "files": [
+    "95371.8828edb230.js",
+    "96823.6a88cf2e66.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "dictation.setupPrototype.microphoneReason",
+   "text": "Allows ChatGPT to record your voice for dictation",
+   "description": null,
+   "files": [
+    "95371.8828edb230.js",
+    "96823.6a88cf2e66.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "dictation.setupPrototype.permissionAllowed",
+   "text": "Done",
+   "description": null,
+   "files": [
+    "95371.8828edb230.js",
+    "96823.6a88cf2e66.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "dictation.setupPrototype.title",
+   "text": "Dictate anywhere",
+   "description": null,
+   "files": [
+    "95371.8828edb230.js",
+    "96823.6a88cf2e66.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "environmentPicker.loading",
+   "text": "Loading locations\\u2026",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "environmentSetup.repositoryPicker.connectProvider.unavailable",
+   "text": "{provider} could not be loaded. Try again",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "home.artifactTemplates.useTemplate.prompt",
+   "text": "Use the {templateName} template.",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "localConversation.moveThread.destination.remoteChecking",
+   "text": "Checking this host for a matching project",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "localConversation.moveThread.destination.remoteLookupFailed",
+   "text": "Couldn\\u2019t inspect this host for a matching project",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "localConversation.moveThread.destination.thisComputer",
+   "text": "this computer",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "localConversation.moveThread.disabled.finishCurrentHandoff",
+   "text": "Finish the current handoff before starting another",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "localConversation.moveToRemoteHostWorktree.label",
+   "text": "Remote \\xb7 {host}",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "localConversation.threadHandoff.tooltip.viewProgress",
+   "text": "View progress",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "localConversation.toolActivity.active.command.ran",
+   "text": "<action>Ran command</action>",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "localConversation.toolActivity.active.command.ran.detail",
+   "text": "<action>Ran</action> <detail>{command}</detail>",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "localConversation.toolActivity.active.command.running",
+   "text": "<action>Running command</action>",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "localConversation.toolActivity.active.command.running.detail",
+   "text": "<action>Running</action> <detail>{command}</detail>",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "localConversation.toolActivity.active.command.stopped",
+   "text": "<action>Stopped command</action>",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "localConversation.toolActivity.active.command.stopped.detail",
+   "text": "<action>Stopped</action> <detail>{command}</detail>",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "localConversation.toolActivity.active.list.files",
+   "text": "<action>Listing</action> <detail>files</detail>",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "localConversation.toolActivity.active.list.folder",
+   "text": "<action>Listing</action> <detail>files in {folder} folder</detail>",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "localConversation.toolActivity.active.read",
+   "text": "<action>Reading</action> <detail>{target}</detail>",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "localConversation.toolActivity.active.readInternalKnowledge",
+   "text": "<action>Reading</action> <detail>Internal Knowledge</detail>",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "localConversation.toolActivity.active.readSkill",
+   "text": "<action>Reading</action> <detail>{skillName} skill</detail>",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "localConversation.toolActivity.active.search.files",
+   "text": "<action>Searching</action> <detail>files</detail>",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "localConversation.toolActivity.active.search.folder",
+   "text": "<action>Searching</action> <detail>files in {folder} folder</detail>",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "localConversation.toolActivity.active.search.query",
+   "text": "<action>Searching</action> <detail>for {query}</detail>",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "mcpConfirmation.cancel",
+   "text": "Cancel",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "mcpConfirmation.cloudEnvironment.allowUnrestrictedInternet",
+   "text": "Allow unrestricted public internet access",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "mcpConfirmation.cloudEnvironment.apply",
+   "text": "Apply changes",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "mcpConfirmation.cloudEnvironment.checkoutFolder",
+   "text": "Checkout folder {path}",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "mcpConfirmation.cloudEnvironment.checkoutRefresh",
+   "text": "{refresh, select, true {Refresh on startup} other {Skip refresh on startup}}",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "mcpConfirmation.cloudEnvironment.extraCheckout",
+   "text": "Create local branch {branch} from {ref}",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "mcpConfirmation.cloudEnvironment.gitRef",
+   "text": "Git ref",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "mcpConfirmation.cloudEnvironment.moreEntries",
+   "text": "+{count, number} more",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "mcpConfirmation.cloudEnvironment.networkSecretChange",
+   "text": "{clear, select, true {Remove all network secret bindings} other {Replace network secret bindings}}",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "mcpConfirmation.cloudEnvironment.networkSecretDetail",
+   "text": "{binding}\\nCan be sent to {domains}",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "mcpConfirmation.cloudEnvironment.networkSecretLabel",
+   "text": "{name} ({variable})",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "mcpConfirmation.cloudEnvironment.proposedChanges",
+   "text": "Proposed changes",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "mcpConfirmation.cloudEnvironment.repositoryChange",
+   "text": "{clear, select, true {Remove all repository checkouts} other {Replace repository checkouts}}",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "mcpConfirmation.cloudEnvironment.restrictInternet",
+   "text": "Allow public internet access only to",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "mcpConfirmation.cloudEnvironment.restrictInternetWithPackageManagers",
+   "text": "{hasDomains, select, true {Allow public internet access only to package managers and listed domains} other {Allow public internet access only to package manager domains}}",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "mcpConfirmation.cloudEnvironment.runtimeVariableChange",
+   "text": "{clear, select, true {Remove all configured environment variables} other {Replace configured environment variables}}",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "mcpConfirmation.cloudEnvironment.title",
+   "text": "Change cloud environment?",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "mcpConfirmation.cloudEnvironment.trigger",
+   "text": "Review environment changes",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "mcpConfirmation.cloudEnvironment.turnOffInternet",
+   "text": "Turn off public internet access",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "mcpConfirmation.cloudEnvironment.vaultBindingDetail",
+   "text": "{optional, select, true {Optional} other {Required}} \\xb7 Vault item {vaultItem}",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "mcpConfirmation.completed",
+   "text": "Completed",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "mcpConfirmation.details",
+   "text": "Details",
+   "description": null,
+   "files": [
+    "183046.efc6380c93.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "pages.mentions.chatsSection",
+   "text": "Chats",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "pages.mentions.filesSection",
+   "text": "Files",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "petOverlay.closeMini",
+   "text": "Close Mini",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "petOverlay.hideMini",
+   "text": "Hide Mini",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "petOverlay.mascotLabel",
+   "text": "{petName} pet",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "petOverlay.settings",
+   "text": "Settings",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.codexStatus.additionalTools",
+   "text": "+{count} more",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.codexStatus.editingFiles",
+   "text": "Editing {count, plural, =0 {files} one {a file} other {# files}}",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.codexStatus.runningCommand",
+   "text": "Running command",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.codexStatus.searchingWeb",
+   "text": "Searching the web",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.codexStatus.searchingWebFor",
+   "text": "Searching the web for {query}",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.codexStatus.thinking",
+   "text": "Thinking",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.codexStatus.waitingForThread",
+   "text": "Waiting for chat",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.taskCreated.body",
+   "text": "Working on delegated request",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.taskCreated.title",
+   "text": "Created chat",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.taskCreatedWithTitle.title",
+   "text": "Created chat: {title}",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.taskMessageSent.title",
+   "text": "Message sent",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.taskMessageSentWithTitle.title",
+   "text": "Sent to {title}",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.taskReturned.title",
+   "text": "Task returned",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.taskReturnedWithTitle.title",
+   "text": "Returned from {title}",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.taskUpdate.completed",
+   "text": "Task finished",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.taskUpdate.failed",
+   "text": "Task failed",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.taskUpdate.generic",
+   "text": "Task sent an update",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.taskUpdate.interrupted",
+   "text": "Task was interrupted",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.taskUpdate.notFound",
+   "text": "Chat is no longer available",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.taskUpdate.running",
+   "text": "Task is still working",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.taskUpdate.stopped",
+   "text": "Task stopped",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.taskUpdate.title",
+   "text": "Task update",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.taskUpdateWithTitle.title",
+   "text": "Update from {title}",
+   "description": null,
+   "files": [
+    "962706.d693bfdca0.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.aeonComposer.environmentSelection",
+   "text": "Environment: {environment}",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.aeonComposer.selectEnvironment",
+   "text": "Select environment",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.aeonCreationTarget.environmentLoadError",
+   "text": "Couldn\\u2019t load environments",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.aeonCreationTarget.executorConnected",
+   "text": "Connected",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.aeonCreationTarget.executorNotConnected",
+   "text": "Not connected",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.aeonCreationTarget.noEnvironment",
+   "text": "No environment",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.aeonCreationTarget.noEnvironments",
+   "text": "No environments available",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.aeonCreationTarget.retryEnvironmentLoad",
+   "text": "Retry",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.cloudThreadPrototype.environmentPicker.create",
+   "text": "Create new",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.cloudThreadPrototype.environmentPicker.search",
+   "text": "Search environments",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.cloudThreadPrototype.menuLabel",
+   "text": "Cloud",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.cloudThreadPrototype.runLocation",
+   "text": "Cloud",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.cloudV2.savedConfigs.noMatches",
+   "text": "No published environments",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.cloudV2.savedConfigs.picker.empty",
+   "text": "No published environments",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.cloudV2.savedConfigs.picker.error",
+   "text": "Couldn\\u2019t load environments",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.cloudV2.savedConfigs.retry",
+   "text": "Retry",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.cloudV2.savedConfigs.signIn",
+   "text": "Sign in to load saved environments",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.environmentSetup.repositoryPicker.blockedGuidance.provider",
+   "text": "{provider} isn\\u2019t enabled in this workspace<br></br>Ask a workspace admin to enable the {provider} plugin",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.environmentSetup.repositoryPicker.connectAction.provider",
+   "text": "Connect {provider}",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.environmentSetup.repositoryPicker.connectionError.provider",
+   "text": "{provider} connections couldn\\u2019t load",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.environmentSetup.repositoryPicker.reconnectAction.provider",
+   "text": "Reconnect {provider}",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.environmentSetup.repositoryPicker.retryConnection",
+   "text": "Try again",
+   "description": null,
+   "files": [
+    "385331.cfb7a51177.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "settings.agent.speed.label",
+   "text": "Speed",
+   "description": null,
+   "files": [
+    "491653.440caa1080.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sidebar.threadMove.remoteFolderRequired",
+   "text": "Choose a remote project that includes the current project\\u2019s folder",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sidebar.threadMove.saveFailed",
+   "text": "Couldn\\u2019t move chat",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sidebar.threadProjectMoveConfirmation.bodyWithFolderList",
+   "text": "All chats in {projectName} will gain access to these folders:",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sidebar.threadProjectMoveConfirmation.cancel",
+   "text": "Cancel",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sidebar.threadProjectMoveConfirmation.continue",
+   "text": "Continue",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sidebar.threadProjectMoveConfirmation.title",
+   "text": "Add folders to {projectName}?",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sidebarElectron.connectionStatus.connectionFailed",
+   "text": "Connection failed",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sidebarElectron.connectionStatus.reconnecting",
+   "text": "Reconnecting\\u2026",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sidebarElectron.projectsNavLink",
+   "text": "Projects",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "space.list.loadMore",
+   "text": "Load more",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "space.list.retryPersonalPages",
+   "text": "Retry pages",
+   "description": null,
+   "files": [
+    "923712.0572ee652e.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "threadPage.remoteConnectionStatusBadge.connected",
+   "text": "Connected",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "threadPage.remoteConnectionStatusBadge.connecting",
+   "text": "Connecting",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "threadPage.remoteConnectionStatusBadge.disconnected",
+   "text": "Disconnected",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "threadPage.remoteConnectionStatusBadge.error",
+   "text": "Error",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "threadPage.remoteConnectionStatusBadge.goToSettings",
+   "text": "See Settings to connect",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "threadPage.remoteConnectionStatusBadge.installCodex",
+   "text": "Install Codex CLI",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "threadPage.remoteConnectionStatusBadge.installingCodex",
+   "text": "Installing\\u2026",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "threadPage.remoteConnectionStatusBadge.login",
+   "text": "Sign in to Codex",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "threadPage.remoteConnectionStatusBadge.reconnect",
+   "text": "Reconnect",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "threadPage.remoteConnectionStatusBadge.remoteCodexNotFound",
+   "text": "Codex CLI not installed",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "threadPage.remoteConnectionStatusBadge.restarting",
+   "text": "Restarting",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "threadPage.remoteConnectionStatusBadge.restartNow",
+   "text": "Restart now",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "threadPage.remoteConnectionStatusBadge.restartNowTooltip",
+   "text": "Restarting will stop the running Codex CLI process and any ongoing tasks on this remote host",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "threadPage.remoteConnectionStatusBadge.restartRequired",
+   "text": "Restart required",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "threadPage.remoteConnectionStatusBadge.unauthed",
+   "text": "Login required",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "threadPage.remoteConnectionStatusBadge.updateCodex",
+   "text": "Update Codex CLI",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "threadPage.remoteConnectionStatusBadge.updateRequired",
+   "text": "Update required",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "threadPage.remoteConnectionStatusBadge.updateWslCodexMessage",
+   "text": "Codex CLI in WSL is out of date. Open your WSL distro and update the Codex CLI to {minRequiredVersion} or newer. Current version: {currentVersion}",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "threadPage.remoteConnectionStatusBadge.updatingCodex",
+   "text": "Updating\\u2026",
+   "description": null,
+   "files": [
+    "534700.82a27650fb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "work.cloudReviewer.ask",
+   "text": "Ask me when a cloud computer action needs approval",
+   "description": null,
+   "files": [
+    "307804.ad2af5d143.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "work.cloudReviewer.auto",
+   "text": "Let ChatGPT review requests for additional access",
+   "description": null,
+   "files": [
+    "307804.ad2af5d143.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "work.cloudReviewer.fullAccess",
+   "text": "Full access is unavailable in the cloud",
+   "description": null,
+   "files": [
+    "307804.ad2af5d143.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "work.cloudReviewer.inherit",
+   "text": "Use chat settings",
+   "description": null,
+   "files": [
+    "307804.ad2af5d143.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "work.cloudReviewer.inheritDescription",
+   "text": "Use this chat\\u2019s approval settings or the Work default for a new chat",
+   "description": null,
+   "files": [
+    "307804.ad2af5d143.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "work.cloudReviewer.unavailable",
+   "text": "Reviewer unavailable",
+   "description": null,
+   "files": [
+    "307804.ad2af5d143.js"
+   ],
+   "file_count": 1
+  }
+ ],
+ "imports": [],
+ "hot_props": [
+  {
+   "name": "children",
+   "count": 1203
+  },
+  {
+   "name": "id",
+   "count": 865
+  },
+  {
+   "name": "className",
+   "count": 861
+  },
+  {
+   "name": "defaultMessage",
+   "count": 760
+  },
+  {
+   "name": "x",
+   "count": 257
+  },
+  {
+   "name": "y",
+   "count": 251
+  },
+  {
+   "name": "height",
+   "count": 234
+  },
+  {
+   "name": "width",
+   "count": 219
+  },
+  {
+   "name": "disabled",
+   "count": 195
+  },
+  {
+   "name": "null",
+   "count": 194
+  },
+  {
+   "name": "title",
+   "count": 164
+  },
+  {
+   "name": "hostId",
+   "count": 162
+  },
+  {
+   "name": "type",
+   "count": 150
+  },
+  {
+   "name": "label",
+   "count": 138
+  },
+  {
+   "name": "kind",
+   "count": 112
+  },
+  {
+   "name": "onClick",
+   "count": 100
+  },
+  {
+   "name": "size",
+   "count": 92
+  },
+  {
+   "name": "query",
+   "count": 86
+  },
+  {
+   "name": "value",
+   "count": 83
+  },
+  {
+   "name": "icon",
+   "count": 81
+  },
+  {
+   "name": "name",
+   "count": 77
+  },
+  {
+   "name": "isLoading",
+   "count": 77
+  },
+  {
+   "name": "onSelect",
+   "count": 74
+  },
+  {
+   "name": "conversationId",
+   "count": 73
+  },
+  {
+   "name": "enabled",
+   "count": 72
+  },
+  {
+   "name": "fill",
+   "count": 69
+  },
+  {
+   "name": "color",
+   "count": 69
+  },
+  {
+   "name": "ref",
+   "count": 68
+  },
+  {
+   "name": "values",
+   "count": 64
+  },
+  {
+   "name": "error",
+   "count": 62
+  },
+  {
+   "name": "status",
+   "count": 62
+  },
+  {
+   "name": "items",
+   "count": 62
+  },
+  {
+   "name": "top",
+   "count": 59
+  },
+  {
+   "name": "left",
+   "count": 59
+  },
+  {
+   "name": "style",
+   "count": 59
+  },
+  {
+   "name": "duration",
+   "count": 58
+  },
+  {
+   "name": "asset",
+   "count": 56
+  },
+  {
+   "name": "get",
+   "count": 56
+  },
+  {
+   "name": "opacity",
+   "count": 56
+  },
+  {
+   "name": "presentation",
+   "count": 55
+  },
+  {
+   "name": "viewBox",
+   "count": 54
+  },
+  {
+   "name": "d",
+   "count": 54
+  },
+  {
+   "name": "variant",
+   "count": 54
+  },
+  {
+   "name": "role",
+   "count": 54
+  },
+  {
+   "name": "frame",
+   "count": 54
+  },
+  {
+   "name": "data",
+   "count": 52
+  },
+  {
+   "name": "onOpenChange",
+   "count": 50
+  },
+  {
+   "name": "sections",
+   "count": 50
+  },
+  {
+   "name": "autoFocus",
+   "count": 45
+  },
+  {
+   "name": "source",
+   "count": 42
+  },
+  {
+   "name": "safe",
+   "count": 42
+  },
+  {
+   "name": "e",
+   "count": 40
+  },
+  {
+   "name": "onChange",
+   "count": 40
+  },
+  {
+   "name": "description",
+   "count": 40
+  },
+  {
+   "name": "cwd",
+   "count": 40
+  },
+  {
+   "name": "target",
+   "count": 39
+  },
+  {
+   "name": "body",
+   "count": 37
+  },
+  {
+   "name": "content",
+   "count": 36
+  },
+  {
+   "name": "scope",
+   "count": 36
+  },
+  {
+   "name": "permissionSelection",
+   "count": 36
+  },
+  {
+   "name": "action",
+   "count": 35
+  },
+  {
+   "name": "key",
+   "count": 35
+  },
+  {
+   "name": "roots",
+   "count": 35
+  },
+  {
+   "name": "open",
+   "count": 34
+  },
+  {
+   "name": "foreground",
+   "count": 34
+  },
+  {
+   "name": "detail",
+   "count": 33
+  },
+  {
+   "name": "selected",
+   "count": 32
+  },
+  {
+   "name": "path",
+   "count": 32
+  },
+  {
+   "name": "subtitle",
+   "count": 32
+  },
+  {
+   "name": "tooltipText",
+   "count": 32
+  },
+  {
+   "name": "initial",
+   "count": 32
+  },
+  {
+   "name": "transition",
+   "count": 32
+  },
+  {
+   "name": "isError",
+   "count": 31
+  },
+  {
+   "name": "projectId",
+   "count": 31
+  },
+  {
+   "name": "message",
+   "count": 30
+  },
+  {
+   "name": "bounds",
+   "count": 30
+  },
+  {
+   "name": "right",
+   "count": 30
+  },
+  {
+   "name": "compact",
+   "count": 29
+  },
+  {
+   "name": "isExpanded",
+   "count": 29
+  },
+  {
+   "name": "layout",
+   "count": 28
+  },
+  {
+   "name": "canvas",
+   "count": 28
+  },
+  {
+   "name": "paint",
+   "count": 28
+  },
+  {
+   "name": "optical",
+   "count": 28
+  },
+  {
+   "name": "shape",
+   "count": 28
+  },
+  {
+   "name": "bottom",
+   "count": 28
+  },
+  {
+   "name": "capabilities",
+   "count": 28
+  },
+  {
+   "name": "state",
+   "count": 28
+  },
+  {
+   "name": "ease",
+   "count": 28
+  },
+  {
+   "name": "animate",
+   "count": 28
+  },
+  {
+   "name": "inkBounds",
+   "count": 27
+  },
+  {
+   "name": "visualBounds",
+   "count": 27
+  },
+  {
+   "name": "center",
+   "count": 27
+  },
+  {
+   "name": "insets",
+   "count": 27
+  },
+  {
+   "name": "anchors",
+   "count": 27
+  },
+  {
+   "name": "ink",
+   "count": 27
+  },
+  {
+   "name": "onKeyDown",
+   "count": 26
+  },
+  {
+   "name": "invalid",
+   "count": 26
+  },
+  {
+   "name": "radius",
+   "count": 25
+  },
+  {
+   "name": "n",
+   "count": 25
+  },
+  {
+   "name": "threadId",
+   "count": 25
+  },
+  {
+   "name": "sensitive",
+   "count": 25
+  },
+  {
+   "name": "tone",
+   "count": 25
+  },
+  {
+   "name": "signal",
+   "count": 25
+  },
+  {
+   "name": "shouldReduceMotion",
+   "count": 25
+  },
+  {
+   "name": "intl",
+   "count": 25
+  },
+  {
+   "name": "operation",
+   "count": 25
+  },
+  {
+   "name": "plugin",
+   "count": 25
+  },
+  {
+   "name": "xmlns",
+   "count": 24
+  },
+  {
+   "name": "searchQuery",
+   "count": 24
+  },
+  {
+   "name": "emptyState",
+   "count": 24
+  },
+  {
+   "name": "ariaLabel",
+   "count": 23
+  },
+  {
+   "name": "active",
+   "count": 23
+  },
+  {
+   "name": "requestId",
+   "count": 22
+  },
+  {
+   "name": "model",
+   "count": 22
+  },
+  {
+   "name": "shortcut",
+   "count": 22
+  },
+  {
+   "name": "triggerButton",
+   "count": 21
+  },
+  {
+   "name": "text",
+   "count": 21
+  },
+  {
+   "name": "hostConfig",
+   "count": 21
+  },
+  {
+   "name": "notification",
+   "count": 21
+  },
+  {
+   "name": "options",
+   "count": 20
+  },
+  {
+   "name": "src",
+   "count": 20
+  },
+  {
+   "name": "summary",
+   "count": 20
+  },
+  {
+   "name": "nativeSurfaceId",
+   "count": 20
+  },
+  {
+   "name": "fallback",
+   "count": 19
+  },
+  {
+   "name": "server",
+   "count": 19
+  },
+  {
+   "name": "availablePermissionSelections",
+   "count": 19
+  },
+  {
+   "name": "LeftIcon",
+   "count": 19
+  },
+  {
+   "name": "queryKey",
+   "count": 19
+  },
+  {
+   "name": "useProNaming",
+   "count": 19
+  },
+  {
+   "name": "copy",
+   "count": 19
+  },
+  {
+   "name": "alt",
+   "count": 18
+  },
+  {
+   "name": "placeholder",
+   "count": 18
+  },
+  {
+   "name": "onClose",
+   "count": 18
+  },
+  {
+   "name": "href",
+   "count": 18
+  },
+  {
+   "name": "collapse",
+   "count": 18
+  },
+  {
+   "name": "score",
+   "count": 18
+  },
+  {
+   "name": "scale",
+   "count": 18
+  },
+  {
+   "name": "placement",
+   "count": 18
+  },
+  {
+   "name": "searchTerms",
+   "count": 18
+  },
+  {
+   "name": "composerController",
+   "count": 18
+  },
+  {
+   "name": "onCancel",
+   "count": 17
+  },
+  {
+   "name": "actions",
+   "count": 17
+  },
+  {
+   "name": "intent",
+   "count": 17
+  },
+  {
+   "name": "itemId",
+   "count": 17
+  },
+  {
+   "name": "loading",
+   "count": 16
+  },
+  {
+   "name": "align",
+   "count": 16
+  },
+  {
+   "name": "a",
+   "count": 16
+  },
+  {
+   "name": "rightIconAsset",
+   "count": 16
+  },
+  {
+   "name": "surface",
+   "count": 16
+  },
+  {
+   "name": "project",
+   "count": 16
+  },
+  {
+   "name": "displayName",
+   "count": 16
+  },
+  {
+   "name": "mascot",
+   "count": 16
+  },
+  {
+   "name": "onSubmit",
+   "count": 15
+  },
+  {
+   "name": "errorAnalytics",
+   "count": 15
+  },
+  {
+   "name": "toastId",
+   "count": 15
+  },
+  {
+   "name": "i",
+   "count": 15
+  },
+  {
+   "name": "disabledReason",
+   "count": 15
+  },
+  {
+   "name": "agentMode",
+   "count": 15
+  },
+  {
+   "name": "isFetching",
+   "count": 15
+  },
+  {
+   "name": "progress",
+   "count": 15
+  },
+  {
+   "name": "side",
+   "count": 15
+  },
+  {
+   "name": "inert",
+   "count": 15
+  },
+  {
+   "name": "projectName",
+   "count": 15
+  },
+  {
+   "name": "staleTime",
+   "count": 15
+  },
+  {
+   "name": "onAnimationFrame",
+   "count": 15
+  },
+  {
+   "name": "threadDetailLevel",
+   "count": 15
+  },
+  {
+   "name": "onRunNotificationAction",
+   "count": 15
+  },
+  {
+   "name": "isSubmitting",
+   "count": 14
+  },
+  {
+   "name": "field",
+   "count": 14
+  },
+  {
+   "name": "category",
+   "count": 14
+  },
+  {
+   "name": "count",
+   "count": 14
+  },
+  {
+   "name": "indicator",
+   "count": 14
+  },
+  {
+   "name": "environmentId",
+   "count": 14
+  },
+  {
+   "name": "selection",
+   "count": 14
+  },
+  {
+   "name": "connectorId",
+   "count": 14
+  },
+  {
+   "name": "refetch",
+   "count": 14
+  },
+  {
+   "name": "workspaceRoot",
+   "count": 14
+  },
+  {
+   "name": "servers",
+   "count": 14
+  },
+  {
+   "name": "insertMention",
+   "count": 14
+  },
+  {
+   "name": "mentionState",
+   "count": 14
+  },
+  {
+   "name": "schema",
+   "count": 13
+  },
+  {
+   "name": "InputFrame",
+   "count": 13
+  },
+  {
+   "name": "draft",
+   "count": 13
+  },
+  {
+   "name": "expanded",
+   "count": 13
+  },
+  {
+   "name": "categoryLabel",
+   "count": 13
+  },
+  {
+   "name": "tooltipSide",
+   "count": 13
+  },
+  {
+   "name": "leftIconAsset",
+   "count": 13
+  },
+  {
+   "name": "files",
+   "count": 13
+  },
+  {
+   "name": "file",
+   "count": 13
+  },
+  {
+   "name": "onUpdate",
+   "count": 13
+  },
+  {
+   "name": "onSubmitQuestionOption",
+   "count": 13
+  },
+  {
+   "name": "v",
+   "count": 12
+  },
+  {
+   "name": "l",
+   "count": 12
+  },
+  {
+   "name": "rows",
+   "count": 12
+  },
+  {
+   "name": "showTitle",
+   "count": 12
+  },
+  {
+   "name": "initiator",
+   "count": 12
+  },
+  {
+   "name": "RightIcon",
+   "count": 12
+  },
+  {
+   "name": "onRequestClose",
+   "count": 12
+  },
+  {
+   "name": "isPending",
+   "count": 12
+  },
+  {
+   "name": "menuOpen",
+   "count": 12
+  },
+  {
+   "name": "queryFn",
+   "count": 12
+  },
+  {
+   "name": "composerMode",
+   "count": 12
+  },
+  {
+   "name": "amount",
+   "count": 12
+  },
+  {
+   "name": "mentionSearchTool",
+   "count": 12
+  },
+  {
+   "name": "item",
+   "count": 12
+  },
+  {
+   "name": "iconSmall",
+   "count": 12
+  },
+  {
+   "name": "notificationCount",
+   "count": 12
+  },
+  {
+   "name": "activityStackPresentation",
+   "count": 12
+  },
+  {
+   "name": "selectedAvatar",
+   "count": 12
+  },
+  {
+   "name": "serverName",
+   "count": 11
+  },
+  {
+   "name": "tabIndex",
+   "count": 11
+  },
+  {
+   "name": "t",
+   "count": 11
+  },
+  {
+   "name": "mode",
+   "count": 11
+  },
+  {
+   "name": "requiredPermissionSelection",
+   "count": 11
+  },
+  {
+   "name": "r",
+   "count": 11
+  },
+  {
+   "name": "onCloseAutoFocus",
+   "count": 11
+  },
+  {
+   "name": "settings",
+   "count": 11
+  },
+  {
+   "name": "gitRoot",
+   "count": 11
+  },
+  {
+   "name": "currentBranch",
+   "count": 11
+  },
+  {
+   "name": "url",
+   "count": 11
+  },
+  {
+   "name": "onMentionInserted",
+   "count": 11
+  },
+  {
+   "name": "onRunNotificationControl",
+   "count": 11
+  },
+  {
+   "name": "O",
+   "count": 10
+  },
+  {
+   "name": "review",
+   "count": 10
+  },
+  {
+   "name": "multiple",
+   "count": 10
+  },
+  {
+   "name": "w",
+   "count": 10
+  },
+  {
+   "name": "hideLabel",
+   "count": 10
+  },
+  {
+   "name": "o",
+   "count": 10
+  },
+  {
+   "name": "contentRef",
+   "count": 10
+  },
+  {
+   "name": "operationSource",
+   "count": 10
+  },
+  {
+   "name": "threadHandoff",
+   "count": 10
+  },
+  {
+   "name": "destinationHostId",
+   "count": 10
+  },
+  {
+   "name": "destinationWorkspaceRoot",
+   "count": 10
+  },
+  {
+   "name": "hasError",
+   "count": 10
+  },
+  {
+   "name": "prompt",
+   "count": 10
+  },
+  {
+   "name": "pluginHostId",
+   "count": 10
+  },
+  {
+   "name": "excludedPluginId",
+   "count": 10
+  },
+  {
+   "name": "notificationFollowUp",
+   "count": 10
+  },
+  {
+   "name": "itemHeight",
+   "count": 10
+  },
+  {
+   "name": "onDecline",
+   "count": 9
+  },
+  {
+   "name": "C",
+   "count": 9
+  },
+  {
+   "name": "SubText",
+   "count": 9
+  },
+  {
+   "name": "checked",
+   "count": 9
+  },
+  {
+   "name": "once",
+   "count": 9
+  },
+  {
+   "name": "localPath",
+   "count": 9
+  },
+  {
+   "name": "pluginId",
+   "count": 9
+  },
+  {
+   "name": "limit",
+   "count": 9
+  },
+  {
+   "name": "reason",
+   "count": 9
+  },
+  {
+   "name": "attributes",
+   "count": 9
+  },
+  {
+   "name": "subtree",
+   "count": 9
+  }
+ ],
+ "literal_count": 3978,
+ "literals_file": ".work/261209/literals/composer.json"
+}

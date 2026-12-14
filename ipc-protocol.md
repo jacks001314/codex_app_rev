@@ -1,5 +1,22 @@
 # IPC 与协议面
 
+## 26.1209 复核（2026-12-14）
+
+> 静态提取自 `code/app-261209/main-process/`（跨双档案全量重扫，9,757 个 JS / 249.1 MiB）。
+> 未做运行时抓包；方向与 request/response 分类仍是 **C 级**。机器可读全集：
+> `_IPC_CHANNELS.json` 与 `_APP_SERVER_METHODS.json`。
+
+- **IPC 具名频道 30 → 18**（+3 / −15）：新增 `connect-app-data-worker`、
+  `connect-browser-page`、`record-meeting-click`；移除 15 条（含
+  `app-server-window-ready`、`get-initial-window-appearance`、`startup-progress`、
+  `browser-page-event`、`show-context-menu`，完整清单见注册表）。
+- **app-server 方法 191 → 194**（+4 / −1）：新增 `thread/search/stream`、
+  `thread/search/stream/cancel`、`thread/sample/textDelta`、`fs/createUniqueDirectory`；
+  移除 `config/mcpServer/reload`；`thread` 组 85 → 88。
+- preload 仍不暴露 `ipcRenderer`，`connect-app-host` 端口转交方式未变（A）。
+
+下面是 26.1117 及更早的历史复核，保留作对照。
+
 ## 26.1117 复核（2026-11-24）
 
 > 静态提取自 `code/app-261117/main-process/build/*.js`。未做运行时抓包；

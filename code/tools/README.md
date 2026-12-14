@@ -29,9 +29,46 @@ app.asar ──inventory.mjs──▶ inventory.json（9035 条清单）
 ```
 
 > `extract-modules.mjs` 还支持 `--map <file>` 指定规则文件（默认取同目录的
-> `module-map.json`）。本目录同时保留了 26.903/26.1013 的规则；最新全量使用
-> `module-map-261016.json`。通用副本在 `.agents/skills/revert/scripts/`，
+> `module-map.json`）。本目录同时保留了 26.903/26.1013/26.1016 的规则；
+> 26.1209 起改为 **plan 驱动**（`plan-261209.mjs` + `plan-fixups-261209.mjs`），
+> 不再依赖 `module-map`。通用副本在 `.agents/skills/revert/scripts/`，
 > 那边只带了 `module-map.example.json`，需要用 `--map`。
+
+## 26.1209：双档案工具链
+
+从 `26.1209` 起渲染层不再是 `app.asar` 的一部分，所以本目录的 `*-261209.mjs` 全部基于
+`reader-261209.mjs`——它同时打开 `app.asar` 与 `webview.asar`，按 asar 内路径前缀
+（`webview/…` → `webview.asar`，其余 → `app.asar`）自动路由读写：
+
+```js
+import { openArchives, readerFor, closeArchives } from "./reader-261209.mjs";
+const opened = openArchives();
+const r = readerFor(opened);
+r.readText("webview/index.html");            // 来自 webview.asar
+r.readText(".vite/build/preload.js");        // 来自 app.asar
+closeArchives(opened);
+```
+
+26.1209 的一条完整链路（顺序不能换）：
+
+```
+inventory-261209.mjs → chunkmap-261209.mjs → scan-messages-261209.mjs → cluster-261209.mjs
+  → plan-261209.mjs → plan-fixups-261209.mjs → extract-plan-261209.mjs → reindex-261209.mjs
+  → settings-map / settings-chunks / commands / ipc-channels / methods / routes / manifest
+  → catalog.mjs（逐模块）→ mod-readme-261209.mjs
+```
+
+`plan-fixups-261209.mjs` 是**幂等**的计划修补器，处理四类"打分排不进配额但必须入库"的文件：
+
+- **设置四张表**（描述符/导航/可见性/懒加载，`897228`/`610328`/`545487`/`925098`）：它们承载的是
+  注册表而不是页面文案，命名空间得分低，会被模块配额挤掉；
+- **入口 chunk**（`chunk-map.json` 的 `entry_chunks`）：几乎不含 i18n，`plan` 不会自然选中；
+- **文档证据 chunk**（`217199` 工作区邀请、`916431` Library 导航）：写文档时才发现要引用的；
+- **跨模块去重**：上述手工补充可能让同一个 chunk 落进两个模块（本次是 `925098`、`610328`），
+  规则是"优先保留 `settings-*` 手工指定"。
+
+`reindex-261209.mjs` 只做一件事：按各模块的 `_INDEX.json` 重算 `_MODULE_INDEX.json`。
+只补抽部分模块（`extract-plan-261209.mjs <partial-plan>`）时一定要跑，否则总量会变成局部统计。
 
 ## 各工具
 
@@ -251,7 +288,7 @@ node pe-probe.mjs <file.exe>
 
 | 脚本 | 作用 |
 | --- | --- |
-| `chunkmap-261106.mjs` | 解析 runtime `348410.1a97dde15f.js` 的 `p.u` / `p.miniCssF`，产出 `.work/261106/chunk-map.json` 并核对清单。本版 **9,405 JS / 1,581 CSS** id，1 个悬空 JS 映射（`async/3.8d72d210eb.js`）。 |
+| `chunkmap-261106.mjs` | 解析 26.1106 的 runtime `348410.*.js`（hash 每版变化）的 `p.u` / `p.miniCssF`，产出 `.work/261106/chunk-map.json` 并核对清单。本版 **9,405 JS / 1,581 CSS** id，1 个悬空 JS 映射（`async/3.8d72d210eb.js`）。 |
 | `scan-messages-261106.mjs` | 扫描全部 `webview/assets/**/*.js` 的 react-intl 描述符。本版 9,466 文件 / 505.9 MiB → **57,893 条 / 8,202 组**。 |
 | `cluster-261106.mjs` | 按 i18n 命名空间聚类，新增 `image-editing` 模块，并把 `workspace-plugins.*` 归到 `plugins`。 |
 | `plan-261106.mjs` | 模块配额 + 人工高信号 chunk（含新增的 `image-editing/87804`、`settings/729009`、`learning/866688`、`chatgpt-surfaces/301564`），产出 `.work/261106/extract-plan.json`。 |

@@ -1,5 +1,14 @@
 # 配置及其各个配置页面（Settings）
 
+> **26.1209 增量（2026-12-14）**：slug **53 → 52**（+`accessibility`，
+> −`cloud-settings` / `cloud-environments`）；导航仍是 **7 组**，但
+> `app` 9→10、`integrations` 13→14、`coding` 11→8；capability 40 不变，
+> `allowed_on_web` 仍 13。`passwords` slug 在 26.1117 已存在，本版新增
+> `/settings/passwords` 路由。代码 `code/app-261209/settings/`，注册表
+> `_SETTINGS_MAP.json`，证据 chunk：`897228`（描述符）、`610328`（顺序）、
+> `545487`（可见性）、`925098`（懒加载）。详见
+> [changelog-26.1209.md](changelog-26.1209.md) §6.1。
+
 > **26.1117 增量（2026-11-24）**：53 个 slug 与 26.1106 相同，但导航从 4 组
 > 拆成 **7 组**（profile / account / app / data-privacy / teams / integrations / coding）；
 > capability 41 → **40**（`notifications` 取消门控）；`allowed_on_web` 仍为 13。

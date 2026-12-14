@@ -1,0 +1,44 @@
+{
+ "module": "codex-micro",
+ "generated_at": "2026-12-14T03:11:30.951Z",
+ "archives": [
+  "app.asar",
+  "webview.asar"
+ ],
+ "app_version": "26.1209.21633",
+ "files": [
+  {
+   "archive_path": "webview/assets/async/623696.4042c3e716.js",
+   "archive": "webview.asar",
+   "file": "623696.4042c3e716.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 70277,
+   "formatted_bytes": 105809,
+   "formatter": "prettier",
+   "sha256_raw": "1fb874e7948d0050dfaed4058e52f66841ed64e623ffbe27ae3160a4a8b5aa52",
+   "message_count": 46,
+   "namespace_score": 26,
+   "namespaces": [
+    "codexMicro.onboarding:26",
+    "settings.codexMicro:12",
+    "creatorMicro.onboarding:6",
+    "permissions.revealApp:1"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/851215.fa113532e5.js",
+   "archive": "webview.asar",
+   "file": "851215.fa113532e5.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 43592,
+   "formatted_bytes": 75420,
+   "formatter": "prettier",
+   "sha256_raw": "8f7109d1bef96159ba261cd4253277378aac2bd17071cafae9024d3eae15e2ec",
+   "message_count": 1,
+   "namespace_score": 1,
+   "namespaces": [
+    "codexMicro.command:1"
+   ]
+  }
+ ]
+}

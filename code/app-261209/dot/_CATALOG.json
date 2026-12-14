@@ -1,0 +1,6359 @@
+{
+ "module": "dot",
+ "generated_at": "2026-12-14T03:12:41.863Z",
+ "files_scanned": 14,
+ "message_count": 567,
+ "messages": [
+  {
+   "id": "appearanceOptionGroup.next",
+   "text": "Next options",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "appearanceOptionGroup.previous",
+   "text": "Previous options",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.dialog.closeButton",
+   "text": "Close dialog",
+   "description": null,
+   "files": [
+    "363868.d211ae0637.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.splitPicker.back",
+   "text": "Back",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.ui.bulletSeparator",
+   "text": "\\xb7",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js",
+    "693120.7d9585f564.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "collaboratorFacepile.moreCollaborators",
+   "text": "More collaborators",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js",
+    "384827.3a88b9c997.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "collaboratorFacepile.morePeople",
+   "text": "{count, plural, one {# more person} other {# more people}}",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js",
+    "384827.3a88b9c997.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "collaboratorFacepile.overflow",
+   "text": "+{count}",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js",
+    "384827.3a88b9c997.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "collaboratorFacepile.unknownOverflow",
+   "text": "\\u2026",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js",
+    "384827.3a88b9c997.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "combobox.submenu.select",
+   "text": "Select",
+   "description": null,
+   "files": [
+    "693120.7d9585f564.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.newTask.computerConnectionRouteStatus",
+   "text": "{connectionType, select, ssh {SSH} wsl {WSL} environmentService {Environment service} other {Remote control}}, {status, select, connected {Connected} connecting {Connecting} restarting {Restarting} disconnected {Disconnected} offline {Offline} error {Connection failed} other {Couldn\\u2019t check status}}",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.newTask.computerStatusTooltip",
+   "text": "{status, select, connected {Ready to use} connecting {Connecting\\u2026} restarting {Restarting\\u2026} disconnected {Disconnected} offline {Offline} error {Connection failed} other {Couldn\\u2019t check status}}",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotConfig.appearance",
+   "text": "Appearance",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotConfig.browsePlugins",
+   "text": "Browse plugins",
+   "description": null,
+   "files": [
+    "862673.058f22446f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotConfig.bubbleError",
+   "text": "Couldn't save bubble color. Please try again.",
+   "description": null,
+   "files": [
+    "862673.058f22446f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotConfig.calendar",
+   "text": "Calendar",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotConfig.connectedDevices",
+   "text": "Connected devices",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotConfig.connectedDevices.accessNote",
+   "text": "This {dot} can access files and run tasks on computers shared with it. This access applies anywhere you can message this {dot}.",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotConfig.contact",
+   "text": "Contact info",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotConfig.contact.chatNote",
+   "text": "Message or @-mention your dot in your team chat.",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotConfig.contact.textNote",
+   "text": "Give your dot a number you can text.",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotConfig.contact.textUnavailable",
+   "text": "Unavailable",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotConfig.contactOptions",
+   "text": "{method} options",
+   "description": null,
+   "files": [
+    "862673.058f22446f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotConfig.contactPaused",
+   "text": "Contact setup is unavailable while this Dot is paused.",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotConfig.contacts",
+   "text": "Contacts",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotConfig.devices",
+   "text": "Devices",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotConfig.devices.accessNote",
+   "text": "Allow your dot to access files and work on your connected devices. This access applies anywhere you can message your dot.",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotConfig.email",
+   "text": "Email",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotConfig.followCharacter",
+   "text": "Follow character",
+   "description": null,
+   "files": [
+    "862673.058f22446f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotConfig.myDevices",
+   "text": "My devices",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotConfig.plugins",
+   "text": "Plugins",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotConfig.viewOnly",
+   "text": "View only",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotConfig.wallet",
+   "text": "Wallet",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotHub.activity.clearAll",
+   "text": "Clear",
+   "description": null,
+   "files": [
+    "693120.7d9585f564.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotHub.activity.clearFilters",
+   "text": "Clear filters",
+   "description": null,
+   "files": [
+    "693120.7d9585f564.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotHub.activity.empty",
+   "text": "No recent activity",
+   "description": null,
+   "files": [
+    "693120.7d9585f564.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotHub.activity.emptyDescription",
+   "text": "Tasks from your team\\u2019s Dots will appear here.",
+   "description": null,
+   "files": [
+    "693120.7d9585f564.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotHub.activity.filter",
+   "text": "Filter",
+   "description": null,
+   "files": [
+    "693120.7d9585f564.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotHub.activity.filterByLabel",
+   "text": "Filter by {label}",
+   "description": null,
+   "files": [
+    "693120.7d9585f564.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotHub.activity.filterDots",
+   "text": "{dots}",
+   "description": null,
+   "files": [
+    "693120.7d9585f564.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotHub.activity.filteredBy",
+   "text": "Filtered by {names}",
+   "description": null,
+   "files": [
+    "693120.7d9585f564.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotHub.activity.filterLabels",
+   "text": "Tags",
+   "description": null,
+   "files": [
+    "693120.7d9585f564.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotHub.activity.filterStatus",
+   "text": "Status",
+   "description": null,
+   "files": [
+    "693120.7d9585f564.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotHub.activity.labelOverflow",
+   "text": "{count, plural, one {+# tag} other {+# tags}}",
+   "description": null,
+   "files": [
+    "693120.7d9585f564.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotHub.activity.list",
+   "text": "Team activity",
+   "description": null,
+   "files": [
+    "693120.7d9585f564.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotHub.activity.loadedLabelMatches",
+   "text": "{count, number}+",
+   "description": null,
+   "files": [
+    "693120.7d9585f564.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotHub.activity.loadingFilters",
+   "text": "Loading\\u2026",
+   "description": null,
+   "files": [
+    "693120.7d9585f564.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotHub.activity.moreLabels",
+   "text": "{count, plural, one {# more tag} other {# more tags}}",
+   "description": null,
+   "files": [
+    "693120.7d9585f564.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotHub.activity.noFilterMatches",
+   "text": "No matches",
+   "description": null,
+   "files": [
+    "693120.7d9585f564.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotHub.activity.noMatches",
+   "text": "No matching activities",
+   "description": null,
+   "files": [
+    "693120.7d9585f564.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotHub.activity.removeFilter",
+   "text": "Remove {name} filter",
+   "description": null,
+   "files": [
+    "693120.7d9585f564.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotHub.activity.retryFilters",
+   "text": "Couldn\\u2019t load filters. Retry",
+   "description": null,
+   "files": [
+    "693120.7d9585f564.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotHub.activity.rowLabels",
+   "text": "Tags",
+   "description": null,
+   "files": [
+    "693120.7d9585f564.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotHub.activity.searchFilters",
+   "text": "Search filters\\u2026",
+   "description": null,
+   "files": [
+    "693120.7d9585f564.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotHub.activity.status",
+   "text": "{status, select, needs_attention {Needs attention} in_progress {In progress} failed {Failed} other {Completed}}",
+   "description": null,
+   "files": [
+    "693120.7d9585f564.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotHub.apps.accountCount",
+   "text": "{count, number} connected accounts",
+   "description": null,
+   "files": [
+    "862673.058f22446f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotHub.apps.backToSection",
+   "text": "Back to {section}",
+   "description": null,
+   "files": [
+    "862673.058f22446f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotHub.apps.connect",
+   "text": "Connect",
+   "description": null,
+   "files": [
+    "862673.058f22446f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotHub.apps.connectAnother",
+   "text": "Connect another account",
+   "description": null,
+   "files": [
+    "862673.058f22446f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotHub.apps.connectedAccounts",
+   "text": "Connected accounts",
+   "description": null,
+   "files": [
+    "862673.058f22446f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotHub.apps.noResults",
+   "text": "No matching apps",
+   "description": null,
+   "files": [
+    "862673.058f22446f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotHub.apps.retry",
+   "text": "Try again",
+   "description": null,
+   "files": [
+    "862673.058f22446f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotHub.apps.unavailable",
+   "text": "Setup is unavailable for this account.",
+   "description": null,
+   "files": [
+    "862673.058f22446f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotHub.apps.yourAccount",
+   "text": "Your account",
+   "description": null,
+   "files": [
+    "862673.058f22446f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotHub.plugins.search",
+   "text": "Search plugins",
+   "description": null,
+   "files": [
+    "862673.058f22446f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotHub.wallet.unavailable",
+   "text": "Wallet settings are unavailable for this account.",
+   "description": null,
+   "files": [
+    "862673.058f22446f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotIsland.connected",
+   "text": "Connected",
+   "description": null,
+   "files": [
+    "862673.058f22446f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dotIsland.connections.crm",
+   "text": "CRM",
+   "description": null,
+   "files": [
+    "540835.f889d24ff6.js",
+    "719598.d342aa5dea.js",
+    "862673.058f22446f.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "dotIsland.connections.designTools",
+   "text": "Design tools",
+   "description": null,
+   "files": [
+    "540835.f889d24ff6.js",
+    "719598.d342aa5dea.js",
+    "862673.058f22446f.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "dotIsland.connections.documents",
+   "text": "Documents",
+   "description": null,
+   "files": [
+    "540835.f889d24ff6.js",
+    "719598.d342aa5dea.js",
+    "862673.058f22446f.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "dotIsland.connections.issueTracker",
+   "text": "Issue tracker",
+   "description": null,
+   "files": [
+    "540835.f889d24ff6.js",
+    "719598.d342aa5dea.js",
+    "862673.058f22446f.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "dotIsland.connections.sourceControl",
+   "text": "Source control",
+   "description": null,
+   "files": [
+    "540835.f889d24ff6.js",
+    "719598.d342aa5dea.js",
+    "862673.058f22446f.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "dotIsland.connections.spreadsheets",
+   "text": "Spreadsheets",
+   "description": null,
+   "files": [
+    "540835.f889d24ff6.js",
+    "719598.d342aa5dea.js",
+    "862673.058f22446f.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "dotIsland.connections.teamChat",
+   "text": "Team chat",
+   "description": null,
+   "files": [
+    "540835.f889d24ff6.js",
+    "719598.d342aa5dea.js",
+    "862673.058f22446f.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "dotIsland.instructions",
+   "text": "Instructions",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "multiDotSidebar.createDot",
+   "text": "Create {dot}",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "multiDotSidebar.customize.accent",
+   "text": "Accent",
+   "description": null,
+   "files": [
+    "862673.058f22446f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "multiDotSidebar.customize.accentDescription",
+   "text": "Color for your chat bubbles",
+   "description": null,
+   "files": [
+    "862673.058f22446f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "multiDotSidebar.customize.chooseAccent",
+   "text": "Use {color} accent",
+   "description": null,
+   "files": [
+    "862673.058f22446f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "multiDotSidebar.customize.contactSetup",
+   "text": "Set up",
+   "description": null,
+   "files": [
+    "862673.058f22446f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "multiDotSidebar.customize.deleteDescription",
+   "text": "Archive your conversations with this dot and delete its memories and scheduled tasks.",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "multiDotSidebar.customize.deleteDot",
+   "text": "Delete dot",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "multiDotSidebar.customize.email",
+   "text": "Email",
+   "description": null,
+   "files": [
+    "862673.058f22446f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "multiDotSidebar.customize.manageAccess",
+   "text": "Manage access",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "multiDotSidebar.customize.peopleWithAccess",
+   "text": "People with access",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "multiDotSidebar.customize.pluginsHint",
+   "text": "Manage the plugins and accounts connected to this dot.",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "multiDotSidebar.customize.slack",
+   "text": "Slack",
+   "description": null,
+   "files": [
+    "862673.058f22446f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "multiDotSidebar.customize.teams",
+   "text": "Teams",
+   "description": null,
+   "files": [
+    "862673.058f22446f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "multiDotSidebar.customize.texting",
+   "text": "Text messaging",
+   "description": null,
+   "files": [
+    "862673.058f22446f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "multiDotSidebar.hub.pin",
+   "text": "Pin to Home",
+   "description": null,
+   "files": [
+    "384827.3a88b9c997.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "multiDotSidebar.hub.unpin",
+   "text": "Unpin from Home",
+   "description": null,
+   "files": [
+    "384827.3a88b9c997.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.activity.detail.feedback.descriptionWithArchivedSettings",
+   "text": "{state, select, archived {We couldn\\u2019t retrieve its messages. View <archivedChats>archived chats</archivedChats>} missing {It may have been deleted or you may no longer have access} empty {This chat doesn\\u2019t have any messages to display} other {Check your connection and try again}}",
+   "description": null,
+   "files": [
+    "693120.7d9585f564.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.activity.detail.feedback.retry",
+   "text": "Try again",
+   "description": null,
+   "files": [
+    "693120.7d9585f564.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.activity.detail.feedback.title",
+   "text": "{state, select, archived {Couldn\\u2019t load this archived chat} missing {This chat is no longer available} empty {No messages yet} other {Couldn\\u2019t load this chat}}",
+   "description": null,
+   "files": [
+    "693120.7d9585f564.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.additionalCreation.access",
+   "text": "Access",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.additionalCreation.availablePlugins",
+   "text": "Available plugins",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.additionalCreation.avatar",
+   "text": "Choose an avatar",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.additionalCreation.back",
+   "text": "Back",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.additionalCreation.cancel",
+   "text": "Cancel",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.additionalCreation.connectorSummary",
+   "text": "{count, plural, =0 {Choose plugins and connectors} one {# connector selected} other {# connectors selected}}",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.additionalCreation.done",
+   "text": "Done",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.additionalCreation.instructionsCharacterCount",
+   "text": "{count, number} / {limit, number}",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.additionalCreation.instructionsHint",
+   "text": "Tell your {dot} how to help",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.additionalCreation.instructionsPlaceholder",
+   "text": "What should this {dot} know? How would you like it to help?",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.additionalCreation.name",
+   "text": "Name your {dot}",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.additionalCreation.noPlugins",
+   "text": "No plugins available",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.additionalCreation.onlyYou",
+   "text": "Only you",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.additionalCreation.peopleAdded",
+   "text": "{count, plural, one {# person added} other {# people added}}",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.additionalCreation.recipientsAdded",
+   "text": "{count, plural, one {# group added} other {# added}}",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.additionalCreation.searchConnectors",
+   "text": "Search connectors\\u2026",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.additionalCreation.selectedConnectorsWithWriteAccess",
+   "text": "{count, plural, one {# connector selected} other {# connectors selected}} \\xb7 {writeCount} with write access",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.additionalCreation.selectedPlugins",
+   "text": "{count, plural, one {# plugin selected} other {# plugins selected}}",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.additionalCreation.settingsFailed",
+   "text": "Your {dot} was created. Check its profile to finish setup",
+   "description": "Some selected settings could not be confirmed after creating the user's agent. Keep dot untranslated.",
+   "files": [
+    "384827.3a88b9c997.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.additionalCreation.sharingIncomplete",
+   "text": "Your {dot} was created, but some people couldn\\u2019t be added. Open its profile to manage sharing.",
+   "description": "Some invitations failed after the agent was created. Keep dot, the product name for the agent, untranslated.",
+   "files": [
+    "384827.3a88b9c997.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.additionalCreation.yourConnectors",
+   "text": "Your connectors",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.creation.accountChanged.productName",
+   "text": "Your account changed while creating your {dot}",
+   "description": "Error when the signed-in identity changes while creating the user's agent. dot is a common noun for the agent and must remain untranslated.",
+   "files": [
+    "384827.3a88b9c997.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.creation.signInRequired.productName",
+   "text": "Creating your {dot} requires a signed-in account",
+   "description": "Error when creating the user's agent requires signing in. dot is a common noun for the agent and must remain untranslated.",
+   "files": [
+    "384827.3a88b9c997.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.customInstructions.title",
+   "text": "Custom instructions",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.customInstructions.workspacePriority",
+   "text": "Workspace instructions take priority. If the combined instructions are too long, some of yours may be left out.",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.desktopConnection.options",
+   "text": "Computer options",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.desktopConnection.revoke",
+   "text": "Revoke access",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.job.catalog.install",
+   "text": "Install",
+   "description": null,
+   "files": [
+    "862673.058f22446f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.job.catalog.installedSearchGroup",
+   "text": "Installed",
+   "description": null,
+   "files": [
+    "862673.058f22446f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.job.catalog.installNamed",
+   "text": "Install {name}",
+   "description": null,
+   "files": [
+    "862673.058f22446f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.job.catalog.more",
+   "text": "Show more",
+   "description": null,
+   "files": [
+    "862673.058f22446f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.job.catalog.noMatch",
+   "text": "No matching plugins",
+   "description": null,
+   "files": [
+    "862673.058f22446f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.job.catalog.notInstalled",
+   "text": "Not installed",
+   "description": null,
+   "files": [
+    "862673.058f22446f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.job.catalog.searchPlaceholder",
+   "text": "Search",
+   "description": null,
+   "files": [
+    "862673.058f22446f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.job.catalog.sectionEmpty",
+   "text": "No matches",
+   "description": null,
+   "files": [
+    "862673.058f22446f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.profile.devices",
+   "text": "Devices",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.teams.contact.open",
+   "text": "Open in Teams",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.teams.picker.add",
+   "text": "{hasName, select, true {Add {name} to Teams} other {Add your {dot} to Teams}}",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.teams.picker.aiAgent",
+   "text": "AI agent",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.teams.picker.back",
+   "text": "Back to Teams",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.teams.picker.checking",
+   "text": "I\\u2019ll check the latest draft.",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.teams.picker.connected",
+   "text": "{hasName, select, true {{name} is connected to Teams} other {Your {dot} is connected to Teams}}",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.teams.picker.intro",
+   "text": "{hasName, select, true {Chat with {name} in Teams} other {Chat with your {dot} in Teams}}",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.teams.picker.mention",
+   "text": "<mention>@{name}</mention> how\\u2019s the TPS report coming along?",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.teams.picker.replies",
+   "text": "2 replies",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.teams.picker.status",
+   "text": "It\\u2019s <strong>on track</strong>. We\\u2019re just waiting on the sales numbers.",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.voiceCall.dismissPermissionError",
+   "text": "Dismiss",
+   "description": null,
+   "files": [
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.voiceCall.microphonePermissionManual",
+   "text": "Allow microphone access in your browser or system settings, then try again",
+   "description": null,
+   "files": [
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.voiceCall.microphonePermissionSettings",
+   "text": "Allow microphone access in system settings, then try again",
+   "description": null,
+   "files": [
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.voiceCall.movePanel",
+   "text": "Move call controls",
+   "description": null,
+   "files": [
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.voiceCall.movePanelHelp",
+   "text": "Drag to a corner or onto the profile. Use arrow keys to move to a corner. Press Home to reset the position",
+   "description": null,
+   "files": [
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "plugins.card.folderMarketplacePlugin",
+   "text": "Folder marketplace plugin",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js",
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "plugins.card.folderMarketplacePluginTooltip",
+   "text": "From a folder marketplace",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js",
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "plugins.card.gitMarketplacePlugin",
+   "text": "Git marketplace plugin",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js",
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "plugins.card.gitMarketplacePluginTooltip",
+   "text": "From a Git marketplace",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js",
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "plugins.card.localPlugin",
+   "text": "Local plugin",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js",
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "plugins.card.localPluginTooltip",
+   "text": "From your personal marketplace on this machine",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js",
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "plugins.card.namedFolderMarketplacePluginTooltip",
+   "text": "From {marketplaceName}",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js",
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "plugins.card.namedGitMarketplacePluginTooltip",
+   "text": "From the {marketplaceName} Git marketplace",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js",
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "plugins.card.namedWorkspacePluginTooltip",
+   "text": "From your {workspaceName} workspace",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js",
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "plugins.card.remoteHostPlugin",
+   "text": "Remote host plugin",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js",
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "plugins.card.remoteHostPluginTooltip",
+   "text": "From your remote host",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js",
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "plugins.card.userCloudPlugin",
+   "text": "Your cloud plugin",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js",
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "plugins.card.userCloudPluginTooltip",
+   "text": "Created by you in the cloud",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js",
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "plugins.card.workspacePlugin",
+   "text": "Workspace plugin",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js",
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "plugins.card.workspacePluginTooltip",
+   "text": "From your workspace",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js",
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "plugins.detail.accounts.accountIdentityFallback",
+   "text": "Account",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "plugins.detail.accounts.appAccountIdentityFallback",
+   "text": "{appName} account",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "plugins.detail.accounts.holderAccountIdentityFallback",
+   "text": "{userName}'s account",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "plugins.detail.accounts.noAccountIdentity",
+   "text": "{connectorName} (no account linked)",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "plugins.detail.accounts.personalizedAccountIdentityFallback",
+   "text": "{userName}'s {appName} account",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "plugins.installedByDefault.actionLabel",
+   "text": "Installed by admin",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js",
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "plugins.page.loading",
+   "text": "Loading plugins\\u2026",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "plugins.requiredByChatGPT.actionLabel",
+   "text": "Required by ChatGPT",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js",
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "realtimeVoice.codexStatus.additionalTools",
+   "text": "+{count} more",
+   "description": null,
+   "files": [
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.codexStatus.editingFiles",
+   "text": "Editing {count, plural, =0 {files} one {a file} other {# files}}",
+   "description": null,
+   "files": [
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.codexStatus.runningCommand",
+   "text": "Running command",
+   "description": null,
+   "files": [
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.codexStatus.searchingWeb",
+   "text": "Searching the web",
+   "description": null,
+   "files": [
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.codexStatus.searchingWebFor",
+   "text": "Searching the web for {query}",
+   "description": null,
+   "files": [
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.codexStatus.thinking",
+   "text": "Thinking",
+   "description": null,
+   "files": [
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.codexStatus.waitingForThread",
+   "text": "Waiting for chat",
+   "description": null,
+   "files": [
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.launch.microphonePermissionDeniedTitle",
+   "text": "Microphone permission denied",
+   "description": null,
+   "files": [
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.launch.openMicrophoneSettings",
+   "text": "Open system settings",
+   "description": null,
+   "files": [
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.launch.retry",
+   "text": "Try again",
+   "description": null,
+   "files": [
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.aeon.desktopConnection.cancel",
+   "text": "Cancel",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.aeon.desktopConnection.changeUnconfirmed",
+   "text": "Close this window to check your computer\\u2019s access, then try again if needed",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.aeon.desktopConnection.close",
+   "text": "Close",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.aeon.desktopConnection.confirmAdditionalDescription.dot",
+   "text": "Allow {hasOrbitName, select, true {{orbitName}} other {your {dot}}} to access files and work on {hasComputerName, select, true {<computer>{computerName}</computer>} other {this computer}}. This access applies anywhere you can message {hasOrbitName, select, true {{orbitName}} other {your {dot}}}",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.aeon.desktopConnection.confirmConnection",
+   "text": "{connected, select, true {Allow access} other {Revoke access}}",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.aeon.desktopConnection.confirmConnectionTitle",
+   "text": "{connected, select, true {Allow access to this computer?} other {Revoke access to your computer?}}",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.aeon.desktopConnection.confirmReplacementDescription.dot",
+   "text": "{connected, select, true {Allow {hasOrbitName, select, true {{orbitName}} other {your dot}} to access files and work on {hasComputerName, select, true {<computer>{computerName}</computer>} other {this computer}}. Any other desktop connected to {hasOrbitName, select, true {{orbitName}} other {your dot}} will be disconnected. This access applies anywhere you can message {hasOrbitName, select, true {{orbitName}} other {your dot}}} other {{hasOrbitName, select, true {{orbitName}} other {Your dot}} will no longer be able to access files or work on {hasComputerName, select, true {<computer>{computerName}</computer>} other {this computer}}}}",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.aeon.desktopConnection.environmentsUnavailable.productName",
+   "text": "Could not load your {dot}\\u2019s computers",
+   "description": "Error when the agent's existing computers cannot be loaded before changing its desktop connection. dot is a common noun for the agent and must remain untranslated.",
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.aeon.desktopConnection.failureTitle",
+   "text": "{connected, select, true {Couldn\\u2019t finish connecting} other {Couldn\\u2019t finish disconnecting}}",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.aeon.desktopConnection.progressDescription",
+   "text": "This may take a few seconds",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.aeon.desktopConnection.progressTitleWithComputer",
+   "text": "{connected, select, true {{hasComputerName, select, true {Connecting {computerName}} other {Connecting this computer}}} other {{hasComputerName, select, true {Disconnecting {computerName}} other {Disconnecting this computer}}}}",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.aeon.teams.setup.installing",
+   "text": "Adding to Teams\\u2026",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.aeonAppearancePicker.avatar.balancing-ball",
+   "text": "Use the blossom avatar",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.aeonAppearancePicker.avatar.beanie",
+   "text": "Use the beanie avatar",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.aeonAppearancePicker.avatar.bow-tie",
+   "text": "Use the bow tie avatar",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.aeonAppearancePicker.avatar.bowler",
+   "text": "Use the bowler hat avatar",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.aeonAppearancePicker.avatar.cowboy",
+   "text": "Use the cowboy hat avatar",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.aeonAppearancePicker.avatar.feather",
+   "text": "Use the feather avatar",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.aeonAppearancePicker.avatar.headphones",
+   "text": "Use the blob avatar",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.aeonAppearancePicker.avatar.monocle",
+   "text": "Use the monocle avatar",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.aeonAppearancePicker.avatar.mustache",
+   "text": "Use the red avatar",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.aeonAppearancePicker.avatar.party-hat",
+   "text": "Use the triangle avatar",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.aeonAppearancePicker.avatar.pirate",
+   "text": "Use the pirate avatar",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.aeonAppearancePicker.avatar.sunglasses",
+   "text": "Use the sunglasses avatar",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.aeonAppearancePicker.avatarGroup.productName.dot",
+   "text": "Your {productName}\\u2019s avatar",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.aeonAppearancePicker.createPetPrompt",
+   "text": "Make a pet avatar for yourself based on something you know about me",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.aeonAppearancePicker.legacyAvatar",
+   "text": "Use avatar {number}",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.aeonMessaging.activity.empty",
+   "text": "No recent activity",
+   "description": null,
+   "files": [
+    "693120.7d9585f564.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.aeonMessaging.activity.error",
+   "text": "Couldn\\u2019t load activity",
+   "description": null,
+   "files": [
+    "693120.7d9585f564.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.aeonMessaging.activity.loading",
+   "text": "Loading activity",
+   "description": null,
+   "files": [
+    "693120.7d9585f564.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.aeonMessaging.activity.retry",
+   "text": "Try again",
+   "description": null,
+   "files": [
+    "693120.7d9585f564.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.aeonMessaging.activity.retrying",
+   "text": "Retrying activity\\u2026",
+   "description": null,
+   "files": [
+    "693120.7d9585f564.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.aeonMessaging.activityHeading",
+   "text": "Recent activity",
+   "description": null,
+   "files": [
+    "693120.7d9585f564.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.orbit.voiceCall.calling",
+   "text": "Calling\\u2026",
+   "description": null,
+   "files": [
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.orbit.voiceCall.controlFailed",
+   "text": "Couldn\\u2019t update the call. Please try again",
+   "description": null,
+   "files": [
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.orbit.voiceCall.controls",
+   "text": "Call controls",
+   "description": null,
+   "files": [
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.orbit.voiceCall.hangUp",
+   "text": "Hang up",
+   "description": null,
+   "files": [
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.orbit.voiceCall.muteMic",
+   "text": "Mute microphone",
+   "description": null,
+   "files": [
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.orbit.voiceCall.thinking",
+   "text": "Thinking",
+   "description": null,
+   "files": [
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "restricted.orbit.voiceCall.unmuteMic",
+   "text": "Unmute microphone",
+   "description": null,
+   "files": [
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "settings.mcp.appConnectModal.googleBundle.gmail.description",
+   "text": "Let ChatGPT search, read, send, and modify emails in Gmail",
+   "description": null,
+   "files": [
+    "540835.f889d24ff6.js",
+    "719598.d342aa5dea.js",
+    "862673.058f22446f.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "settings.mcp.appConnectModal.googleBundle.gmail.label",
+   "text": "Gmail",
+   "description": null,
+   "files": [
+    "540835.f889d24ff6.js",
+    "719598.d342aa5dea.js",
+    "862673.058f22446f.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "settings.mcp.appConnectModal.googleBundle.googleCalendar.description",
+   "text": "Let ChatGPT search, read, create, edit, and delete events in Google Calendar",
+   "description": null,
+   "files": [
+    "540835.f889d24ff6.js",
+    "719598.d342aa5dea.js",
+    "862673.058f22446f.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "settings.mcp.appConnectModal.googleBundle.googleCalendar.label",
+   "text": "Google Calendar",
+   "description": null,
+   "files": [
+    "540835.f889d24ff6.js",
+    "719598.d342aa5dea.js",
+    "862673.058f22446f.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "settings.mcp.appConnectModal.googleBundle.googleContacts.description",
+   "text": "Let ChatGPT search and read contacts in Google Contacts",
+   "description": null,
+   "files": [
+    "540835.f889d24ff6.js",
+    "719598.d342aa5dea.js",
+    "862673.058f22446f.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "settings.mcp.appConnectModal.googleBundle.googleContacts.label",
+   "text": "Google Contacts",
+   "description": null,
+   "files": [
+    "540835.f889d24ff6.js",
+    "719598.d342aa5dea.js",
+    "862673.058f22446f.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "settings.mcp.appConnectModal.googleBundle.googleDrive.description",
+   "text": "Let ChatGPT search, read, create, edit, and delete files in Google Drive",
+   "description": null,
+   "files": [
+    "540835.f889d24ff6.js",
+    "719598.d342aa5dea.js",
+    "862673.058f22446f.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "settings.mcp.appConnectModal.googleBundle.googleDrive.label",
+   "text": "Google Drive",
+   "description": null,
+   "files": [
+    "540835.f889d24ff6.js",
+    "719598.d342aa5dea.js",
+    "862673.058f22446f.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "settings.mcp.appConnectModal.microsoftBundle.outlookCalendar.description",
+   "text": "Let ChatGPT search, read, create, edit, and delete events in Outlook Calendar",
+   "description": null,
+   "files": [
+    "540835.f889d24ff6.js",
+    "719598.d342aa5dea.js",
+    "862673.058f22446f.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "settings.mcp.appConnectModal.microsoftBundle.outlookCalendar.label",
+   "text": "Outlook Calendar",
+   "description": null,
+   "files": [
+    "540835.f889d24ff6.js",
+    "719598.d342aa5dea.js",
+    "862673.058f22446f.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "settings.mcp.appConnectModal.microsoftBundle.outlookEmail.description",
+   "text": "Let ChatGPT search, read, send, and modify emails in Outlook",
+   "description": null,
+   "files": [
+    "540835.f889d24ff6.js",
+    "719598.d342aa5dea.js",
+    "862673.058f22446f.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "settings.mcp.appConnectModal.microsoftBundle.outlookEmail.label",
+   "text": "Outlook Email",
+   "description": null,
+   "files": [
+    "540835.f889d24ff6.js",
+    "719598.d342aa5dea.js",
+    "862673.058f22446f.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "settings.mcp.appConnectModal.microsoftBundle.sharepoint.description",
+   "text": "Let ChatGPT search and read files in SharePoint and OneDrive",
+   "description": null,
+   "files": [
+    "540835.f889d24ff6.js",
+    "719598.d342aa5dea.js",
+    "862673.058f22446f.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "settings.mcp.appConnectModal.microsoftBundle.sharepoint.label",
+   "text": "SharePoint",
+   "description": null,
+   "files": [
+    "540835.f889d24ff6.js",
+    "719598.d342aa5dea.js",
+    "862673.058f22446f.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "settings.mcp.appConnectModal.microsoftBundle.teams.description",
+   "text": "Let ChatGPT search and read messages in Microsoft Teams",
+   "description": null,
+   "files": [
+    "540835.f889d24ff6.js",
+    "719598.d342aa5dea.js",
+    "862673.058f22446f.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "settings.mcp.appConnectModal.microsoftBundle.teams.label",
+   "text": "Teams",
+   "description": null,
+   "files": [
+    "540835.f889d24ff6.js",
+    "719598.d342aa5dea.js",
+    "862673.058f22446f.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "settings.panel.loading",
+   "text": "Loading settings\\u2026",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js",
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "sharedDot.connectionRequest.addAudience",
+   "text": "Add people",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js",
+    "493294.2ea9ec7ed3.js",
+    "644462.6de6485b87.js",
+    "735794.8ee1bb8fbe.js"
+   ],
+   "file_count": 4
+  },
+  {
+   "id": "sharedDot.connectionRequest.audienceHelp",
+   "text": "You\\u2019re already included. Admins decide who gets access.",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js",
+    "493294.2ea9ec7ed3.js",
+    "644462.6de6485b87.js",
+    "735794.8ee1bb8fbe.js"
+   ],
+   "file_count": 4
+  },
+  {
+   "id": "sharedDot.connectionRequest.back",
+   "text": "{action, select, done {Done} back {Back} other {Cancel}}",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js",
+    "493294.2ea9ec7ed3.js",
+    "644462.6de6485b87.js",
+    "735794.8ee1bb8fbe.js"
+   ],
+   "file_count": 4
+  },
+  {
+   "id": "sharedDot.connectionRequest.conflict",
+   "text": "This request changed while you were editing. Reloading will discard your edits.",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js",
+    "493294.2ea9ec7ed3.js",
+    "644462.6de6485b87.js",
+    "735794.8ee1bb8fbe.js"
+   ],
+   "file_count": 4
+  },
+  {
+   "id": "sharedDot.connectionRequest.description",
+   "text": "Ask a workspace admin to set up a {pluginName} connection for {hasDotName, select, true {{dotName}} other {this {dot}}}",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js",
+    "493294.2ea9ec7ed3.js",
+    "644462.6de6485b87.js",
+    "735794.8ee1bb8fbe.js"
+   ],
+   "file_count": 4
+  },
+  {
+   "id": "sharedDot.connectionRequest.dialogSubmit",
+   "text": "{action, select, update {Save changes} other {Send}}",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js",
+    "493294.2ea9ec7ed3.js",
+    "644462.6de6485b87.js",
+    "735794.8ee1bb8fbe.js"
+   ],
+   "file_count": 4
+  },
+  {
+   "id": "sharedDot.connectionRequest.dialogTitle",
+   "text": "Request workspace connection",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js",
+    "493294.2ea9ec7ed3.js",
+    "644462.6de6485b87.js",
+    "735794.8ee1bb8fbe.js"
+   ],
+   "file_count": 4
+  },
+  {
+   "id": "sharedDot.connectionRequest.error",
+   "text": "Couldn't save your request. Please try again",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js",
+    "493294.2ea9ec7ed3.js",
+    "644462.6de6485b87.js",
+    "735794.8ee1bb8fbe.js"
+   ],
+   "file_count": 4
+  },
+  {
+   "id": "sharedDot.connectionRequest.people",
+   "text": "Who else might need access?",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js",
+    "493294.2ea9ec7ed3.js",
+    "644462.6de6485b87.js",
+    "735794.8ee1bb8fbe.js"
+   ],
+   "file_count": 4
+  },
+  {
+   "id": "sharedDot.connectionRequest.peoplePlaceholder",
+   "text": "Search by name or email",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js",
+    "493294.2ea9ec7ed3.js",
+    "644462.6de6485b87.js",
+    "735794.8ee1bb8fbe.js"
+   ],
+   "file_count": 4
+  },
+  {
+   "id": "sharedDot.connectionRequest.pickerSubmit",
+   "text": "{action, select, update {Update request} other {Send request}}",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js",
+    "493294.2ea9ec7ed3.js",
+    "644462.6de6485b87.js",
+    "735794.8ee1bb8fbe.js"
+   ],
+   "file_count": 4
+  },
+  {
+   "id": "sharedDot.connectionRequest.placeholder",
+   "text": "Add a reason",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js",
+    "493294.2ea9ec7ed3.js",
+    "644462.6de6485b87.js",
+    "735794.8ee1bb8fbe.js"
+   ],
+   "file_count": 4
+  },
+  {
+   "id": "sharedDot.connectionRequest.previous",
+   "text": "{state, select, pending {You already have a pending request for this connection. You can update it below} fulfilled {Your previous request was fulfilled. You can request another connection below} other {Your previous request was closed. You can request another connection below}}",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js",
+    "493294.2ea9ec7ed3.js",
+    "644462.6de6485b87.js",
+    "735794.8ee1bb8fbe.js"
+   ],
+   "file_count": 4
+  },
+  {
+   "id": "sharedDot.connectionRequest.reason",
+   "text": "{view, select, picker {What access does this {dot} need?} other {Why do you need this connection?}}",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js",
+    "493294.2ea9ec7ed3.js",
+    "644462.6de6485b87.js",
+    "735794.8ee1bb8fbe.js"
+   ],
+   "file_count": 4
+  },
+  {
+   "id": "sharedDot.connectionRequest.reload",
+   "text": "Reload request",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js",
+    "493294.2ea9ec7ed3.js",
+    "644462.6de6485b87.js",
+    "735794.8ee1bb8fbe.js"
+   ],
+   "file_count": 4
+  },
+  {
+   "id": "sharedDot.connectionRequest.removePerson",
+   "text": "Remove {name}",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js",
+    "493294.2ea9ec7ed3.js",
+    "644462.6de6485b87.js",
+    "735794.8ee1bb8fbe.js"
+   ],
+   "file_count": 4
+  },
+  {
+   "id": "sharedDot.connectionRequest.saved",
+   "text": "{action, select, update {Your request has been updated} other {Request sent to your workspace admins}}",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js",
+    "493294.2ea9ec7ed3.js",
+    "644462.6de6485b87.js",
+    "735794.8ee1bb8fbe.js"
+   ],
+   "file_count": 4
+  },
+  {
+   "id": "sharedDot.connectionRequest.searchStatus",
+   "text": "{status, select, limit {You can add up to {limit} people.} error {Couldn\\u2019t search workspace members.} other {No matching workspace members}}",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js",
+    "493294.2ea9ec7ed3.js",
+    "644462.6de6485b87.js",
+    "735794.8ee1bb8fbe.js"
+   ],
+   "file_count": 4
+  },
+  {
+   "id": "sharedDot.connectionRequest.title",
+   "text": "Request a connection",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js",
+    "493294.2ea9ec7ed3.js",
+    "644462.6de6485b87.js",
+    "735794.8ee1bb8fbe.js"
+   ],
+   "file_count": 4
+  },
+  {
+   "id": "sharedDot.connectionRequest.unavailablePerson",
+   "text": "Member {number}",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js",
+    "493294.2ea9ec7ed3.js",
+    "644462.6de6485b87.js",
+    "735794.8ee1bb8fbe.js"
+   ],
+   "file_count": 4
+  },
+  {
+   "id": "sharedDot.connections.accountAccess",
+   "text": "{connector} \\xb7 {account} \\xb7 {access}",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js",
+    "363868.d211ae0637.js",
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "sharedDot.connections.add",
+   "text": "Add",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js",
+    "493294.2ea9ec7ed3.js",
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "sharedDot.connections.addLabel",
+   "text": "Add personal connection",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js",
+    "493294.2ea9ec7ed3.js",
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "sharedDot.connections.available",
+   "text": "Available connections",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.connections.availableActions",
+   "text": "Connection actions",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js",
+    "493294.2ea9ec7ed3.js",
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "sharedDot.connections.availableActions.connect",
+   "text": "Connect an account",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js",
+    "493294.2ea9ec7ed3.js",
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "sharedDot.connections.availableActions.request",
+   "text": "Request a connection",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js",
+    "493294.2ea9ec7ed3.js",
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "sharedDot.connections.change.error",
+   "text": "Couldn\\u2019t update {accountName}. Try again.",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.connections.connectRequiredApp",
+   "text": "Connect {appName} to this dot",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.connections.direct",
+   "text": "Connect directly to this dot",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.connections.directInventory.error",
+   "text": "Couldn\\u2019t load accounts connected to this {dot}",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.connections.directSource",
+   "text": "Dot-owned connection",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.connections.directUnavailable",
+   "text": "Connection unavailable",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.connections.disconnectDirect",
+   "text": "Disconnect",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.connections.disconnectDirectCancel",
+   "text": "Cancel",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.connections.disconnectDirectConfirm",
+   "text": "Disconnect",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.connections.disconnectDirectDescription",
+   "text": "This {dot} will lose access to {accountName}.",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.connections.disconnectDirectError",
+   "text": "Couldn\\u2019t disconnect this account.",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.connections.disconnectDirectLabel",
+   "text": "Disconnect {accountName}",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.connections.disconnectDirectTitle",
+   "text": "Disconnect account?",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.connections.editPendingRequest",
+   "text": "Edit pending request",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js",
+    "493294.2ea9ec7ed3.js",
+    "644462.6de6485b87.js",
+    "735794.8ee1bb8fbe.js"
+   ],
+   "file_count": 4
+  },
+  {
+   "id": "sharedDot.connections.installWithRequiredApps",
+   "text": "Add plugin and set up apps",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.connections.inUse",
+   "text": "In use by {hasName, select, true {{name}} other {this {dot}}}",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.connections.inventory.error",
+   "text": "Couldn\\u2019t load connections for this {dot}.",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.connections.inventory.partialFailure",
+   "text": "Couldn\\u2019t load all connections.",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.connections.loading",
+   "text": "Loading connections",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js",
+    "735794.8ee1bb8fbe.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "sharedDot.connections.manageRequiredApp",
+   "text": "Manage {appName}",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.connections.namedPluginTitle",
+   "text": "{pluginName} connections for {dotName}",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.connections.needsAttention",
+   "text": "Needs attention",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.connections.noneAvailable",
+   "text": "No connections available",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.connections.noOtherAvailable",
+   "text": "No other connections available",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.connections.off",
+   "text": "Off",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js",
+    "363868.d211ae0637.js",
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "sharedDot.connections.pausedAccess",
+   "text": "{access} \\xb7 Paused",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js",
+    "363868.d211ae0637.js",
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "sharedDot.connections.personal",
+   "text": "Personal connections",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js",
+    "493294.2ea9ec7ed3.js",
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "sharedDot.connections.personalSharingBlocked",
+   "text": "Your workspace admin has turned off personal connection sharing for this app",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js",
+    "363868.d211ae0637.js",
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "sharedDot.connections.personalSharingPaused",
+   "text": "Your admin has paused sharing for this app. Access can resume if your admin allows sharing again. Choose Off to revoke access.",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js",
+    "363868.d211ae0637.js",
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "sharedDot.connections.personalSource",
+   "text": "Personal connection",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.connections.personalUnavailable",
+   "text": "Connection unavailable",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.connections.pluginAction.add",
+   "text": "Add {pluginName}",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.connections.pluginAction.remove",
+   "text": "Remove {pluginName}",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.connections.pluginAction.workspaceDefault",
+   "text": "Your workspace installs this plugin by default. You can\\u2019t remove it from this {dot}.",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.connections.pluginLookup.error",
+   "text": "Couldn\\u2019t load this plugin",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.connections.pluginTitle",
+   "text": "{pluginName} connections",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js",
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "sharedDot.connections.readOnly",
+   "text": "Read-only",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js",
+    "363868.d211ae0637.js",
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "sharedDot.connections.readWrite",
+   "text": "Read and write",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js",
+    "363868.d211ae0637.js",
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "sharedDot.connections.reconnect.action",
+   "text": "Reconnect",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js",
+    "363868.d211ae0637.js",
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "sharedDot.connections.reconnect.error",
+   "text": "Couldn\\u2019t reconnect this account. Try again.",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.connections.reconnect.label",
+   "text": "Reconnect {account}",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js",
+    "363868.d211ae0637.js",
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "sharedDot.connections.reconnect.resume",
+   "text": "Sign in again to restore {access, select, read_only {read-only} other {read and write}} access",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js",
+    "363868.d211ae0637.js",
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "sharedDot.connections.reconnect.revoke",
+   "text": "Remove access",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js",
+    "363868.d211ae0637.js",
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "sharedDot.connections.reconnect.revokeLabel",
+   "text": "Remove access to {account}",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js",
+    "363868.d211ae0637.js",
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "sharedDot.connections.reconnect.share",
+   "text": "Sign in again to share this account",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js",
+    "363868.d211ae0637.js",
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "sharedDot.connections.refresh",
+   "text": "Refresh",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js",
+    "493294.2ea9ec7ed3.js",
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "sharedDot.connections.request",
+   "text": "Request",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js",
+    "493294.2ea9ec7ed3.js",
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "sharedDot.connections.requestLabel",
+   "text": "Request workspace connection",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js",
+    "493294.2ea9ec7ed3.js",
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "sharedDot.connections.requiredAppConnectButton",
+   "text": "Connect",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.connections.requiredAppConnected",
+   "text": "{appName} is connected",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.connections.requiredAppConnectionNeeded",
+   "text": "Connection needed",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.connections.requiredAppManageButton",
+   "text": "Manage",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.connections.requiredApps",
+   "text": "Required apps",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.connections.requiredAppsMetadataError",
+   "text": "Couldn\\u2019t load required apps.",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.connections.requiredAppsMetadataPartial",
+   "text": "Couldn\\u2019t load all required apps.",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.connections.requiredAppStatusUnavailable",
+   "text": "Connection status unavailable",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.connections.requiredAppsUnavailable",
+   "text": "Couldn\\u2019t load all required app connections.",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.connections.retryRead",
+   "text": "Try again",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.connections.settingsError",
+   "text": "Couldn\\u2019t open account settings. Try again.",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js",
+    "493294.2ea9ec7ed3.js",
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "sharedDot.connections.unavailableRequiredApp",
+   "text": "{appName} connection unavailable",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.connections.workspace",
+   "text": "Workspace connections",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js",
+    "493294.2ea9ec7ed3.js",
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "sharedDot.connections.workspaceAudienceDenied",
+   "text": "Not everyone this {dot} is shared with has access to this connection.",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.connections.workspaceEmpty",
+   "text": "No workspace connections available",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.connections.workspacePrimaryAccessDescription",
+   "text": "Manage which of your connections this {dot} can use.",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.connections.workspaceSource",
+   "text": "Workspace-provided connection",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.creation.accountAccessSubtitle",
+   "text": "{account} \\xb7 {access, select, read_write {Read and write} other {Read-only}}",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js",
+    "363868.d211ae0637.js",
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "sharedDot.creation.connectionAfterCreation",
+   "text": "Connect after creation",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.creation.connectionSharedBySomeoneElse",
+   "text": "Someone shared a connection with this {dot}",
+   "description": null,
+   "files": [
+    "493294.2ea9ec7ed3.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.creation.connectionsSummary",
+   "text": "{workspace} workspace \\xb7 {personal} personal{writeCount, plural, =0 {} one { \\xb7 # with write access} other { \\xb7 # with write access}}",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.creation.connectNamedPlugin",
+   "text": "Connect {pluginName}",
+   "description": null,
+   "files": [
+    "493294.2ea9ec7ed3.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.creation.connectPlugin",
+   "text": "Connect",
+   "description": null,
+   "files": [
+    "493294.2ea9ec7ed3.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.creation.connectPlugins",
+   "text": "Connect your plugins",
+   "description": null,
+   "files": [
+    "493294.2ea9ec7ed3.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.creation.connectPluginsDescription",
+   "text": "Choose a plugin to connect it to your {dot}",
+   "description": null,
+   "files": [
+    "493294.2ea9ec7ed3.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.creation.finishPluginSetup",
+   "text": "Done",
+   "description": null,
+   "files": [
+    "493294.2ea9ec7ed3.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.creation.incompleteConnectionSetup",
+   "text": "{sharing, select, pending {Your {dot} was created but hasn\\u2019t been shared. Open its profile to finish setting up {connectors}, then share it.} other {Your {dot} was created. Open its profile to finish setting up {connectors}.}}",
+   "description": "Setup warning after creating an agent. When sharing is pending, no invitations were sent. connectors lists connections that failed to save. Keep dot, the product name for the agent, untranslated.",
+   "files": [
+    "384827.3a88b9c997.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.creation.multipleConnectionDisclosure",
+   "text": "Anyone this {dot} is shared with can ask it to use these connected accounts",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js",
+    "493294.2ea9ec7ed3.js",
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "sharedDot.creation.noConnections",
+   "text": "You have no personal connections available to share.",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.creation.pluginConnected",
+   "text": "Connected",
+   "description": null,
+   "files": [
+    "493294.2ea9ec7ed3.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.creation.pluginUnavailable",
+   "text": "Couldn\\u2019t verify connection",
+   "description": null,
+   "files": [
+    "493294.2ea9ec7ed3.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.creation.removeRequest",
+   "text": "Remove",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.creation.removeRequestLabel",
+   "text": "Remove {plugin} request",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.creation.requestLabel",
+   "text": "{plugin} connection request",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.creation.requestsSummary",
+   "text": "{count, plural, one {# connection request to send after creation} other {# connection requests to send after creation}}",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.creation.requestTiming",
+   "text": "Complete and send this request after you create the {dot}.",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.creation.retryAccounts",
+   "text": "Couldn\\u2019t load your connections. Retry",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.creation.shareAccount",
+   "text": "Share {connector} ({account})",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js",
+    "363868.d211ae0637.js",
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "sharedDot.creation.workspaceInstalledPlugin",
+   "text": "Installed by your workspace",
+   "description": null,
+   "files": [
+    "493294.2ea9ec7ed3.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.devices.access",
+   "text": "{enabled, select, true {Shared with this dot} other {Sharing paused}}",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.devices.add",
+   "text": "Share a computer",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.devices.adminDisabled",
+   "text": "Your workspace admin has disabled local computer access.",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.devices.checkUnavailable",
+   "text": "Couldn\\u2019t check whether you can add a device. Try again.",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.devices.connect.confirm",
+   "text": "Connect",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.devices.connect.description",
+   "text": "This {dot} will be able to read, change, or delete files and run commands on this computer. Those commands may also access systems you\\u2019re signed in to.",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.devices.connect.sharedAccessIncludingFuture",
+   "text": "Anyone this {dot} is shared with can ask it to access files and other resources on this computer. Anyone added to the {dot} later automatically gets the same access.",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.devices.connect.title",
+   "text": "Connect {computer} to {hasName, select, true {{name}} other {this {dot}}}?",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.devices.retry",
+   "text": "Couldn\\u2019t load devices. Try again.",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.devices.sharingBlocksDevicesBody",
+   "text": "You can\\u2019t connect additional devices to a shared {dot}. To add a device, unshare the {dot} by removing the people and teams it\\u2019s shared with.",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.devices.sharingBlocksDevicesTitle",
+   "text": "Device connections are unavailable",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.devices.unavailable",
+   "text": "This computer can no longer be shared.",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.accountSharedWithDot",
+   "text": "Shared connection",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js",
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "sharedDot.profile.addPlugin",
+   "text": "Add plugin",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.addPluginWithoutConnection",
+   "text": "Add without a connection",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.cancelConnection",
+   "text": "Cancel",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.chooseWorkspaceConnection",
+   "text": "Choose workspace connection",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js",
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "sharedDot.profile.configureConnections",
+   "text": "Manage connections",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js",
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "sharedDot.profile.connectAccount",
+   "text": "Connect account",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js",
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "sharedDot.profile.connectedAccounts",
+   "text": "Connected accounts",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js",
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "sharedDot.profile.connectionChangesSaveError",
+   "text": "Couldn\\u2019t save all connection changes. Try again.",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.connectionsLoadError",
+   "text": "Couldn\\u2019t load connected accounts. Retry",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js",
+    "493294.2ea9ec7ed3.js",
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "sharedDot.profile.disconnectPersonalSlack",
+   "text": "Disconnect",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.disconnectPersonalSlackError",
+   "text": "Couldn\\u2019t disconnect the Slack account. Try again.",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.disconnectPersonalSlackLabel",
+   "text": "Disconnect {account}",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.groupAvatarLabel",
+   "text": "Group",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.linkSharing.disconnect",
+   "text": "Disconnect",
+   "description": null,
+   "files": [
+    "363868.d211ae0637.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.linkSharing.disconnectDescription",
+   "text": "Disconnecting stops sharing with this {dot}. Your own connection stays connected.",
+   "description": null,
+   "files": [
+    "363868.d211ae0637.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.linkSharing.loadAccountsError",
+   "text": "Couldn\\u2019t load your connections.",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.linkSharing.loadingAccounts",
+   "text": "Loading your connections\\u2026",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.linkSharing.manageError",
+   "text": "Couldn\\u2019t change this shared connection. Try again.",
+   "description": null,
+   "files": [
+    "363868.d211ae0637.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.linkSharing.manageTitle",
+   "text": "Manage {serviceName} connection",
+   "description": null,
+   "files": [
+    "363868.d211ae0637.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.linkSharing.noAccounts",
+   "text": "You have no {serviceName} connections available to share in this workspace.",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.linkSharing.ownerOnly",
+   "text": "Only the person who shared this connection can change its settings or disconnect it.",
+   "description": null,
+   "files": [
+    "363868.d211ae0637.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.linkSharing.readOnly",
+   "text": "Read-only access",
+   "description": null,
+   "files": [
+    "363868.d211ae0637.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.linkSharing.readOnlyDescription",
+   "text": "When on, the {dot} can only read from this account. When off, it can also make changes that the connection and workspace allow.",
+   "description": null,
+   "files": [
+    "363868.d211ae0637.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.linkSharing.refreshAccounts",
+   "text": "Refresh accounts",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.linkSharing.sharedBy",
+   "text": "Shared by {email}",
+   "description": null,
+   "files": [
+    "363868.d211ae0637.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.linkSharing.sharerUnavailable",
+   "text": "Sharer\\u2019s email unavailable",
+   "description": null,
+   "files": [
+    "363868.d211ae0637.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.manageSharedConnection",
+   "text": "Manage",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js",
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "sharedDot.profile.moreAccessRetry",
+   "text": "Couldn\\u2019t load more. Try again",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.noPluginsAdded",
+   "text": "No plugins added",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js",
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "sharedDot.profile.noWorkspaceConnection",
+   "text": "No workspace connections available",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.personalSlack",
+   "text": "Personal Slack",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.personalSlackDescription",
+   "text": "Disconnecting removes this {dot}\\u2019s access to your Slack account.",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.pluginCatalog.section.connected",
+   "text": "Connected",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.pluginCatalog.section.global",
+   "text": "Global plugins",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.pluginCatalog.section.workspace",
+   "text": "Workspace plugins",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.pluginCatalogAdded",
+   "text": "Added",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.pluginCatalogClearSearch",
+   "text": "Clear search",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.pluginCatalogConnectionCount",
+   "text": "({connected}/{required})",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.pluginCatalogConnectionProgress",
+   "text": "{connected} of {required} required apps connected",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.pluginCatalogEmpty",
+   "text": "No plugins found",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js",
+    "493294.2ea9ec7ed3.js",
+    "644462.6de6485b87.js",
+    "862673.058f22446f.js"
+   ],
+   "file_count": 4
+  },
+  {
+   "id": "sharedDot.profile.pluginCatalogLoadError",
+   "text": "Couldn\\u2019t load plugins",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.pluginCatalogLoading",
+   "text": "Loading plugins",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.pluginCatalogMore",
+   "text": "Load more",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js",
+    "493294.2ea9ec7ed3.js",
+    "644462.6de6485b87.js",
+    "862673.058f22446f.js"
+   ],
+   "file_count": 4
+  },
+  {
+   "id": "sharedDot.profile.pluginCatalogNextPageError",
+   "text": "Couldn\\u2019t load more plugins",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.pluginCatalogNoMatches",
+   "text": "No plugins found",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.pluginCatalogPartialError",
+   "text": "Couldn\\u2019t load all plugins",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.pluginCatalogRequested",
+   "text": "Requested",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.pluginCatalogRetryAction",
+   "text": "Couldn\\u2019t load plugins. Retry",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js",
+    "493294.2ea9ec7ed3.js",
+    "644462.6de6485b87.js",
+    "862673.058f22446f.js"
+   ],
+   "file_count": 4
+  },
+  {
+   "id": "sharedDot.profile.pluginCatalogSearchLabel",
+   "text": "Search plugins",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.pluginCatalogSearchPlaceholder",
+   "text": "Search plugins",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.pluginCatalogTitle",
+   "text": "Plugins",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.pluginConnectionDisclosure",
+   "text": "Anyone this {dot} is shared with can ask it to use this connected account",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js",
+    "493294.2ea9ec7ed3.js",
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "sharedDot.profile.pluginNeedsConnection",
+   "text": "This plugin needs a connection",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js",
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "sharedDot.profile.pluginOptions",
+   "text": "{pluginName} options",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js",
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "sharedDot.profile.pluginPickerTryAgain",
+   "text": "Try again",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.plugins",
+   "text": "Plugins",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js",
+    "540835.f889d24ff6.js",
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "sharedDot.profile.pluginSearchPlaceholder",
+   "text": "Search plugins\\u2026",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js",
+    "493294.2ea9ec7ed3.js",
+    "644462.6de6485b87.js",
+    "862673.058f22446f.js"
+   ],
+   "file_count": 4
+  },
+  {
+   "id": "sharedDot.profile.pluginSetupLoadError",
+   "text": "Couldn\\u2019t load plugin setup",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.pluginSetupUnavailable",
+   "text": "This plugin is not available for this {dot}",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.pluginSlackStatusLoadError",
+   "text": "Couldn\\u2019t load Slack connection status",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.pluginsLoadError",
+   "text": "Couldn\\u2019t load plugins. Retry",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js",
+    "540835.f889d24ff6.js",
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 3
+  },
+  {
+   "id": "sharedDot.profile.pluginTeamsStatusLoadError",
+   "text": "Couldn\\u2019t load Teams connection status",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.removeAccess",
+   "text": "Remove access",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.removeConnection",
+   "text": "Remove connection",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js",
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "sharedDot.profile.removeConnectionFromDot",
+   "text": "Remove connection from this Dot",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js",
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "sharedDot.profile.removeConnectorPluginDisabled",
+   "text": "This plugin is managed through its connection",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js",
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "sharedDot.profile.removePluginError",
+   "text": "Couldn\\u2019t remove {pluginName}",
+   "description": "Error shown when removing a named plugin from a shared dot fails",
+   "files": [
+    "376156.aa6906d79f.js",
+    "493294.2ea9ec7ed3.js",
+    "540835.f889d24ff6.js",
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 4
+  },
+  {
+   "id": "sharedDot.profile.removeRequiredPluginDisabled",
+   "text": "Your workspace requires this plugin",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js",
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "sharedDot.profile.removeWorkspaceConnectionDisabled",
+   "text": "Your workspace manages this connection",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js",
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "sharedDot.profile.requiredApp.back",
+   "text": "Back to {pluginName}",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.roleChangeFailed",
+   "text": "Couldn\\u2019t update access. Try again",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.saveConnection",
+   "text": "Save changes",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.self",
+   "text": "You",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.selfWithName",
+   "text": "{name} (You)",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.showMoreAccess",
+   "text": "Show more",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.teamMemberRequiresAccess",
+   "text": "You can\\u2019t remove access while the {dot} is on the team.",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.unavailablePlugin",
+   "text": "Unavailable plugin",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js",
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "sharedDot.profile.unavailableSharingChanges",
+   "text": "Some accounts are no longer available. Only the remaining changes can be saved.",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.uninstallPlugin",
+   "text": "Remove plugin",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js",
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "sharedDot.profile.unnamedGroup",
+   "text": "Group",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.unnamedPerson",
+   "text": "Person",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.profile.workspaceConnectionsInventoryError",
+   "text": "Couldn\\u2019t load workspace connections. Retry",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js",
+    "540835.f889d24ff6.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "sharedDot.profile.workspaceConnectionsLoadError",
+   "text": "Couldn\\u2019t load workspace connections",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js",
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "sharedDot.profile.workspaceConnectionsRetry",
+   "text": "Retry",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js",
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "sharedDot.setup.alternative",
+   "text": "That option is unavailable. You can try this instead.",
+   "description": null,
+   "files": [
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.setup.askManager",
+   "text": "Ask a manager of {name}",
+   "description": null,
+   "files": [
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.setup.checkAgain",
+   "text": "Check again",
+   "description": null,
+   "files": [
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.setup.checkFailed",
+   "text": "{check, select, direct {Couldn\\u2019t check whether you can connect a new account} multiple {Couldn\\u2019t check whether you can add another connection} other {Couldn\\u2019t load connection options}}",
+   "description": null,
+   "files": [
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.setup.chooseAccount",
+   "text": "Choose an account",
+   "description": null,
+   "files": [
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.setup.confirmAccess",
+   "text": "{action, select, workspace {Enable connection} read_only {Share read-only access} read_write {Share read and write access} other {Check access}}",
+   "description": null,
+   "files": [
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.setup.connectionReceipt",
+   "text": "{app} connection",
+   "description": null,
+   "files": [
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.setup.connectToApp",
+   "text": "Connect to {app}",
+   "description": null,
+   "files": [
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.setup.currentAccess",
+   "text": "{plugin} is connected. Access to {resource} still needs to be checked.",
+   "description": null,
+   "files": [
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.setup.enabled",
+   "text": "Use current access",
+   "description": null,
+   "files": [
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.setup.failed",
+   "text": "Couldn\\u2019t confirm the change. Review the connection before trying again.",
+   "description": null,
+   "files": [
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.setup.fewerManagers",
+   "text": "Show less",
+   "description": null,
+   "files": [
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.setup.finishing",
+   "text": "{status, select, checking {Checking {dot}\\u2019s connection\\u2026} other {Notifying {dot}\\u2026}}",
+   "description": null,
+   "files": [
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.setup.heading",
+   "text": "{name} \\xb7 {resource}",
+   "description": null,
+   "files": [
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.setup.managerNote",
+   "text": "Could you connect {plugin} to {name} with {access, select, read_write {read and write} other {read}} access to {resource}? {purpose}",
+   "description": null,
+   "files": [
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.setup.manualContinue",
+   "text": "Ask {name} to continue in chat.",
+   "description": null,
+   "files": [
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.setup.moreManagers",
+   "text": "+{count, number} more",
+   "description": null,
+   "files": [
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.setup.multiple",
+   "text": "Review plugin setup",
+   "description": null,
+   "files": [
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.setup.outcome",
+   "text": "{action, select, workspace {Enabled a workspace connection for {dot}} read {Shared your connection with {dot} (read-only)} write {Shared your connection with {dot} (read and write)} direct {Connected an account to {dot}} setup {Finished plugin setup for {dot}} check {Verified {dot}\\u2019s existing connection} other {Verified {dot}\\u2019s connection}}",
+   "description": null,
+   "files": [
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.setup.personal",
+   "text": "Share your connection",
+   "description": null,
+   "files": [
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.setup.personalDisclosure",
+   "text": "{access, select, read_write {Anyone who uses {name} can ask it to read and change data your account can access, including outside {resource}.} other {Anyone who uses {name} can ask it to read data your account can access, including outside {resource}.}}",
+   "description": null,
+   "files": [
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.setup.requestedConnectionDetails",
+   "text": "Requested for {resource} \\xb7 {purpose}",
+   "description": null,
+   "files": [
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.setup.resumeUnconfirmed",
+   "text": "Couldn\\u2019t confirm {name} resumed. Check the chat before retrying.",
+   "description": null,
+   "files": [
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.setup.retry",
+   "text": "Retry",
+   "description": null,
+   "files": [
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.setup.reviewConnection",
+   "text": "Review connection",
+   "description": null,
+   "files": [
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.setup.unavailable",
+   "text": "No setup options are available to you for this app.",
+   "description": null,
+   "files": [
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.setup.unverified",
+   "text": "Couldn\\u2019t verify the connection yet. {name} hasn\\u2019t resumed the task.",
+   "description": null,
+   "files": [
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.setup.workspace",
+   "text": "Use a workspace connection",
+   "description": null,
+   "files": [
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.shareButton.collaboratorCount",
+   "text": "Shared with {count, plural, one {# collaborator} other {# collaborators}}",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.shareButton.partialRoster",
+   "text": "Shared with others",
+   "description": null,
+   "files": [
+    "376156.aa6906d79f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.sharing.cannotAdd",
+   "text": "Can\\u2019t be added",
+   "description": null,
+   "files": [
+    "486317.83bb98f10b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.sharing.chatConnectionsNotice",
+   "text": "People you add can ask this Dot to use its connected apps.",
+   "description": null,
+   "files": [
+    "486317.83bb98f10b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.sharing.chooseAccess",
+   "text": "Choose access",
+   "description": null,
+   "files": [
+    "486317.83bb98f10b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.sharing.collaborator",
+   "text": "Collaborator",
+   "description": null,
+   "files": [
+    "486317.83bb98f10b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.sharing.collaborators",
+   "text": "Collaborators",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.sharing.computerAccess",
+   "text": "Computer access",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.sharing.computerBlocksInvitesBody",
+   "text": "Sharing a {dot} with connected devices isn\\u2019t supported yet. To invite people or teams, first revoke computer access in <devices>Devices</devices>.",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.sharing.computerBlocksInvitesTitle",
+   "text": "Sharing is unavailable",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.sharing.copyFailed",
+   "text": "Couldn\\u2019t copy the Dot link. Try again.",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.sharing.copyLink",
+   "text": "Copy link",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.sharing.creatorWithName",
+   "text": "{name} (Creator)",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.sharing.entireWorkspace",
+   "text": "Everyone in this workspace",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.sharing.failed",
+   "text": "Couldn\\u2019t share. Try again",
+   "description": null,
+   "files": [
+    "486317.83bb98f10b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.sharing.invite",
+   "text": "Add",
+   "description": null,
+   "files": [
+    "486317.83bb98f10b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.sharing.manager",
+   "text": "Manager",
+   "description": null,
+   "files": [
+    "486317.83bb98f10b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.sharing.noMatches",
+   "text": "No matches",
+   "description": null,
+   "files": [
+    "486317.83bb98f10b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.sharing.onlyManagersCanChangeAccess",
+   "text": "Only managers can change access",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.sharing.ownDescription",
+   "text": "Can change settings, manage access, and delete",
+   "description": null,
+   "files": [
+    "486317.83bb98f10b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.sharing.recipientMissingComputer",
+   "text": "{name} doesn\\u2019t have access to a computer {dot} uses",
+   "description": null,
+   "files": [
+    "486317.83bb98f10b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.sharing.recipientMissingConnection",
+   "text": "{name} doesn\\u2019t have access to a connection {dot} uses",
+   "description": null,
+   "files": [
+    "486317.83bb98f10b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.sharing.removeSelection",
+   "text": "Remove {name}",
+   "description": null,
+   "files": [
+    "486317.83bb98f10b.js",
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "sharedDot.sharing.reviewConnections",
+   "text": "Review connections",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.sharing.searching",
+   "text": "Searching workspace members",
+   "description": null,
+   "files": [
+    "486317.83bb98f10b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.sharing.searchPlaceholder",
+   "text": "Add people or teams",
+   "description": null,
+   "files": [
+    "486317.83bb98f10b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.sharing.searchUnavailable",
+   "text": "Your workspace doesn\\u2019t allow searching for members",
+   "description": null,
+   "files": [
+    "486317.83bb98f10b.js",
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "sharedDot.sharing.settingsUnavailable",
+   "text": "Couldn\\u2019t load sharing settings",
+   "description": null,
+   "files": [
+    "486317.83bb98f10b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.sharing.title",
+   "text": "Share {name}",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.sharing.useDescription",
+   "text": "Can read and send messages",
+   "description": null,
+   "files": [
+    "486317.83bb98f10b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.workspaceDraft.aboutRecipient",
+   "text": "Who reviews this request?",
+   "description": null,
+   "files": [
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.workspaceDraft.back",
+   "text": "Back",
+   "description": null,
+   "files": [
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.workspaceDraft.checkAccess",
+   "text": "Check access",
+   "description": null,
+   "files": [
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.workspaceDraft.conflict",
+   "text": "This request changed while you were editing. Reloading will discard your edits.",
+   "description": null,
+   "files": [
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.workspaceDraft.edit",
+   "text": "Edit request",
+   "description": null,
+   "files": [
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.workspaceDraft.loadError",
+   "text": "Couldn\\u2019t load your request",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js",
+    "493294.2ea9ec7ed3.js",
+    "644462.6de6485b87.js",
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 5
+  },
+  {
+   "id": "sharedDot.workspaceDraft.message",
+   "text": "Request message",
+   "description": null,
+   "files": [
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.workspaceDraft.newRequest",
+   "text": "New request",
+   "description": null,
+   "files": [
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.workspaceDraft.outcome",
+   "text": "{result, select, sent {Requested a workspace connection for {dot}. Awaiting admin review.} updated {Updated the connection request for {dot}. Awaiting admin review.} fulfilled {An admin fulfilled your last connection request for {dot}} denied {An admin declined your last connection request for {dot}} canceled {Your last connection request for {dot} was canceled} superseded {Your last connection request for {dot} was replaced} other {Your last connection request for {dot} was closed}}",
+   "description": null,
+   "files": [
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.workspaceDraft.recipient",
+   "text": "Your request goes to a workspace admin",
+   "description": null,
+   "files": [
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.workspaceDraft.reload",
+   "text": "Reload request",
+   "description": null,
+   "files": [
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.workspaceDraft.retry",
+   "text": "Retry",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js",
+    "493294.2ea9ec7ed3.js",
+    "644462.6de6485b87.js",
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 5
+  },
+  {
+   "id": "sharedDot.workspaceDraft.saveError",
+   "text": "Couldn\\u2019t save your request. Please try again.",
+   "description": null,
+   "files": [
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.workspaceDraft.setup",
+   "text": "Continue setup in Admin Console",
+   "description": null,
+   "files": [
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.workspaceDraft.submit",
+   "text": "{action, select, update {Update request} other {Send request}}",
+   "description": null,
+   "files": [
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.workspaceDraft.suggestedReason",
+   "text": "Please set up \\u201C{pluginName} \\xb7 {resource}\\u201D with {access, select, read_write {read and write} other {read-only}} access.{lineBreak}{purpose}",
+   "description": null,
+   "files": [
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.workspaceDraft.title",
+   "text": "Request a connection",
+   "description": null,
+   "files": [
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sharedDot.workspaceDraft.unavailable",
+   "text": "Workspace connection requests are unavailable.",
+   "description": null,
+   "files": [
+    "105176.dd6bfd305d.js",
+    "493294.2ea9ec7ed3.js",
+    "644462.6de6485b87.js",
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 5
+  },
+  {
+   "id": "sharedDot.workspaceDraft.useSuggestion",
+   "text": "Use suggested message",
+   "description": null,
+   "files": [
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "shareDialog.collaborators.heading",
+   "text": "Who has access",
+   "description": null,
+   "files": [
+    "486317.83bb98f10b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "shareDialog.linkAccess",
+   "text": "Link access",
+   "description": null,
+   "files": [
+    "486317.83bb98f10b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "shareDialog.loadError",
+   "text": "Could not load sharing permissions",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "shareDialog.loading",
+   "text": "Loading sharing settings\\u2026",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "shareDialog.loadingLinkAccess",
+   "text": "Loading link access\\u2026",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "shareDialog.retry",
+   "text": "Retry",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "shareDialog.teamMembers.empty",
+   "text": "No members",
+   "description": null,
+   "files": [
+    "486317.83bb98f10b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "shareDialog.teamMembers.failed",
+   "text": "Couldn\\u2019t load members",
+   "description": null,
+   "files": [
+    "486317.83bb98f10b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "shareDialog.teamMembers.loading",
+   "text": "Loading members\\u2026",
+   "description": null,
+   "files": [
+    "486317.83bb98f10b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "shareDialog.teamMembers.previewLabel",
+   "text": "Members of {team}",
+   "description": null,
+   "files": [
+    "486317.83bb98f10b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "shareDialog.teamMembers.retry",
+   "text": "Try again",
+   "description": null,
+   "files": [
+    "486317.83bb98f10b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "shareDialog.teamMembers.unnamed",
+   "text": "Team member",
+   "description": null,
+   "files": [
+    "486317.83bb98f10b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "shareDialog.teamMembers.viewMembers",
+   "text": "View members",
+   "description": null,
+   "files": [
+    "486317.83bb98f10b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "shareDialog.workspaceGroupMemberCount",
+   "text": "{count, plural, one {# member} other {# members}}",
+   "description": null,
+   "files": [
+    "486317.83bb98f10b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "shareRecipientPicker.alreadyHasAccess",
+   "text": "Already has access",
+   "description": null,
+   "files": [
+    "486317.83bb98f10b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sidebar.navItem.unread",
+   "text": "Unread updates",
+   "description": null,
+   "files": [
+    "687929.29b44e9761.js",
+    "693120.7d9585f564.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "sidebarElectron.showMore",
+   "text": "Show more",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "skills.pageSearchInput.clear",
+   "text": "Clear search",
+   "description": null,
+   "files": [
+    "644462.6de6485b87.js",
+    "719598.d342aa5dea.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "teamDots.directory.actions",
+   "text": "Actions for {name}",
+   "description": null,
+   "files": [
+    "384827.3a88b9c997.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "teamDots.directory.activitiesTab",
+   "text": "Activity",
+   "description": null,
+   "files": [
+    "384827.3a88b9c997.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "teamDots.directory.clearField",
+   "text": "Clear search field",
+   "description": null,
+   "files": [
+    "384827.3a88b9c997.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "teamDots.directory.clearSearch",
+   "text": "Clear search",
+   "description": null,
+   "files": [
+    "384827.3a88b9c997.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "teamDots.directory.create",
+   "text": "Create",
+   "description": null,
+   "files": [
+    "384827.3a88b9c997.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "teamDots.directory.dotsTab",
+   "text": "Dots",
+   "description": null,
+   "files": [
+    "384827.3a88b9c997.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "teamDots.directory.draft",
+   "text": "Draft",
+   "description": null,
+   "files": [
+    "384827.3a88b9c997.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "teamDots.directory.draftLink",
+   "text": "{name} (Draft)",
+   "description": null,
+   "files": [
+    "384827.3a88b9c997.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "teamDots.directory.empty",
+   "text": "No team dots yet",
+   "description": null,
+   "files": [
+    "384827.3a88b9c997.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "teamDots.directory.heading",
+   "text": "Team dots",
+   "description": null,
+   "files": [
+    "384827.3a88b9c997.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "teamDots.directory.lastActive",
+   "text": "Last active {time}",
+   "description": null,
+   "files": [
+    "384827.3a88b9c997.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "teamDots.directory.loadError",
+   "text": "Couldn\\u2019t load team dots",
+   "description": null,
+   "files": [
+    "384827.3a88b9c997.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "teamDots.directory.noActivityYet",
+   "text": "No activity yet",
+   "description": null,
+   "files": [
+    "384827.3a88b9c997.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "teamDots.directory.noManaged",
+   "text": "You don\\u2019t manage any team dots yet",
+   "description": null,
+   "files": [
+    "384827.3a88b9c997.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "teamDots.directory.noMatches",
+   "text": "No matching dots",
+   "description": null,
+   "files": [
+    "384827.3a88b9c997.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "teamDots.directory.pause",
+   "text": "Pause",
+   "description": null,
+   "files": [
+    "384827.3a88b9c997.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "teamDots.directory.pin",
+   "text": "Pin",
+   "description": null,
+   "files": [
+    "384827.3a88b9c997.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "teamDots.directory.retry",
+   "text": "Retry",
+   "description": null,
+   "files": [
+    "384827.3a88b9c997.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "teamDots.directory.search",
+   "text": "Search",
+   "description": null,
+   "files": [
+    "384827.3a88b9c997.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "teamDots.directory.share",
+   "text": "Share {name}",
+   "description": null,
+   "files": [
+    "384827.3a88b9c997.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "teamDots.directory.unpin",
+   "text": "Unpin",
+   "description": null,
+   "files": [
+    "384827.3a88b9c997.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "teamDots.directory.unreadAndActive",
+   "text": "{unread} \\xb7 {activity}",
+   "description": null,
+   "files": [
+    "384827.3a88b9c997.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "teamDots.directory.unreadAtLeast",
+   "text": "{count, number}+ unread",
+   "description": null,
+   "files": [
+    "384827.3a88b9c997.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "teamDots.directory.unreadCount",
+   "text": "{count, number} unread",
+   "description": null,
+   "files": [
+    "384827.3a88b9c997.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "teamDots.directory.views",
+   "text": "Team dot views",
+   "description": null,
+   "files": [
+    "384827.3a88b9c997.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-shared-links.unnamed",
+   "text": "Unnamed connection",
+   "description": null,
+   "files": [
+    "219082.00bc6f8e1c.js"
+   ],
+   "file_count": 1
+  }
+ ],
+ "imports": [],
+ "hot_props": [
+  {
+   "name": "children",
+   "count": 1415
+  },
+  {
+   "name": "id",
+   "count": 1046
+  },
+  {
+   "name": "className",
+   "count": 935
+  },
+  {
+   "name": "defaultMessage",
+   "count": 830
+  },
+  {
+   "name": "accountId",
+   "count": 272
+  },
+  {
+   "name": "size",
+   "count": 216
+  },
+  {
+   "name": "userId",
+   "count": 211
+  },
+  {
+   "name": "disabled",
+   "count": 204
+  },
+  {
+   "name": "label",
+   "count": 184
+  },
+  {
+   "name": "onClick",
+   "count": 170
+  },
+  {
+   "name": "type",
+   "count": 167
+  },
+  {
+   "name": "color",
+   "count": 148
+  },
+  {
+   "name": "get",
+   "count": 148
+  },
+  {
+   "name": "signal",
+   "count": 148
+  },
+  {
+   "name": "retry",
+   "count": 142
+  },
+  {
+   "name": "x",
+   "count": 140
+  },
+  {
+   "name": "values",
+   "count": 137
+  },
+  {
+   "name": "connectorId",
+   "count": 136
+  },
+  {
+   "name": "enabled",
+   "count": 132
+  },
+  {
+   "name": "name",
+   "count": 131
+  },
+  {
+   "name": "y",
+   "count": 129
+  },
+  {
+   "name": "null",
+   "count": 123
+  },
+  {
+   "name": "queryKey",
+   "count": 118
+  },
+  {
+   "name": "role",
+   "count": 112
+  },
+  {
+   "name": "pluginId",
+   "count": 110
+  },
+  {
+   "name": "data",
+   "count": 108
+  },
+  {
+   "name": "description",
+   "count": 104
+  },
+  {
+   "name": "status",
+   "count": 102
+  },
+  {
+   "name": "query",
+   "count": 102
+  },
+  {
+   "name": "variant",
+   "count": 100
+  },
+  {
+   "name": "title",
+   "count": 96
+  },
+  {
+   "name": "target",
+   "count": 92
+  },
+  {
+   "name": "expectedIdentity",
+   "count": 90
+  },
+  {
+   "name": "additionalHeaders",
+   "count": 85
+  },
+  {
+   "name": "height",
+   "count": 84
+  },
+  {
+   "name": "icon",
+   "count": 82
+  },
+  {
+   "name": "scope",
+   "count": 80
+  },
+  {
+   "name": "parameters",
+   "count": 80
+  },
+  {
+   "name": "width",
+   "count": 78
+  },
+  {
+   "name": "error",
+   "count": 77
+  },
+  {
+   "name": "path",
+   "count": 72
+  },
+  {
+   "name": "value",
+   "count": 70
+  },
+  {
+   "name": "pluginName",
+   "count": 69
+  },
+  {
+   "name": "plugin",
+   "count": 67
+  },
+  {
+   "name": "profile",
+   "count": 66
+  },
+  {
+   "name": "hostId",
+   "count": 66
+  },
+  {
+   "name": "onSelect",
+   "count": 65
+  },
+  {
+   "name": "content",
+   "count": 63
+  },
+  {
+   "name": "ref",
+   "count": 63
+  },
+  {
+   "name": "queryFn",
+   "count": 62
+  },
+  {
+   "name": "staleTime",
+   "count": 62
+  },
+  {
+   "name": "onChange",
+   "count": 60
+  },
+  {
+   "name": "kind",
+   "count": 60
+  },
+  {
+   "name": "dot",
+   "count": 59
+  },
+  {
+   "name": "onClose",
+   "count": 59
+  },
+  {
+   "name": "linkId",
+   "count": 58
+  },
+  {
+   "name": "dotId",
+   "count": 54
+  },
+  {
+   "name": "onOpenChange",
+   "count": 48
+  },
+  {
+   "name": "source",
+   "count": 47
+  },
+  {
+   "name": "alt",
+   "count": 46
+  },
+  {
+   "name": "open",
+   "count": 45
+  },
+  {
+   "name": "displayName",
+   "count": 45
+  },
+  {
+   "name": "isLoading",
+   "count": 42
+  },
+  {
+   "name": "hover",
+   "count": 42
+  },
+  {
+   "name": "capability",
+   "count": 41
+  },
+  {
+   "name": "assertRequestCurrent",
+   "count": 40
+  },
+  {
+   "name": "limit",
+   "count": 40
+  },
+  {
+   "name": "conversationId",
+   "count": 40
+  },
+  {
+   "name": "requestBody",
+   "count": 39
+  },
+  {
+   "name": "fallback",
+   "count": 39
+  },
+  {
+   "name": "cancelRefetch",
+   "count": 39
+  },
+  {
+   "name": "listClassName",
+   "count": 38
+  },
+  {
+   "name": "tabButtonClassName",
+   "count": 38
+  },
+  {
+   "name": "serviceAccountId",
+   "count": 37
+  },
+  {
+   "name": "loading",
+   "count": 36
+  },
+  {
+   "name": "before",
+   "count": 35
+  },
+  {
+   "name": "src",
+   "count": 34
+  },
+  {
+   "name": "isFetching",
+   "count": 33
+  },
+  {
+   "name": "action",
+   "count": 33
+  },
+  {
+   "name": "e",
+   "count": 33
+  },
+  {
+   "name": "triggerButton",
+   "count": 33
+  },
+  {
+   "name": "state",
+   "count": 32
+  },
+  {
+   "name": "isError",
+   "count": 32
+  },
+  {
+   "name": "items",
+   "count": 32
+  },
+  {
+   "name": "listings",
+   "count": 32
+  },
+  {
+   "name": "after",
+   "count": 32
+  },
+  {
+   "name": "dotName",
+   "count": 30
+  },
+  {
+   "name": "control",
+   "count": 30
+  },
+  {
+   "name": "accountLabel",
+   "count": 30
+  },
+  {
+   "name": "tbo_id",
+   "count": 30
+  },
+  {
+   "name": "logoUrl",
+   "count": 29
+  },
+  {
+   "name": "onRetry",
+   "count": 29
+  },
+  {
+   "name": "avatar",
+   "count": 29
+  },
+  {
+   "name": "d",
+   "count": 29
+  },
+  {
+   "name": "actions",
+   "count": 28
+  },
+  {
+   "name": "placeholder",
+   "count": 28
+  },
+  {
+   "name": "frame",
+   "count": 28
+  },
+  {
+   "name": "unselectedClassName",
+   "count": 28
+  },
+  {
+   "name": "pageToken",
+   "count": 28
+  },
+  {
+   "name": "connected",
+   "count": 27
+  },
+  {
+   "name": "refetchOnMount",
+   "count": 26
+  },
+  {
+   "name": "colorKey",
+   "count": 26
+  },
+  {
+   "name": "opacity",
+   "count": 26
+  },
+  {
+   "name": "align",
+   "count": 26
+  },
+  {
+   "name": "refetch",
+   "count": 25
+  },
+  {
+   "name": "reason",
+   "count": 25
+  },
+  {
+   "name": "isFetchingNextPage",
+   "count": 25
+  },
+  {
+   "name": "style",
+   "count": 25
+  },
+  {
+   "name": "pending",
+   "count": 24
+  },
+  {
+   "name": "tabIndex",
+   "count": 24
+  },
+  {
+   "name": "n",
+   "count": 24
+  },
+  {
+   "name": "hasNextPage",
+   "count": 24
+  },
+  {
+   "name": "count",
+   "count": 24
+  },
+  {
+   "name": "selectedClassName",
+   "count": 24
+  },
+  {
+   "name": "fill",
+   "count": 24
+  },
+  {
+   "name": "tone",
+   "count": 23
+  },
+  {
+   "name": "as",
+   "count": 23
+  },
+  {
+   "name": "identity",
+   "count": 23
+  },
+  {
+   "name": "autoFocus",
+   "count": 22
+  },
+  {
+   "name": "subtitle",
+   "count": 22
+  },
+  {
+   "name": "appId",
+   "count": 22
+  },
+  {
+   "name": "inventory",
+   "count": 21
+  },
+  {
+   "name": "onKeyDown",
+   "count": 21
+  },
+  {
+   "name": "marketplacePath",
+   "count": 21
+  },
+  {
+   "name": "settings",
+   "count": 20
+  },
+  {
+   "name": "audience",
+   "count": 20
+  },
+  {
+   "name": "inset",
+   "count": 20
+  },
+  {
+   "name": "fetchNextPage",
+   "count": 20
+  },
+  {
+   "name": "account",
+   "count": 20
+  },
+  {
+   "name": "pluginIds",
+   "count": 20
+  },
+  {
+   "name": "compact",
+   "count": 20
+  },
+  {
+   "name": "i",
+   "count": 19
+  },
+  {
+   "name": "knownAppId",
+   "count": 19
+  },
+  {
+   "name": "presentation",
+   "count": 19
+  },
+  {
+   "name": "viewBox",
+   "count": 19
+  },
+  {
+   "name": "access",
+   "count": 19
+  },
+  {
+   "name": "request",
+   "count": 18
+  },
+  {
+   "name": "operation",
+   "count": 18
+  },
+  {
+   "name": "isEnabled",
+   "count": 18
+  },
+  {
+   "name": "mode",
+   "count": 18
+  },
+  {
+   "name": "connectorIds",
+   "count": 18
+  },
+  {
+   "name": "t",
+   "count": 18
+  },
+  {
+   "name": "radius",
+   "count": 18
+  },
+  {
+   "name": "skill",
+   "count": 18
+  },
+  {
+   "name": "search",
+   "count": 17
+  },
+  {
+   "name": "onSavingChange",
+   "count": 17
+  },
+  {
+   "name": "dotServiceAccountId",
+   "count": 17
+  },
+  {
+   "name": "category",
+   "count": 17
+  },
+  {
+   "name": "autoDispose",
+   "count": 17
+  },
+  {
+   "name": "offset",
+   "count": 17
+  },
+  {
+   "name": "foreground",
+   "count": 17
+  },
+  {
+   "name": "reference",
+   "count": 17
+  },
+  {
+   "name": "modal",
+   "count": 17
+  },
+  {
+   "name": "tagIds",
+   "count": 17
+  },
+  {
+   "name": "ariaLabel",
+   "count": 16
+  },
+  {
+   "name": "options",
+   "count": 16
+  },
+  {
+   "name": "logoDarkUrl",
+   "count": 16
+  },
+  {
+   "name": "isPending",
+   "count": 16
+  },
+  {
+   "name": "unselectedTextClassName",
+   "count": 16
+  },
+  {
+   "name": "default",
+   "count": 16
+  },
+  {
+   "name": "select",
+   "count": 16
+  },
+  {
+   "name": "clientThreadId",
+   "count": 16
+  },
+  {
+   "name": "installedIds",
+   "count": 16
+  },
+  {
+   "name": "uninstallableIds",
+   "count": 16
+  },
+  {
+   "name": "required",
+   "count": 15
+  },
+  {
+   "name": "preventScroll",
+   "count": 15
+  },
+  {
+   "name": "l",
+   "count": 15
+  },
+  {
+   "name": "asset",
+   "count": 15
+  },
+  {
+   "name": "connections",
+   "count": 15
+  },
+  {
+   "name": "onConnected",
+   "count": 15
+  },
+  {
+   "name": "bounds",
+   "count": 15
+  },
+  {
+   "name": "center",
+   "count": 15
+  },
+  {
+   "name": "left",
+   "count": 15
+  },
+  {
+   "name": "body",
+   "count": 15
+  },
+  {
+   "name": "spacing",
+   "count": 15
+  },
+  {
+   "name": "workspaceConnections",
+   "count": 15
+  },
+  {
+   "name": "connectorName",
+   "count": 15
+  },
+  {
+   "name": "checked",
+   "count": 15
+  },
+  {
+   "name": "hidden",
+   "count": 15
+  },
+  {
+   "name": "visibility",
+   "count": 15
+  },
+  {
+   "name": "origin",
+   "count": 15
+  },
+  {
+   "name": "primaryCtaText",
+   "count": 14
+  },
+  {
+   "name": "onPrimaryCtaClick",
+   "count": 14
+  },
+  {
+   "name": "f",
+   "count": 14
+  },
+  {
+   "name": "connectionsLoaded",
+   "count": 14
+  },
+  {
+   "name": "entry",
+   "count": 14
+  },
+  {
+   "name": "initial",
+   "count": 14
+  },
+  {
+   "name": "duration",
+   "count": 14
+  },
+  {
+   "name": "account_id",
+   "count": 14
+  },
+  {
+   "name": "canvas",
+   "count": 14
+  },
+  {
+   "name": "inkBounds",
+   "count": 14
+  },
+  {
+   "name": "visualBounds",
+   "count": 14
+  },
+  {
+   "name": "paint",
+   "count": 14
+  },
+  {
+   "name": "optical",
+   "count": 14
+  },
+  {
+   "name": "shape",
+   "count": 14
+  },
+  {
+   "name": "insets",
+   "count": 14
+  },
+  {
+   "name": "top",
+   "count": 14
+  },
+  {
+   "name": "right",
+   "count": 14
+  },
+  {
+   "name": "bottom",
+   "count": 14
+  },
+  {
+   "name": "anchors",
+   "count": 14
+  },
+  {
+   "name": "ink",
+   "count": 14
+  },
+  {
+   "name": "capabilities",
+   "count": 14
+  },
+  {
+   "name": "canManage",
+   "count": 14
+  },
+  {
+   "name": "tboId",
+   "count": 14
+  },
+  {
+   "name": "q",
+   "count": 14
+  },
+  {
+   "name": "item",
+   "count": 14
+  },
+  {
+   "name": "browser",
+   "count": 14
+  },
+  {
+   "name": "onSubmit",
+   "count": 13
+  },
+  {
+   "name": "trailingContent",
+   "count": 13
+  },
+  {
+   "name": "onCloseAutoFocus",
+   "count": 13
+  },
+  {
+   "name": "productSku",
+   "count": 13
+  },
+  {
+   "name": "appName",
+   "count": 13
+  },
+  {
+   "name": "failed",
+   "count": 13
+  },
+  {
+   "name": "md",
+   "count": 13
+  },
+  {
+   "name": "plugins",
+   "count": 13
+  },
+  {
+   "name": "recipient",
+   "count": 13
+  },
+  {
+   "name": "link_id",
+   "count": 13
+  },
+  {
+   "name": "selected",
+   "count": 12
+  },
+  {
+   "name": "refetchOnWindowFocus",
+   "count": 12
+  },
+  {
+   "name": "footer",
+   "count": 12
+  },
+  {
+   "name": "secondaryLabel",
+   "count": 12
+  },
+  {
+   "name": "inert",
+   "count": 12
+  },
+  {
+   "name": "surface",
+   "count": 12
+  },
+  {
+   "name": "servicePlugin",
+   "count": 12
+  },
+  {
+   "name": "workspaceInstalledIds",
+   "count": 12
+  },
+  {
+   "name": "requiredAppIds",
+   "count": 12
+  },
+  {
+   "name": "preview",
+   "count": 12
+  },
+  {
+   "name": "controlSizing",
+   "count": 11
+  },
+  {
+   "name": "isFetchNextPageError",
+   "count": 11
+  },
+  {
+   "name": "threadId",
+   "count": 11
+  },
+  {
+   "name": "transition",
+   "count": 11
+  },
+  {
+   "name": "key",
+   "count": 11
+  },
+  {
+   "name": "D",
+   "count": 11
+  },
+  {
+   "name": "remotePluginId",
+   "count": 11
+  },
+  {
+   "name": "muted",
+   "count": 11
+  },
+  {
+   "name": "el",
+   "count": 11
+  },
+  {
+   "name": "marketplaceName",
+   "count": 11
+  },
+  {
+   "name": "pages",
+   "count": 11
+  },
+  {
+   "name": "draft",
+   "count": 11
+  },
+  {
+   "name": "dotIds",
+   "count": 11
+  },
+  {
+   "name": "remoteMarketplaceName",
+   "count": 11
+  },
+  {
+   "name": "computerName",
+   "count": 11
+  },
+  {
+   "name": "onBack",
+   "count": 10
+  },
+  {
+   "name": "maxLength",
+   "count": 10
+  },
+  {
+   "name": "isPrimaryCtaDisabled",
+   "count": 10
+  },
+  {
+   "name": "inline",
+   "count": 10
+  },
+  {
+   "name": "message",
+   "count": 10
+  },
+  {
+   "name": "installed",
+   "count": 10
+  },
+  {
+   "name": "accountUserId",
+   "count": 10
+  },
+  {
+   "name": "includeProfilePhotos",
+   "count": 10
+  }
+ ],
+ "literal_count": 3473,
+ "literals_file": ".work/261209/literals/dot.json"
+}

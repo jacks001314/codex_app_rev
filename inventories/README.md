@@ -1,7 +1,8 @@
 # 全量清单存档（diff 基线）
 
-`inventory.mjs` 对 **整个 `app.asar`** 产出的条目级清单。每个条目是
-`{ p: asar 内路径, s: 原始字节, u: unpacked, d: 是否目录, x: 扩展名 }`。
+`inventory.mjs` / `inventory-261209.mjs` 对 **整个 asar** 产出的条目级清单。每个条目是
+`{ p: asar 内路径, s: 原始字节, u: unpacked, d: 是否目录, x: 扩展名 }`；
+26.1209 起带第五个字段 `a`（`app.asar` / `webview.asar`），因为渲染层已拆成独立档案。
 
 **这是版本 diff 的唯一基线。** MSIX 升级会替换整个
 `C:\Program Files\WindowsApps\OpenAI.Codex_<version>_...` 目录，旧 `app.asar`
@@ -16,6 +17,7 @@
 | `inventory-261103.json` | `26.1103.4239.0` | `26.1103.32239` | `25471` | 2026-11-09 | 20,127 | 2.6 MB |
 | `inventory-261106.json` | `26.1106.6628.0` | `26.1106.51428` | `26605` | 2026-11-15 | 20,220 | 2.5 MB |
 | `inventory-261117.json` | `26.1117.4957.0` | `26.1117.41037` | `29803` | 2026-11-24 | 15,862 | 1.9 MB |
+| `inventory-261209.json` | `26.1209.2433.0` | `26.1209.21633` | `38623` | 2026-12-14 | 16,007 | 2.3 MB |
 
 ## 缺失的基线
 
@@ -27,9 +29,15 @@
 
 这两段缺口导致 26.903 → 26.928 之间的中间态无法回填。
 
-## 已就绪但尚未生效的下一版（26.1123 runtime）
+## 26.1209 的档案拆分（本轮更新）
 
-2026-11-24 10:06 装机了一个**新版 Primary Runtime**，但主程序包仍是 26.1117.4957.0：
+26.1209 起同一个应用包内有两个 asar：`app\resources\app.asar`（主进程，26.1 MiB）与
+`app\resources\webview.asar`（渲染层，416.4 MiB）。**采集必须一次遍历两个档案**，
+否则 diff 会出现“渲染层 93% 消失”的假象。当前安装的 runtime 是
+`OpenAI.CodexPrimaryRuntime.v26-1209-1414-0`（Node `24.24.0-cua.1`、Python `3.12.16`、
+`artifactToolVersion` `2.8.242`）。
+
+历史运行时基线（26.1117 时期记录，保留备查）：
 
 | 包 | 版本 | 安装时间 | 文件 / 体积 |
 | --- | --- | --- | --- |
@@ -40,9 +48,8 @@
 `artifactToolVersion` `2.8.169` → `2.8.194`，`nativeDependencies` 重新包含 **`tectonic`**
 （26.1117 主程序里它只剩 4 文件 / 46 KB）。`dependencies/` 从约 1.37 GiB 降到 1.08 GiB。
 
-**这还不是可分析的目标**：`app.asar` 属于 `OpenAI.Codex` 包，目前没有 26.1123 的
-`OpenAI.Codex` 包（`C:\Program Files\WindowsApps\OpenAI.Codex_26.1123.*` 不存在）。
-记录这些是为了在升级替换前留下运行时侧的基线；主程序升级后仍须立刻跑一次 `inventory.mjs`。
+运行时与主程序包版本并不总是同步；记录这些是为了在升级替换前留下运行时侧的基线。
+主程序升级后仍须立刻跑一次清单采集（26.1209 用 `inventory-261209.mjs`，双档案）。
 
 
 ## 用法

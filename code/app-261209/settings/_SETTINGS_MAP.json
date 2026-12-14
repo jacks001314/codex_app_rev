@@ -1,0 +1,1433 @@
+{
+ "generated_at": "2026-12-14T02:44:43.866Z",
+ "source": {
+  "archives": [
+   "app.asar",
+   "webview.asar"
+  ],
+  "descriptor_chunk": "webview/assets/async/897228.23e5da3446.js",
+  "nav_chunk": "webview/assets/async/610328.76ea21ce4f.js",
+  "visibility_chunk": "webview/assets/async/545487.b340e25ff0.js",
+  "loader_chunk": "webview/assets/async/925098.35be929f0b.js",
+  "app_version": "26.1209.21633"
+ },
+ "slug_list": [
+  "general-settings",
+  "notifications",
+  "import",
+  "profile",
+  "security",
+  "account",
+  "age",
+  "agreements",
+  "parental-controls",
+  "trusted-contact",
+  "safety",
+  "time-management",
+  "appearance",
+  "accessibility",
+  "voice",
+  "storage",
+  "pets",
+  "chronicle",
+  "appshots",
+  "git-settings",
+  "connections",
+  "codex-cloud",
+  "code-review",
+  "local-environments",
+  "worktrees",
+  "agent",
+  "work-settings",
+  "personalization",
+  "keyboard-shortcuts",
+  "codex-micro",
+  "usage",
+  "billing",
+  "analytics",
+  "consumer-view",
+  "usage-code-review",
+  "debug",
+  "browser-use",
+  "extension",
+  "computer-use",
+  "mcp-settings",
+  "gateways",
+  "hooks-settings",
+  "plugins-settings",
+  "file-type-handlers",
+  "rosalind",
+  "skills-settings",
+  "data-controls",
+  "archived-chats",
+  "ads-controls",
+  "teams",
+  "cloud-computer",
+  "passwords"
+ ],
+ "nav_order_list": [
+  "general-settings",
+  "notifications",
+  "import",
+  "profile",
+  "security",
+  "account",
+  "parental-controls",
+  "trusted-contact",
+  "safety",
+  "appearance",
+  "accessibility",
+  "voice",
+  "storage",
+  "chronicle",
+  "appshots",
+  "agent",
+  "personalization",
+  "pets",
+  "usage",
+  "billing",
+  "analytics",
+  "consumer-view",
+  "usage-code-review",
+  "debug",
+  "keyboard-shortcuts",
+  "codex-micro",
+  "mcp-settings",
+  "gateways",
+  "rosalind",
+  "hooks-settings",
+  "connections",
+  "codex-cloud",
+  "code-review",
+  "git-settings",
+  "local-environments",
+  "worktrees",
+  "browser-use",
+  "cloud-computer",
+  "passwords",
+  "extension",
+  "computer-use",
+  "native-companion",
+  "data-controls",
+  "archived-chats",
+  "agreements",
+  "ads-controls"
+ ],
+ "descriptor_order": [
+  {
+   "slug": "general-settings",
+   "appRoute": null
+  },
+  {
+   "slug": "notifications",
+   "appRoute": null
+  },
+  {
+   "slug": "import",
+   "appRoute": null
+  },
+  {
+   "slug": "profile",
+   "appRoute": "/profile"
+  },
+  {
+   "slug": "security",
+   "appRoute": null
+  },
+  {
+   "slug": "account",
+   "appRoute": null
+  },
+  {
+   "slug": "age",
+   "appRoute": null
+  },
+  {
+   "slug": "agreements",
+   "appRoute": null
+  },
+  {
+   "slug": "parental-controls",
+   "appRoute": null
+  },
+  {
+   "slug": "trusted-contact",
+   "appRoute": null
+  },
+  {
+   "slug": "safety",
+   "appRoute": null
+  },
+  {
+   "slug": "time-management",
+   "appRoute": null
+  },
+  {
+   "slug": "appearance",
+   "appRoute": null
+  },
+  {
+   "slug": "accessibility",
+   "appRoute": null
+  },
+  {
+   "slug": "voice",
+   "appRoute": null
+  },
+  {
+   "slug": "storage",
+   "appRoute": null
+  },
+  {
+   "slug": "pets",
+   "appRoute": null
+  },
+  {
+   "slug": "chronicle",
+   "appRoute": null
+  },
+  {
+   "slug": "appshots",
+   "appRoute": null
+  },
+  {
+   "slug": "git-settings",
+   "appRoute": null
+  },
+  {
+   "slug": "connections",
+   "appRoute": null
+  },
+  {
+   "slug": "codex-cloud",
+   "appRoute": null
+  },
+  {
+   "slug": "code-review",
+   "appRoute": null
+  },
+  {
+   "slug": "local-environments",
+   "appRoute": null
+  },
+  {
+   "slug": "worktrees",
+   "appRoute": null
+  },
+  {
+   "slug": "agent",
+   "appRoute": null
+  },
+  {
+   "slug": "work-settings",
+   "appRoute": null
+  },
+  {
+   "slug": "personalization",
+   "appRoute": null
+  },
+  {
+   "slug": "keyboard-shortcuts",
+   "appRoute": null
+  },
+  {
+   "slug": "codex-micro",
+   "appRoute": null
+  },
+  {
+   "slug": "usage",
+   "appRoute": null
+  },
+  {
+   "slug": "billing",
+   "appRoute": null
+  },
+  {
+   "slug": "analytics",
+   "appRoute": null
+  },
+  {
+   "slug": "consumer-view",
+   "appRoute": null
+  },
+  {
+   "slug": "usage-code-review",
+   "appRoute": null
+  },
+  {
+   "slug": "debug",
+   "appRoute": null
+  },
+  {
+   "slug": "browser-use",
+   "appRoute": null
+  },
+  {
+   "slug": "extension",
+   "appRoute": null
+  },
+  {
+   "slug": "computer-use",
+   "appRoute": null
+  },
+  {
+   "slug": "mcp-settings",
+   "appRoute": null
+  },
+  {
+   "slug": "gateways",
+   "appRoute": null
+  },
+  {
+   "slug": "hooks-settings",
+   "appRoute": null
+  },
+  {
+   "slug": "plugins-settings",
+   "appRoute": null
+  },
+  {
+   "slug": "file-type-handlers",
+   "appRoute": null
+  },
+  {
+   "slug": "rosalind",
+   "appRoute": null
+  },
+  {
+   "slug": "skills-settings",
+   "appRoute": null
+  },
+  {
+   "slug": "data-controls",
+   "appRoute": null
+  },
+  {
+   "slug": "archived-chats",
+   "appRoute": null
+  },
+  {
+   "slug": "ads-controls",
+   "appRoute": null
+  },
+  {
+   "slug": "teams",
+   "appRoute": null
+  },
+  {
+   "slug": "cloud-computer",
+   "appRoute": null
+  },
+  {
+   "slug": "passwords",
+   "appRoute": null
+  }
+ ],
+ "default_section": "general-settings",
+ "default_section_note": "取描述符表第一项；未找到独立默认常量（C 级）。",
+ "nav_groups": [
+  {
+   "key": "profile",
+   "heading": "settings.nav.heading.profile",
+   "slugs": [
+    "profile"
+   ]
+  },
+  {
+   "key": "account",
+   "heading": "settings.nav.heading.account",
+   "slugs": [
+    "security",
+    "account",
+    "parental-controls",
+    "trusted-contact",
+    "safety",
+    "usage",
+    "billing",
+    "analytics",
+    "consumer-view",
+    "usage-code-review"
+   ]
+  },
+  {
+   "key": "app",
+   "heading": "settings.nav.heading.app",
+   "slugs": [
+    "general-settings",
+    "appearance",
+    "accessibility",
+    "notifications",
+    "voice",
+    "agent",
+    "personalization",
+    "pets",
+    "keyboard-shortcuts",
+    "debug"
+   ]
+  },
+  {
+   "key": "data-privacy",
+   "heading": "settings.nav.heading.dataPrivacy",
+   "slugs": [
+    "import",
+    "data-controls",
+    "archived-chats",
+    "ads-controls",
+    "storage",
+    "agreements"
+   ]
+  },
+  {
+   "key": "teams",
+   "heading": null,
+   "slugs": [
+    "teams"
+   ]
+  },
+  {
+   "key": "integrations",
+   "heading": null,
+   "slugs": [
+    "plugins-settings",
+    "file-type-handlers",
+    "rosalind",
+    "passwords",
+    "computer-use",
+    "native-companion",
+    "chronicle",
+    "appshots",
+    "codex-micro",
+    "mcp-settings",
+    "skills-settings",
+    "browser-use",
+    "cloud-computer",
+    "extension"
+   ]
+  },
+  {
+   "key": "coding",
+   "heading": "settings.nav.heading.coding",
+   "slugs": [
+    "hooks-settings",
+    "gateways",
+    "connections",
+    "codex-cloud",
+    "code-review",
+    "git-settings",
+    "local-environments",
+    "worktrees"
+   ]
+  }
+ ],
+ "allowed_on_web": [
+  "profile",
+  "agent",
+  "personalization",
+  "mcp-settings",
+  "plugins-settings",
+  "file-type-handlers",
+  "hooks-settings",
+  "gateways",
+  "local-environments",
+  "worktrees",
+  "storage",
+  "archived-chats",
+  "voice"
+ ],
+ "capability": {
+  "account": "chatGpt",
+  "age": "chatGpt",
+  "agreements": "chatGpt",
+  "work-settings": "chatGpt",
+  "ads-controls": "chatGpt",
+  "parental-controls": "chatGpt",
+  "trusted-contact": "chatGpt",
+  "safety": "chatGpt",
+  "billing": "chatGpt",
+  "agent": "chatGptOrCodex",
+  "analytics": "codex",
+  "usage-code-review": "codex",
+  "appshots": "codexOrWorkLocal",
+  "extension": "chatGpt",
+  "cloud-computer": "chatGpt",
+  "passwords": "chatGpt",
+  "chronicle": "codexOrWorkLocal",
+  "codex-micro": "codexLocal",
+  "computer-use": "codexOrWorkLocal",
+  "connections": "codexLocal",
+  "consumer-view": "codex",
+  "data-controls": "chatGptOrCodex",
+  "archived-chats": "chatGptOrCodex",
+  "git-settings": "codexLocal",
+  "hooks-settings": "codexLocal",
+  "gateways": "codexLocal",
+  "import": "codexOrWorkLocal",
+  "keyboard-shortcuts": "codex",
+  "local-environments": "codexLocal",
+  "mcp-settings": "codexOrWorkLocal",
+  "plugins-settings": "codexOrWorkLocal",
+  "file-type-handlers": "codexOrWorkLocal",
+  "rosalind": "codexOrWorkLocal",
+  "profile": "codex",
+  "security": "chatGpt",
+  "storage": "chatGptOrCodex",
+  "skills-settings": "codexOrWorkLocal",
+  "usage": "chatGptOrCodex",
+  "voice": "chatGptOrCodex",
+  "worktrees": "codexLocal"
+ },
+ "slug_chunks": {
+  "native-companion": {
+   "component": null,
+   "chunks": []
+  },
+  "gateways": {
+   "component": "GatewaysSettings",
+   "chunks": [
+    {
+     "id": "978336",
+     "file": "webview/assets/async/978336.1b7d7ffa94.js"
+    },
+    {
+     "id": "931647",
+     "file": "webview/assets/async/931647.e663fdef07.js"
+    }
+   ]
+  },
+  "rosalind": {
+   "component": "RosalindSettings",
+   "chunks": [
+    {
+     "id": "868961",
+     "file": "webview/assets/async/868961.35670e016a.js"
+    },
+    {
+     "id": "442291",
+     "file": "webview/assets/async/442291.26927723c8.js"
+    },
+    {
+     "id": "348103",
+     "file": "webview/assets/async/348103.3b15670edd.js"
+    },
+    {
+     "id": "358012",
+     "file": "webview/assets/async/358012.db70bb41e0.js"
+    },
+    {
+     "id": "843494",
+     "file": "webview/assets/async/843494.e89ff805ab.js"
+    },
+    {
+     "id": "166330",
+     "file": "webview/assets/async/166330.cc7f47a7d1.js"
+    },
+    {
+     "id": "538238",
+     "file": "webview/assets/async/538238.0e19dba195.js"
+    }
+   ]
+  },
+  "billing": {
+   "component": null,
+   "chunks": []
+  },
+  "general-settings": {
+   "component": null,
+   "chunks": []
+  },
+  "notifications": {
+   "component": "NotificationsSettingsPage",
+   "chunks": [
+    {
+     "id": "550137",
+     "file": "webview/assets/async/550137.ac38e0ef1b.js"
+    }
+   ]
+  },
+  "import": {
+   "component": "ImportSettings",
+   "chunks": [
+    {
+     "id": "909298",
+     "file": "webview/assets/async/909298.4a1edfac81.js"
+    },
+    {
+     "id": "82301",
+     "file": "webview/assets/async/82301.160d03a13c.js"
+    },
+    {
+     "id": "103493",
+     "file": "webview/assets/async/103493.6be1443098.js"
+    }
+   ]
+  },
+  "profile": {
+   "component": "ProfileSettings",
+   "chunks": [
+    {
+     "id": "584510",
+     "file": "webview/assets/async/584510.0325e6e453.js"
+    },
+    {
+     "id": "596509",
+     "file": "webview/assets/async/596509.7befcc60d2.js"
+    },
+    {
+     "id": "276646",
+     "file": "webview/assets/async/276646.eea6177153.js"
+    }
+   ]
+  },
+  "security": {
+   "component": "ChatGptSecuritySettings",
+   "chunks": [
+    {
+     "id": "673156",
+     "file": "webview/assets/async/673156.762104c9e3.js"
+    },
+    {
+     "id": "963703",
+     "file": "webview/assets/async/963703.cfc7222960.js"
+    },
+    {
+     "id": "357381",
+     "file": "webview/assets/async/357381.6ebeb82c34.js"
+    },
+    {
+     "id": "627363",
+     "file": "webview/assets/async/627363.951a75b3c8.js"
+    },
+    {
+     "id": "279068",
+     "file": "webview/assets/async/279068.4cae4f256a.js"
+    },
+    {
+     "id": "65289",
+     "file": "webview/assets/async/65289.3db415a62f.js"
+    },
+    {
+     "id": "297238",
+     "file": "webview/assets/async/297238.1fcbd08464.js"
+    },
+    {
+     "id": "186224",
+     "file": "webview/assets/async/186224.25b6f31ecb.js"
+    }
+   ]
+  },
+  "account": {
+   "component": "ChatGptAccountSettings",
+   "chunks": [
+    {
+     "id": "673156",
+     "file": "webview/assets/async/673156.762104c9e3.js"
+    },
+    {
+     "id": "279068",
+     "file": "webview/assets/async/279068.4cae4f256a.js"
+    },
+    {
+     "id": "862354",
+     "file": "webview/assets/async/862354.66c11db6b7.js"
+    }
+   ]
+  },
+  "age": {
+   "component": "ChatGptAgeSettings",
+   "chunks": [
+    {
+     "id": "73237",
+     "file": "webview/assets/async/73237.e0bf59c655.js"
+    }
+   ]
+  },
+  "agreements": {
+   "component": "AgreementsSettings",
+   "chunks": [
+    {
+     "id": "204183",
+     "file": "webview/assets/async/204183.4de686bf29.js"
+    }
+   ]
+  },
+  "family": {
+   "component": null,
+   "chunks": []
+  },
+  "parental-controls": {
+   "component": null,
+   "chunks": []
+  },
+  "trusted-contact": {
+   "component": "ChatGptTrustedContactSettings",
+   "chunks": [
+    {
+     "id": "963703",
+     "file": "webview/assets/async/963703.cfc7222960.js"
+    },
+    {
+     "id": "357381",
+     "file": "webview/assets/async/357381.6ebeb82c34.js"
+    },
+    {
+     "id": "627363",
+     "file": "webview/assets/async/627363.951a75b3c8.js"
+    },
+    {
+     "id": "476405",
+     "file": "webview/assets/async/476405.2dbfb5ca54.js"
+    },
+    {
+     "id": "107748",
+     "file": "webview/assets/async/107748.81b9746933.js"
+    }
+   ]
+  },
+  "safety": {
+   "component": "ChatGptSafetySettings",
+   "chunks": [
+    {
+     "id": "117005",
+     "file": "webview/assets/async/117005.d5ba57b790.js"
+    }
+   ]
+  },
+  "time-management": {
+   "component": "ChatGptTimeManagementSettings",
+   "chunks": [
+    {
+     "id": "671133",
+     "file": "webview/assets/async/671133.c23b75be29.js"
+    }
+   ]
+  },
+  "keyboard-shortcuts": {
+   "component": "KeyboardShortcutsSettings",
+   "chunks": [
+    {
+     "id": "284258",
+     "file": "webview/assets/async/284258.097e849663.js"
+    },
+    {
+     "id": "396814",
+     "file": "webview/assets/async/396814.08301f141e.js"
+    },
+    {
+     "id": "323384",
+     "file": "webview/assets/async/323384.4bf0868370.js"
+    }
+   ]
+  },
+  "codex-micro": {
+   "component": "CodexMicroSettings",
+   "chunks": [
+    {
+     "id": "871836",
+     "file": "webview/assets/async/871836.c092ffb952.js"
+    }
+   ]
+  },
+  "appshots": {
+   "component": "AppshotsSettings",
+   "chunks": [
+    {
+     "id": "951850",
+     "file": "webview/assets/async/951850.9ccc5fcbf9.js"
+    }
+   ]
+  },
+  "accessibility": {
+   "component": "AccessibilitySettingsPage",
+   "chunks": [
+    {
+     "id": "82074",
+     "file": "webview/assets/async/82074.9331cbe4c3.js"
+    }
+   ]
+  },
+  "appearance": {
+   "component": "AppearanceSettings",
+   "chunks": [
+    {
+     "id": "526419",
+     "file": "webview/assets/async/526419.962d13c712.js"
+    },
+    {
+     "id": "448594",
+     "file": "webview/assets/async/448594.f20972e293.js"
+    }
+   ]
+  },
+  "voice": {
+   "component": "VoiceSettings",
+   "chunks": [
+    {
+     "id": "284258",
+     "file": "webview/assets/async/284258.097e849663.js"
+    },
+    {
+     "id": "396814",
+     "file": "webview/assets/async/396814.08301f141e.js"
+    },
+    {
+     "id": "409850",
+     "file": "webview/assets/async/409850.346c53ed95.js"
+    }
+   ]
+  },
+  "storage": {
+   "component": "DeviceStorageSettings",
+   "chunks": [
+    {
+     "id": "736060",
+     "file": "webview/assets/async/736060.734847ecf3.js"
+    }
+   ]
+  },
+  "pets": {
+   "component": "PetsSettingsRoute",
+   "chunks": [
+    {
+     "id": "868961",
+     "file": "webview/assets/async/868961.35670e016a.js"
+    },
+    {
+     "id": "442291",
+     "file": "webview/assets/async/442291.26927723c8.js"
+    },
+    {
+     "id": "923712",
+     "file": "webview/assets/async/923712.0572ee652e.js"
+    },
+    {
+     "id": "757833",
+     "file": "webview/assets/async/757833.573d94c418.js"
+    },
+    {
+     "id": "666398",
+     "file": "webview/assets/async/666398.787a53bc4c.js"
+    },
+    {
+     "id": "960811",
+     "file": "webview/assets/async/960811.d39357eb60.js"
+    },
+    {
+     "id": "284258",
+     "file": "webview/assets/async/284258.097e849663.js"
+    },
+    {
+     "id": "572526",
+     "file": "webview/assets/async/572526.e3fc0d532f.js"
+    },
+    {
+     "id": "877093",
+     "file": "webview/assets/async/877093.254850be83.js"
+    }
+   ]
+  },
+  "agent": {
+   "component": "ConfigurationPanel",
+   "chunks": [
+    {
+     "id": "753841",
+     "file": "webview/assets/async/753841.0c7907c07a.js"
+    },
+    {
+     "id": "281477",
+     "file": "webview/assets/async/281477.81a9530b29.js"
+    },
+    {
+     "id": "578167",
+     "file": "webview/assets/async/578167.c0467596bb.js"
+    }
+   ]
+  },
+  "work-settings": {
+   "component": "WorkSettingsPanel",
+   "chunks": [
+    {
+     "id": "723080",
+     "file": "webview/assets/async/723080.6508a0bc00.js"
+    }
+   ]
+  },
+  "git-settings": {
+   "component": "GitSettings",
+   "chunks": [
+    {
+     "id": "803739",
+     "file": "webview/assets/async/803739.f55c77fecd.js"
+    }
+   ]
+  },
+  "ads-controls": {
+   "component": "AdsControlsSettings",
+   "chunks": [
+    {
+     "id": "114243",
+     "file": "webview/assets/async/114243.4c452c232d.js"
+    }
+   ]
+  },
+  "archived-chats": {
+   "component": "DataControlsSettings",
+   "chunks": [
+    {
+     "id": "410778",
+     "file": "webview/assets/async/410778.ee827590a2.js"
+    }
+   ]
+  },
+  "data-controls": {
+   "component": "ChatGptDataControlsSettings",
+   "chunks": [
+    {
+     "id": "673156",
+     "file": "webview/assets/async/673156.762104c9e3.js"
+    },
+    {
+     "id": "279068",
+     "file": "webview/assets/async/279068.4cae4f256a.js"
+    },
+    {
+     "id": "28554",
+     "file": "webview/assets/async/28554.68ddb5dc9a.js"
+    }
+   ]
+  },
+  "code-review": {
+   "component": "CodeReviewAppSettings",
+   "chunks": [
+    {
+     "id": "854102",
+     "file": "webview/assets/async/854102.0fb5834fd9.js"
+    },
+    {
+     "id": "567689",
+     "file": "webview/assets/async/567689.6e923c9519.js"
+    }
+   ]
+  },
+  "codex-cloud": {
+   "component": "CodexCloudSettings",
+   "chunks": [
+    {
+     "id": "222773",
+     "file": "webview/assets/async/222773.c7d6805d0f.js"
+    },
+    {
+     "id": "797306",
+     "file": "webview/assets/async/797306.edbe687f00.js"
+    },
+    {
+     "id": "521940",
+     "file": "webview/assets/async/521940.d805d299ab.js"
+    },
+    {
+     "id": "435951",
+     "file": "webview/assets/async/435951.20e50fa443.js"
+    },
+    {
+     "id": "851943",
+     "file": "webview/assets/async/851943.e530aac356.js"
+    },
+    {
+     "id": "960371",
+     "file": "webview/assets/async/960371.7972c0a24e.js"
+    },
+    {
+     "id": "583345",
+     "file": "webview/assets/async/583345.87d2948cfb.js"
+    },
+    {
+     "id": "583006",
+     "file": "webview/assets/async/583006.18768f6bf8.js"
+    },
+    {
+     "id": "544355",
+     "file": "webview/assets/async/544355.4bb250b4e7.js"
+    },
+    {
+     "id": "60649",
+     "file": "webview/assets/async/60649.d71d5075c7.js"
+    },
+    {
+     "id": "227538",
+     "file": "webview/assets/async/227538.8e1bd81048.js"
+    }
+   ]
+  },
+  "personalization": {
+   "component": "ChatGptPersonalizationSettings",
+   "chunks": [
+    {
+     "id": "321957",
+     "file": "webview/assets/async/321957.3a9dd0dc53.js"
+    },
+    {
+     "id": "985828",
+     "file": "webview/assets/async/985828.9fbc791ae0.js"
+    },
+    {
+     "id": "868961",
+     "file": "webview/assets/async/868961.35670e016a.js"
+    },
+    {
+     "id": "442291",
+     "file": "webview/assets/async/442291.26927723c8.js"
+    },
+    {
+     "id": "753841",
+     "file": "webview/assets/async/753841.0c7907c07a.js"
+    },
+    {
+     "id": "281477",
+     "file": "webview/assets/async/281477.81a9530b29.js"
+    },
+    {
+     "id": "348103",
+     "file": "webview/assets/async/348103.3b15670edd.js"
+    },
+    {
+     "id": "358012",
+     "file": "webview/assets/async/358012.db70bb41e0.js"
+    },
+    {
+     "id": "374757",
+     "file": "webview/assets/async/374757.db869f40f7.js"
+    },
+    {
+     "id": "901368",
+     "file": "webview/assets/async/901368.71c511fdd3.js"
+    },
+    {
+     "id": "461556",
+     "file": "webview/assets/async/461556.ac016cacdd.js"
+    },
+    {
+     "id": "376195",
+     "file": "webview/assets/async/376195.8941d5edb9.js"
+    },
+    {
+     "id": "661727",
+     "file": "webview/assets/async/661727.9e7e22ebe0.js"
+    },
+    {
+     "id": "133510",
+     "file": "webview/assets/async/133510.2a829bae3a.js"
+    },
+    {
+     "id": "621070",
+     "file": "webview/assets/async/621070.0d2f1f0739.js"
+    },
+    {
+     "id": "658881",
+     "file": "webview/assets/async/658881.da1d4b6084.js"
+    },
+    {
+     "id": "72271",
+     "file": "webview/assets/async/72271.35f28f7c16.js"
+    },
+    {
+     "id": "301030",
+     "file": "webview/assets/async/301030.d124a69e30.js"
+    },
+    {
+     "id": "991488",
+     "file": "webview/assets/async/991488.8e57684510.js"
+    },
+    {
+     "id": "807336",
+     "file": "webview/assets/async/807336.bed266d556.js"
+    },
+    {
+     "id": "587936",
+     "file": "webview/assets/async/587936.d0e4aaafb3.js"
+    },
+    {
+     "id": "452048",
+     "file": "webview/assets/async/452048.88dcd4e7f2.js"
+    },
+    {
+     "id": "848904",
+     "file": "webview/assets/async/848904.58c27721c5.js"
+    },
+    {
+     "id": "664734",
+     "file": "webview/assets/async/664734.926ecdd123.js"
+    },
+    {
+     "id": "612928",
+     "file": "webview/assets/async/612928.c6f9347a76.js"
+    },
+    {
+     "id": "841255",
+     "file": "webview/assets/async/841255.f4b60f4858.js"
+    },
+    {
+     "id": "440915",
+     "file": "webview/assets/async/440915.29514276f1.js"
+    },
+    {
+     "id": "571962",
+     "file": "webview/assets/async/571962.c44b8fe277.js"
+    },
+    {
+     "id": "5636",
+     "file": "webview/assets/async/5636.554959072e.js"
+    },
+    {
+     "id": "348316",
+     "file": "webview/assets/async/348316.e8ba767c37.js"
+    },
+    {
+     "id": "366127",
+     "file": "webview/assets/async/366127.69f3fdca10.js"
+    },
+    {
+     "id": "337997",
+     "file": "webview/assets/async/337997.478e972a0c.js"
+    },
+    {
+     "id": "527386",
+     "file": "webview/assets/async/527386.6c887b3fe8.js"
+    },
+    {
+     "id": "608094",
+     "file": "webview/assets/async/608094.54f08f8479.js"
+    },
+    {
+     "id": "167649",
+     "file": "webview/assets/async/167649.c37daa2ea0.js"
+    },
+    {
+     "id": "752723",
+     "file": "webview/assets/async/752723.a78db5f613.js"
+    },
+    {
+     "id": "228569",
+     "file": "webview/assets/async/228569.ddfdc7ba92.js"
+    },
+    {
+     "id": "722053",
+     "file": "webview/assets/async/722053.aa27b116f7.js"
+    },
+    {
+     "id": "209606",
+     "file": null
+    },
+    {
+     "id": "553180",
+     "file": "webview/assets/async/553180.515dd612a4.js"
+    },
+    {
+     "id": "735276",
+     "file": "webview/assets/async/735276.4c72af124c.js"
+    },
+    {
+     "id": "261187",
+     "file": "webview/assets/async/261187.8c9e2a59ad.js"
+    },
+    {
+     "id": "348465",
+     "file": "webview/assets/async/348465.5406b0576c.js"
+    }
+   ]
+  },
+  "chronicle": {
+   "component": "ComputerHistorySettingsPage",
+   "chunks": [
+    {
+     "id": "860002",
+     "file": "webview/assets/async/860002.34a8496164.js"
+    }
+   ]
+  },
+  "usage": {
+   "component": null,
+   "chunks": []
+  },
+  "analytics": {
+   "component": null,
+   "chunks": []
+  },
+  "usage-code-review": {
+   "component": null,
+   "chunks": []
+  },
+  "consumer-view": {
+   "component": null,
+   "chunks": []
+  },
+  "debug": {
+   "component": "DebugSettings",
+   "chunks": [
+    {
+     "id": "69037",
+     "file": "webview/assets/async/69037.202a6995d1.js"
+    }
+   ]
+  },
+  "computer-use": {
+   "component": "ComputerUseSettings",
+   "chunks": [
+    {
+     "id": "649404",
+     "file": "webview/assets/async/649404.43444a7009.js"
+    },
+    {
+     "id": "555256",
+     "file": "webview/assets/async/555256.30f110fb99.js"
+    }
+   ]
+  },
+  "browser-use": {
+   "component": "DesktopBrowserSettings",
+   "chunks": [
+    {
+     "id": "649404",
+     "file": "webview/assets/async/649404.43444a7009.js"
+    },
+    {
+     "id": "681719",
+     "file": "webview/assets/async/681719.502b43e71a.js"
+    }
+   ]
+  },
+  "extension": {
+   "component": "BrowserExtensionSettings",
+   "chunks": [
+    {
+     "id": "649404",
+     "file": "webview/assets/async/649404.43444a7009.js"
+    },
+    {
+     "id": "290020",
+     "file": "webview/assets/async/290020.e7c737daad.js"
+    }
+   ]
+  },
+  "local-environments": {
+   "component": "LocalEnvironmentsSettings",
+   "chunks": [
+    {
+     "id": "663776",
+     "file": "webview/assets/async/663776.e6054ed75a.js"
+    },
+    {
+     "id": "754281",
+     "file": "webview/assets/async/754281.d4807a5f33.js"
+    },
+    {
+     "id": "830935",
+     "file": "webview/assets/async/830935.da51d0cb2d.js"
+    }
+   ]
+  },
+  "worktrees": {
+   "component": "WorktreesSettingsPage",
+   "chunks": [
+    {
+     "id": "854102",
+     "file": "webview/assets/async/854102.0fb5834fd9.js"
+    },
+    {
+     "id": "644095",
+     "file": "webview/assets/async/644095.626cc66ce8.js"
+    }
+   ]
+  },
+  "mcp-settings": {
+   "component": "McpSettings",
+   "chunks": [
+    {
+     "id": "753841",
+     "file": "webview/assets/async/753841.0c7907c07a.js"
+    },
+    {
+     "id": "281477",
+     "file": "webview/assets/async/281477.81a9530b29.js"
+    },
+    {
+     "id": "113538",
+     "file": "webview/assets/async/113538.8036d770e6.js"
+    },
+    {
+     "id": "449932",
+     "file": "webview/assets/async/449932.7210ea9261.js"
+    },
+    {
+     "id": "135858",
+     "file": "webview/assets/async/135858.fa185c103d.js"
+    },
+    {
+     "id": "362316",
+     "file": "webview/assets/async/362316.19661eb502.js"
+    },
+    {
+     "id": "257497",
+     "file": "webview/assets/async/257497.50e4f71fe6.js"
+    },
+    {
+     "id": "175036",
+     "file": "webview/assets/async/175036.443914d018.js"
+    }
+   ]
+  },
+  "hooks-settings": {
+   "component": "HooksSettings",
+   "chunks": [
+    {
+     "id": "518427",
+     "file": "webview/assets/async/518427.b6b02aa70c.js"
+    }
+   ]
+  },
+  "connections": {
+   "component": "RemoteConnectionsSettings",
+   "chunks": [
+    {
+     "id": "663776",
+     "file": "webview/assets/async/663776.e6054ed75a.js"
+    },
+    {
+     "id": "996150",
+     "file": "webview/assets/async/996150.c8fac073e6.js"
+    },
+    {
+     "id": "961101",
+     "file": "webview/assets/async/961101.d68d0658d6.js"
+    }
+   ]
+  },
+  "plugins-settings": {
+   "component": "PluginsSettings",
+   "chunks": [
+    {
+     "id": "753841",
+     "file": "webview/assets/async/753841.0c7907c07a.js"
+    },
+    {
+     "id": "281477",
+     "file": "webview/assets/async/281477.81a9530b29.js"
+    },
+    {
+     "id": "113538",
+     "file": "webview/assets/async/113538.8036d770e6.js"
+    },
+    {
+     "id": "449932",
+     "file": "webview/assets/async/449932.7210ea9261.js"
+    },
+    {
+     "id": "135858",
+     "file": "webview/assets/async/135858.fa185c103d.js"
+    },
+    {
+     "id": "362316",
+     "file": "webview/assets/async/362316.19661eb502.js"
+    },
+    {
+     "id": "257497",
+     "file": "webview/assets/async/257497.50e4f71fe6.js"
+    }
+   ]
+  },
+  "file-type-handlers": {
+   "component": "FileTypeHandlersSettings",
+   "chunks": [
+    {
+     "id": "825498",
+     "file": "webview/assets/async/825498.ce3ea7d2cb.js"
+    }
+   ]
+  },
+  "skills-settings": {
+   "component": "SkillsSettings",
+   "chunks": [
+    {
+     "id": "725599",
+     "file": "webview/assets/async/725599.52f00b4d9c.js"
+    },
+    {
+     "id": "113538",
+     "file": "webview/assets/async/113538.8036d770e6.js"
+    },
+    {
+     "id": "449932",
+     "file": "webview/assets/async/449932.7210ea9261.js"
+    },
+    {
+     "id": "704837",
+     "file": "webview/assets/async/704837.8ef4e17538.js"
+    },
+    {
+     "id": "362316",
+     "file": "webview/assets/async/362316.19661eb502.js"
+    },
+    {
+     "id": "48569",
+     "file": "webview/assets/async/48569.ff72622de0.js"
+    },
+    {
+     "id": "156233",
+     "file": "webview/assets/async/156233.77033391ec.js"
+    },
+    {
+     "id": "197802",
+     "file": "webview/assets/async/197802.13f9479c80.js"
+    }
+   ]
+  },
+  "cloud-computer": {
+   "component": "ChatGptCloudBrowserSettings",
+   "chunks": [
+    {
+     "id": "502001",
+     "file": "webview/assets/async/502001.935b3452d2.js"
+    }
+   ]
+  },
+  "passwords": {
+   "component": "PasswordsSettings",
+   "chunks": [
+    {
+     "id": "790655",
+     "file": "webview/assets/async/790655.070c360a3c.js"
+    }
+   ]
+  },
+  "teams": {
+   "component": "TeamSettingsPage",
+   "chunks": [
+    {
+     "id": "744837",
+     "file": "webview/assets/async/744837.5111a2e357.js"
+    }
+   ]
+  }
+ },
+ "diff_26_1117": {
+  "slug_list_added": [
+   "accessibility"
+  ],
+  "slug_list_removed": [
+   "cloud-settings",
+   "cloud-environments"
+  ],
+  "capability_added": [],
+  "capability_removed": [],
+  "allowed_on_web_added": [],
+  "allowed_on_web_removed": []
+ },
+ "coverage": {
+  "slug_list": 52,
+  "nav_order_list": 46,
+  "descriptor_order": 52,
+  "nav_groups": 7,
+  "capability": 40,
+  "allowed_on_web": 13,
+  "slug_chunks": 54,
+  "slug_chunks_with_ids": 45
+ }
+}

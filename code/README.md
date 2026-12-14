@@ -1,10 +1,10 @@
 # code/ — Codex desktop app 逆向代码库
 
-> **最新全量快照：`26.1117.41037` 对应的 `app-261117/`**（272 个代表文件 /
-> raw 59.0 MB / formatted 93.8 MB，20 模块，59,872 条 i18n；仍是 Rspack，
-> 但语言包改为 gzip、asar 降到 443.8 MB）。上一全量是 `app-261106/`，
-> 再往前是 `app-261103/`、`app-261016/` 与 `app-261013/`。本文件其余内容仍是
-> 26.903 基线的说明，作为历史对照保留。本版新增模块 `profile/` 与 `mobile/`，
+> **最新全量快照：`26.1209.21633` 对应的 `app-261209/`**（344 个代表文件 /
+> raw 66.9 MiB / formatted 105.3 MiB，22 模块，63,095 条 i18n；Rspack 不变，
+> 但渲染层已从 `app.asar` 拆到独立的 `webview.asar`，合计 464.0 MB）。上一全量是
+> `app-261117/`，再往前是 `app-261106/`、`app-261103/`、`app-261016/` 与 `app-261013/`。
+> 本文件其余内容仍是 26.903 基线的说明，作为历史对照保留。本版新增模块 `dot/`，
 > 并补齐设置 / 命令 / IPC / 协议方法 / 路由五张注册表。
 
 本目录是从本机安装的 Codex desktop app（Windows MSIX，`OpenAI.Codex 26.903.9818.0` / 应用版本 `26.903.71938`，build `8576`，Electron `42.3.0`）的 `app.asar` 中**抽取并格式化**后的前端/主进程代码，按 UI 模块分目录存放。
@@ -28,9 +28,10 @@
 | `app-261016/`    | 26.1016 全量快照 | **2,490** | **63.7 MB** | 17 个模块；Gateways、Biometric、Passwords、Rosalind、Sites appearance 等。见 `app-261016/README.md` |
 | `app-261103/`    | **26.1103 全量快照（Rspack）** | **201** | **79.3 MB** | 18 个模块；172 个 webview chunk + 29 个主进程文件；57,004 条 i18n。见 `app-261103/README.md` |
 | `app-261106/`    | 26.1106 上一全量快照（Rspack） | **224** | **79.5 MB** | 19 个模块；195 个 webview chunk + 29 个主进程文件；57,893 条 i18n；新增 `image-editing/`。见 `app-261106/README.md` |
-| `app-261117/`    | **26.1117 最新全量快照（Rspack）** | **272** | **93.8 MB** | 20 个模块；主进程 42 + 6 个入口 chunk + 224 个 async chunk；59,872 条 i18n；新增 `profile/`、`mobile/`。见 `app-261117/README.md` |
-| `tools/`         | 分析工具                      |       34 |        — | 通用工具 + 26.1103/26.1106 Rspack 专项脚本；零第三方依赖（Prettier 复用仓库） |
-| `_catalog/`      | 26.903 全局字符串目录          |        1 |   3.8 MB | `i18n-messages.json`：13,338 条（历史）；26.1103 / 26.1106 / 26.1117 的全量目录分别在 `app-261103/_catalog/`（57,004 条）、`app-261106/_catalog/`（57,893 条）与 `app-261117/_catalog/`（59,872 条） |
+| `app-261209/`    | **26.1209 最新全量快照（双 asar）** | **344** | **105.3 MB** | 22 个模块；主进程 59 + 5 个入口 chunk + 279 个 async chunk；63,095 条 i18n；新增 `dot/`；`app.asar` 27.4 MB + `webview.asar` 436.6 MB。见 `app-261209/README.md` |
+| `app-261117/`    | 26.1117 上一全量快照（Rspack） | **272** | **93.8 MB** | 20 个模块；主进程 42 + 6 个入口 chunk + 224 个 async chunk；59,872 条 i18n；新增 `profile/`、`mobile/`。见 `app-261117/README.md` |
+| `tools/`         | 分析工具                      |       69 |        — | 通用工具 + 26.1103/26.1106 Rspack 专项脚本 + 19 个 26.1209 双档案脚本；零第三方依赖（Prettier 复用仓库） |
+| `_catalog/`      | 26.903 全局字符串目录          |        1 |   3.8 MB | `i18n-messages.json`：13,338 条（历史）；26.1103 / 26.1106 / 26.1117 / 26.1209 的全量目录分别在 `app-261103/_catalog/`（57,004 条）、`app-261106/_catalog/`（57,893 条）、`app-261117/_catalog/`（59,872 条）与 `app-261209/_catalog/`（63,095 条） |
 
 每个模块目录下：
 
@@ -57,7 +58,12 @@
 | 语言包 `zh-CN` / `ja-JP` / … (60+ × 1.5 MB)                | 翻译数据；英文原文已在 `_catalog/i18n-messages.json`                                                    |
 | `node_modules/`、`*.node`、`*.wasm`、字体、图标            | 依赖与二进制资源                                                                                        |
 
-## 重新生成
+## 重新生成（26.903 历史链路）
+
+> 下面是 26.903 单档案 `app.asar` 的旧链路，仅作历史对照。
+> **最新 26.1209 用双档案（`app.asar` + `webview.asar`），命令与脚本见
+> [`app-261209/README.md`](app-261209/README.md) 的 §5「重新生成」**；
+> 26.1103 / 26.1106 / 26.1117 的版本化脚本见 `tools/*-2611*.mjs`。
 
 ```powershell
 $A = "C:\Program Files\WindowsApps\OpenAI.Codex_26.903.9818.0_x64__2p2nqsd0c76g0\app\resources\app.asar"
@@ -77,7 +83,7 @@ node harvest-messages.mjs "$C\_catalog\i18n-messages.json" $C "<.work>\big"   # 
 
 `extract-modules.mjs` 的格式化策略：≤1.2 MB 用仓库内已有的 Prettier 3.9.6（`desktop_app/node_modules/prettier`）；超过则退回自带的 `lightformat.mjs`（只做换行与缩进，不改 token）。`_INDEX.json` 的 `formatter` 字段记录了每个文件用的是哪一种。
 
-app 升级后需要改的只有两处：`tools/module-map.json` 的 `version_target`，以及上面命令里的 `$A` 路径；chunk 名变了也不用改，规则匹配的是去掉 hash 的名字前缀。
+（26.903 链路）app 升级后需要改的只有两处：`tools/module-map.json` 的 `version_target`，以及上面命令里的 `$A` 路径；chunk 名变了也不用改，规则匹配的是去掉 hash 的名字前缀。26.1209 的拓扑变化（渲染层拆进 `webview.asar`）不适用这句话。
 
 ## 阅读顺序建议
 

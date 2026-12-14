@@ -1,0 +1,1053 @@
+{
+ "module": "main-process",
+ "generated_at": "2026-12-14T03:12:47.605Z",
+ "files_scanned": 59,
+ "message_count": 4,
+ "messages": [
+  {
+   "id": "browserSidebarCommentRuntime.commentMarkerLabel",
+   "text": "Browser comment {commentNumber}",
+   "description": "Accessible label for a placed browser comment marker",
+   "files": [
+    "build/browser-page-preload.js",
+    "build/mcp-annotation-runtime.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "browserSidebarCommentRuntime.draftCommentMarkerLabel",
+   "text": "Focus unsaved browser comment",
+   "description": "Accessible label for the temporary marker shown while creating a browser comment",
+   "files": [
+    "build/browser-page-preload.js",
+    "build/mcp-annotation-runtime.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "browserSidebarCommentRuntime.elementMetadata.color",
+   "text": "color",
+   "description": "Label for the computed text color row in the browser comment hover metadata tooltip",
+   "files": [
+    "build/browser-page-preload.js",
+    "build/mcp-annotation-runtime.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "browserSidebarCommentRuntime.elementMetadata.font",
+   "text": "font",
+   "description": "Label for the computed font row in the browser comment hover metadata tooltip",
+   "files": [
+    "build/browser-page-preload.js",
+    "build/mcp-annotation-runtime.js"
+   ],
+   "file_count": 2
+  }
+ ],
+ "imports": [],
+ "hot_props": [
+  {
+   "name": "type",
+   "count": 4696
+  },
+  {
+   "name": "value",
+   "count": 2757
+  },
+  {
+   "name": "error",
+   "count": 2084
+  },
+  {
+   "name": "name",
+   "count": 2043
+  },
+  {
+   "name": "id",
+   "count": 1672
+  },
+  {
+   "name": "safe",
+   "count": 1624
+  },
+  {
+   "name": "sensitive",
+   "count": 1480
+  },
+  {
+   "name": "status",
+   "count": 1375
+  },
+  {
+   "name": "default",
+   "count": 1326
+  },
+  {
+   "name": "code",
+   "count": 1302
+  },
+  {
+   "name": "description",
+   "count": 1230
+  },
+  {
+   "name": "path",
+   "count": 1203
+  },
+  {
+   "name": "kind",
+   "count": 1168
+  },
+  {
+   "name": "message",
+   "count": 1155
+  },
+  {
+   "name": "key",
+   "count": 1147
+  },
+  {
+   "name": "method",
+   "count": 1128
+  },
+  {
+   "name": "signal",
+   "count": 966
+  },
+  {
+   "name": "params",
+   "count": 952
+  },
+  {
+   "name": "enumerable",
+   "count": 891
+  },
+  {
+   "name": "input",
+   "count": 877
+  },
+  {
+   "name": "schema",
+   "count": 804
+  },
+  {
+   "name": "conversationId",
+   "count": 794
+  },
+  {
+   "name": "reason",
+   "count": 743
+  },
+  {
+   "name": "hostId",
+   "count": 738
+  },
+  {
+   "name": "label",
+   "count": 737
+  },
+  {
+   "name": "data",
+   "count": 734
+  },
+  {
+   "name": "format",
+   "count": 729
+  },
+  {
+   "name": "threadId",
+   "count": 667
+  },
+  {
+   "name": "text",
+   "count": 652
+  },
+  {
+   "name": "title",
+   "count": 641
+  },
+  {
+   "name": "cwd",
+   "count": 612
+  },
+  {
+   "name": "source",
+   "count": 610
+  },
+  {
+   "name": "get",
+   "count": 587
+  },
+  {
+   "name": "agentAccess",
+   "count": 567
+  },
+  {
+   "name": "inst",
+   "count": 533
+  },
+  {
+   "name": "number",
+   "count": 502
+  },
+  {
+   "name": "url",
+   "count": 500
+  },
+  {
+   "name": "check",
+   "count": 499
+  },
+  {
+   "name": "null",
+   "count": 466
+  },
+  {
+   "name": "configurable",
+   "count": 456
+  },
+  {
+   "name": "ext",
+   "count": 429
+  },
+  {
+   "name": "async",
+   "count": 418
+  },
+  {
+   "name": "issues",
+   "count": 416
+  },
+  {
+   "name": "mime",
+   "count": 414
+  },
+  {
+   "name": "body",
+   "count": 400
+  },
+  {
+   "name": "e",
+   "count": 394
+  },
+  {
+   "name": "mode",
+   "count": 394
+  },
+  {
+   "name": "y",
+   "count": 374
+  },
+  {
+   "name": "__security",
+   "count": 372
+  },
+  {
+   "name": "start",
+   "count": 365
+  },
+  {
+   "name": "version",
+   "count": 363
+  },
+  {
+   "name": "target",
+   "count": 357
+  },
+  {
+   "name": "headers",
+   "count": 348
+  },
+  {
+   "name": "x",
+   "count": 347
+  },
+  {
+   "name": "tokenize",
+   "count": 345
+  },
+  {
+   "name": "recursive",
+   "count": 342
+  },
+  {
+   "name": "origin",
+   "count": 338
+  },
+  {
+   "name": "action",
+   "count": 334
+  },
+  {
+   "name": "success",
+   "count": 324
+  },
+  {
+   "name": "env",
+   "count": 323
+  },
+  {
+   "name": "_meta",
+   "count": 319
+  },
+  {
+   "name": "stack",
+   "count": 317
+  },
+  {
+   "name": "items",
+   "count": 313
+  },
+  {
+   "name": "t",
+   "count": 313
+  },
+  {
+   "name": "turnId",
+   "count": 306
+  },
+  {
+   "name": "args",
+   "count": 306
+  },
+  {
+   "name": "offset",
+   "count": 304
+  },
+  {
+   "name": "host",
+   "count": 301
+  },
+  {
+   "name": "continue",
+   "count": 300
+  },
+  {
+   "name": "writable",
+   "count": 298
+  },
+  {
+   "name": "keyword",
+   "count": 295
+  },
+  {
+   "name": "command",
+   "count": 291
+  },
+  {
+   "name": "expected",
+   "count": 290
+  },
+  {
+   "name": "hasError",
+   "count": 287
+  },
+  {
+   "name": "browserTabId",
+   "count": 280
+  },
+  {
+   "name": "result",
+   "count": 279
+  },
+  {
+   "name": "$ref",
+   "count": 279
+  },
+  {
+   "name": "width",
+   "count": 277
+  },
+  {
+   "name": "height",
+   "count": 274
+  },
+  {
+   "name": "messageId",
+   "count": 273
+  },
+  {
+   "name": "end",
+   "count": 268
+  },
+  {
+   "name": "timeoutMs",
+   "count": 264
+  },
+  {
+   "name": "content",
+   "count": 263
+  },
+  {
+   "name": "model",
+   "count": 260
+  },
+  {
+   "name": "sessionId",
+   "count": 259
+  },
+  {
+   "name": "root",
+   "count": 258
+  },
+  {
+   "name": "requestId",
+   "count": 255
+  },
+  {
+   "name": "promise",
+   "count": 254
+  },
+  {
+   "name": "bearerAuth",
+   "count": 251
+  },
+  {
+   "name": "defaultMessage",
+   "count": 248
+  },
+  {
+   "name": "parent",
+   "count": 247
+  },
+  {
+   "name": "owner",
+   "count": 245
+  },
+  {
+   "name": "dispose",
+   "count": 243
+  },
+  {
+   "name": "abort",
+   "count": 243
+  },
+  {
+   "name": "request",
+   "count": 237
+  },
+  {
+   "name": "_tag",
+   "count": 237
+  },
+  {
+   "name": "op",
+   "count": 230
+  },
+  {
+   "name": "appServerClient",
+   "count": 225
+  },
+  {
+   "name": "r",
+   "count": 214
+  },
+  {
+   "name": "options",
+   "count": 213
+  },
+  {
+   "name": "hook",
+   "count": 213
+  },
+  {
+   "name": "force",
+   "count": 212
+  },
+  {
+   "name": "minimum",
+   "count": 212
+  },
+  {
+   "name": "attributes",
+   "count": 211
+  },
+  {
+   "name": "gen",
+   "count": 211
+  },
+  {
+   "name": "enabled",
+   "count": 209
+  },
+  {
+   "name": "context",
+   "count": 208
+  },
+  {
+   "name": "cursor",
+   "count": 207
+  },
+  {
+   "name": "state",
+   "count": 206
+  },
+  {
+   "name": "platform",
+   "count": 205
+  },
+  {
+   "name": "response",
+   "count": 203
+  },
+  {
+   "name": "resourcesPath",
+   "count": 203
+  },
+  {
+   "name": "children",
+   "count": 201
+  },
+  {
+   "name": "windowId",
+   "count": 200
+  },
+  {
+   "name": "raw",
+   "count": 195
+  },
+  {
+   "name": "stdout",
+   "count": 193
+  },
+  {
+   "name": "limit",
+   "count": 192
+  },
+  {
+   "name": "query",
+   "count": 192
+  },
+  {
+   "name": "adapter",
+   "count": 192
+  },
+  {
+   "name": "values",
+   "count": 191
+  },
+  {
+   "name": "ref",
+   "count": 191
+  },
+  {
+   "name": "ok",
+   "count": 190
+  },
+  {
+   "name": "codexHome",
+   "count": 190
+  },
+  {
+   "name": "maximum",
+   "count": 190
+  },
+  {
+   "name": "once",
+   "count": 184
+  },
+  {
+   "name": "projectId",
+   "count": 182
+  },
+  {
+   "name": "accountId",
+   "count": 181
+  },
+  {
+   "name": "n",
+   "count": 180
+  },
+  {
+   "name": "level",
+   "count": 178
+  },
+  {
+   "name": "role",
+   "count": 175
+  },
+  {
+   "name": "it",
+   "count": 172
+  },
+  {
+   "name": "inclusive",
+   "count": 169
+  },
+  {
+   "name": "next",
+   "count": 166
+  },
+  {
+   "name": "annotations",
+   "count": 166
+  },
+  {
+   "name": "jsonrpc",
+   "count": 154
+  },
+  {
+   "name": "userId",
+   "count": 152
+  },
+  {
+   "name": "stderr",
+   "count": 150
+  },
+  {
+   "name": "marketplaceName",
+   "count": 148
+  },
+  {
+   "name": "cause",
+   "count": 146
+  },
+  {
+   "name": "i",
+   "count": 146
+  },
+  {
+   "name": "priority",
+   "count": 145
+  },
+  {
+   "name": "itemId",
+   "count": 145
+  },
+  {
+   "name": "entries",
+   "count": 144
+  },
+  {
+   "name": "thread",
+   "count": 144
+  },
+  {
+   "name": "length",
+   "count": 143
+  },
+  {
+   "name": "index",
+   "count": 141
+  },
+  {
+   "name": "browser_id",
+   "count": 141
+  },
+  {
+   "name": "tokens",
+   "count": 141
+  },
+  {
+   "name": "icon",
+   "count": 141
+  },
+  {
+   "name": "field",
+   "count": 139
+  },
+  {
+   "name": "size",
+   "count": 139
+  },
+  {
+   "name": "uri",
+   "count": 138
+  },
+  {
+   "name": "standard",
+   "count": 138
+  },
+  {
+   "name": "shape",
+   "count": 136
+  },
+  {
+   "name": "properties",
+   "count": 135
+  },
+  {
+   "name": "schemaType",
+   "count": 135
+  },
+  {
+   "name": "innerType",
+   "count": 135
+  },
+  {
+   "name": "queryKey",
+   "count": 135
+  },
+  {
+   "name": "traceId",
+   "count": 134
+  },
+  {
+   "name": "property",
+   "count": 133
+  },
+  {
+   "name": "adminAPIKeyAuth",
+   "count": 133
+  },
+  {
+   "name": "trace",
+   "count": 132
+  },
+  {
+   "name": "payload",
+   "count": 132
+  },
+  {
+   "name": "operations",
+   "count": 132
+  },
+  {
+   "name": "displayName",
+   "count": 130
+  },
+  {
+   "name": "mimeType",
+   "count": 130
+  },
+  {
+   "name": "phase",
+   "count": 129
+  },
+  {
+   "name": "createdAt",
+   "count": 129
+  },
+  {
+   "name": "typeName",
+   "count": 129
+  },
+  {
+   "name": "migration",
+   "count": 128
+  },
+  {
+   "name": "resolve",
+   "count": 126
+  },
+  {
+   "name": "predecessorId",
+   "count": 126
+  },
+  {
+   "name": "table",
+   "count": 125
+  },
+  {
+   "name": "scope",
+   "count": 124
+  },
+  {
+   "name": "token",
+   "count": 124
+  },
+  {
+   "name": "prompt",
+   "count": 124
+  },
+  {
+   "name": "durationMs",
+   "count": 123
+  },
+  {
+   "name": "anchor",
+   "count": 123
+  },
+  {
+   "name": "pattern",
+   "count": 122
+  },
+  {
+   "name": "checks",
+   "count": 121
+  },
+  {
+   "name": "port",
+   "count": 120
+  },
+  {
+   "name": "partial",
+   "count": 120
+  },
+  {
+   "name": "tab_id",
+   "count": 120
+  },
+  {
+   "name": "tools",
+   "count": 119
+  },
+  {
+   "name": "month",
+   "count": 118
+  },
+  {
+   "name": "selector",
+   "count": 117
+  },
+  {
+   "name": "variants",
+   "count": 117
+  },
+  {
+   "name": "operation",
+   "count": 115
+  },
+  {
+   "name": "direction",
+   "count": 115
+  },
+  {
+   "name": "encoding",
+   "count": 113
+  },
+  {
+   "name": "environmentId",
+   "count": 112
+  },
+  {
+   "name": "locale",
+   "count": 112
+  },
+  {
+   "name": "event",
+   "count": 111
+  },
+  {
+   "name": "outcome",
+   "count": 110
+  },
+  {
+   "name": "tag",
+   "count": 110
+  },
+  {
+   "name": "arguments",
+   "count": 108
+  },
+  {
+   "name": "schemaCode",
+   "count": 108
+  },
+  {
+   "name": "valid",
+   "count": 108
+  },
+  {
+   "name": "pathIfPromise",
+   "count": 108
+  },
+  {
+   "name": "tbody",
+   "count": 108
+  },
+  {
+   "name": "TBODY",
+   "count": 108
+  },
+  {
+   "name": "detail",
+   "count": 107
+  },
+  {
+   "name": "allowedNonZeroExitCodes",
+   "count": 107
+  },
+  {
+   "name": "click",
+   "count": 107
+  },
+  {
+   "name": "timeout",
+   "count": 106
+  },
+  {
+   "name": "tabId",
+   "count": 105
+  },
+  {
+   "name": "defaultValue",
+   "count": 105
+  },
+  {
+   "name": "processNames",
+   "count": 105
+  },
+  {
+   "name": "userDataDirectorySegments",
+   "count": 105
+  },
+  {
+   "name": "appServerConnection",
+   "count": 105
+  },
+  {
+   "name": "line",
+   "count": 104
+  },
+  {
+   "name": "release",
+   "count": 103
+  },
+  {
+   "name": "day",
+   "count": 103
+  },
+  {
+   "name": "electron",
+   "count": 103
+  },
+  {
+   "name": "config",
+   "count": 102
+  },
+  {
+   "name": "tfoot",
+   "count": 102
+  },
+  {
+   "name": "TFOOT",
+   "count": 102
+  },
+  {
+   "name": "globalState",
+   "count": 102
+  },
+  {
+   "name": "sourcePath",
+   "count": 101
+  },
+  {
+   "name": "spanId",
+   "count": 101
+  },
+  {
+   "name": "transport",
+   "count": 100
+  },
+  {
+   "name": "string",
+   "count": 100
+  },
+  {
+   "name": "executableName",
+   "count": 100
+  },
+  {
+   "name": "shortcutScope",
+   "count": 100
+  },
+  {
+   "name": "reasoningEffort",
+   "count": 99
+  },
+  {
+   "name": "updatedAt",
+   "count": 99
+  },
+  {
+   "name": "isPackaged",
+   "count": 99
+  },
+  {
+   "name": "metadata",
+   "count": 98
+  },
+  {
+   "name": "required",
+   "count": 98
+  },
+  {
+   "name": "done",
+   "count": 96
+  },
+  {
+   "name": "o",
+   "count": 96
+  },
+  {
+   "name": "paths",
+   "count": 96
+  },
+  {
+   "name": "refcount",
+   "count": 96
+  },
+  {
+   "name": "nextCursor",
+   "count": 94
+  },
+  {
+   "name": "item",
+   "count": 93
+  },
+  {
+   "name": "file",
+   "count": 93
+  },
+  {
+   "name": "repoRoot",
+   "count": 93
+  },
+  {
+   "name": "hostConfig",
+   "count": 92
+  },
+  {
+   "name": "meta",
+   "count": 92
+  },
+  {
+   "name": "contentType",
+   "count": 92
+  },
+  {
+   "name": "exit",
+   "count": 91
+  },
+  {
+   "name": "defaultKeybindings",
+   "count": 91
+  },
+  {
+   "name": "a",
+   "count": 90
+  },
+  {
+   "name": "equals",
+   "count": 89
+  },
+  {
+   "name": "errorCode",
+   "count": 88
+  },
+  {
+   "name": "year",
+   "count": 88
+  },
+  {
+   "name": "stream",
+   "count": 87
+  },
+  {
+   "name": "unit",
+   "count": 87
+  },
+  {
+   "name": "callee",
+   "count": 86
+  },
+  {
+   "name": "count",
+   "count": 85
+  }
+ ],
+ "literal_count": 46612,
+ "literals_file": ".work/261209/literals/main-process.json"
+}

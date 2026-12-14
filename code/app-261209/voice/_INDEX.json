@@ -1,0 +1,94 @@
+{
+ "module": "voice",
+ "generated_at": "2026-12-14T03:11:31.565Z",
+ "archives": [
+  "app.asar",
+  "webview.asar"
+ ],
+ "app_version": "26.1209.21633",
+ "files": [
+  {
+   "archive_path": "webview/assets/async/679632.353bce5cbb.js",
+   "archive": "webview.asar",
+   "file": "679632.353bce5cbb.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 43687,
+   "formatted_bytes": 86830,
+   "formatter": "prettier",
+   "sha256_raw": "4dfc924e28ba0f5ac055b1616c0fa72a55f8812151d5c6223d97db9ab443352d",
+   "message_count": 40,
+   "namespace_score": 25,
+   "namespaces": [
+    "realtimeVoice.onboarding:15",
+    "settings.general:14",
+    "realtimeVoice.nux:10",
+    "composer.realtime:1"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/126704.14cbd4b5c9.js",
+   "archive": "webview.asar",
+   "file": "126704.14cbd4b5c9.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 16357,
+   "formatted_bytes": 33837,
+   "formatter": "prettier",
+   "sha256_raw": "b552a8dac759a38c35a11d953fd54f4fda91319c12698acdfd6c59511065b6d7",
+   "message_count": 25,
+   "namespace_score": 13,
+   "namespaces": [
+    "speechSettings.content:13",
+    "settings.voice:12"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/904323.e1f1d1a994.js",
+   "archive": "webview.asar",
+   "file": "904323.e1f1d1a994.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 27826,
+   "formatted_bytes": 58549,
+   "formatter": "prettier",
+   "sha256_raw": "fbb5e6adeb30539aef2dacb6dae81e6f805fef09b36da562fc015dbf1f1c53c5",
+   "message_count": 25,
+   "namespace_score": 13,
+   "namespaces": [
+    "speechSettings.content:13",
+    "settings.voice:12"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/434397.5b47e65af2.js",
+   "archive": "webview.asar",
+   "file": "434397.5b47e65af2.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 22604,
+   "formatted_bytes": 46274,
+   "formatter": "prettier",
+   "sha256_raw": "d52c00fe8730c07b020d6da33bb3964eb286902ee0b17cc5a90f89a398448a9c",
+   "message_count": 14,
+   "namespace_score": 11,
+   "namespaces": [
+    "realtimeVoice.launch:10",
+    "dil.modelWrittenV2:1",
+    "composer.realtime:1",
+    "voice.rateLimitModal:1"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/661979.7b37dc1bf6.js",
+   "archive": "webview.asar",
+   "file": "661979.7b37dc1bf6.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 6938,
+   "formatted_bytes": 13476,
+   "formatter": "prettier",
+   "sha256_raw": "903a542883da0d7e1cb0e0381d0a6d8c40c3cc9b10b9ea07f1d6d85895afb52d",
+   "message_count": 8,
+   "namespace_score": 8,
+   "namespaces": [
+    "voice.feedback:8"
+   ]
+  }
+ ]
+}

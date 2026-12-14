@@ -1,0 +1,3190 @@
+{
+ "generated_at": "2026-12-14T02:49:55.157Z",
+ "app_version": "26.1209.21633",
+ "source": "renderer spread/literal/template command registries + main-process `...n(id)`",
+ "note": "命令注册表同时存在于渲染层与主进程；按 id 合并。模板族（recentThread/environmentAction/thread）从源码里的数组字面量还原。",
+ "count": 171,
+ "commands": [
+  {
+   "id": "approval.approve",
+   "title_intl": "codex.command.approval.approve",
+   "description_intl": "codex.commandDescription.approval.approve",
+   "default_keybindings": [
+    "Enter",
+    "Escape"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexLocal",
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "approval.decline",
+   "title_intl": "codex.command.approval.decline",
+   "description_intl": "codex.commandDescription.approval.decline",
+   "default_keybindings": [
+    "Escape"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexLocal",
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "archiveThread",
+   "title_intl": "codex.command.archiveThread",
+   "description_intl": "codex.commandDescription.archiveThread",
+   "default_keybindings": [
+    "CmdOrCtrl+Shift+A",
+    "CmdOrCtrl+Shift+Delete",
+    "Command+Shift+Backspace",
+    "CmdOrCtrl+Shift+U",
+    "CmdOrCtrl+Alt+P",
+    "CmdOrCtrl+Shift+;"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": "Archive chat",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "artifact.sendAnnotations",
+   "title_intl": "codex.command.artifact.sendAnnotations",
+   "description_intl": "codex.commandDescription.artifact.sendAnnotations",
+   "default_keybindings": [
+    "CmdOrCtrl+Enter",
+    "CmdOrCtrl+U"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "browser,\n      electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "artifacts.arrowTool",
+   "title_intl": "codex.command.artifacts.arrowTool",
+   "description_intl": "codex.commandDescription.artifacts.arrowTool",
+   "default_keybindings": [],
+   "shortcut_scope": null,
+   "required_access": null,
+   "menu_title": null,
+   "available_in": null,
+   "files": [
+    "897228.23e5da3446.js"
+   ]
+  },
+  {
+   "id": "artifacts.circleTool",
+   "title_intl": "codex.command.artifacts.circleTool",
+   "description_intl": "codex.commandDescription.artifacts.circleTool",
+   "default_keybindings": [],
+   "shortcut_scope": null,
+   "required_access": null,
+   "menu_title": null,
+   "available_in": null,
+   "files": [
+    "897228.23e5da3446.js"
+   ]
+  },
+  {
+   "id": "artifacts.handTool",
+   "title_intl": "codex.command.artifacts.handTool",
+   "description_intl": "codex.commandDescription.artifacts.handTool",
+   "default_keybindings": [],
+   "shortcut_scope": null,
+   "required_access": null,
+   "menu_title": null,
+   "available_in": null,
+   "files": [
+    "897228.23e5da3446.js"
+   ]
+  },
+  {
+   "id": "artifacts.lineTool",
+   "title_intl": "codex.command.artifacts.lineTool",
+   "description_intl": "codex.commandDescription.artifacts.lineTool",
+   "default_keybindings": [],
+   "shortcut_scope": null,
+   "required_access": null,
+   "menu_title": null,
+   "available_in": null,
+   "files": [
+    "897228.23e5da3446.js"
+   ]
+  },
+  {
+   "id": "artifacts.noteTool",
+   "title_intl": "codex.command.artifacts.noteTool",
+   "description_intl": "codex.commandDescription.artifacts.noteTool",
+   "default_keybindings": [],
+   "shortcut_scope": null,
+   "required_access": null,
+   "menu_title": null,
+   "available_in": null,
+   "files": [
+    "897228.23e5da3446.js"
+   ]
+  },
+  {
+   "id": "artifacts.rectangleTool",
+   "title_intl": "codex.command.artifacts.rectangleTool",
+   "description_intl": "codex.commandDescription.artifacts.rectangleTool",
+   "default_keybindings": [],
+   "shortcut_scope": null,
+   "required_access": null,
+   "menu_title": null,
+   "available_in": null,
+   "files": [
+    "897228.23e5da3446.js"
+   ]
+  },
+  {
+   "id": "artifacts.selectTool",
+   "title_intl": "codex.command.artifacts.selectTool",
+   "description_intl": "codex.commandDescription.artifacts.selectTool",
+   "default_keybindings": [],
+   "shortcut_scope": null,
+   "required_access": null,
+   "menu_title": null,
+   "available_in": null,
+   "files": [
+    "897228.23e5da3446.js"
+   ]
+  },
+  {
+   "id": "artifacts.textTool",
+   "title_intl": "codex.command.artifacts.textTool",
+   "description_intl": "codex.commandDescription.artifacts.textTool",
+   "default_keybindings": [],
+   "shortcut_scope": null,
+   "required_access": null,
+   "menu_title": null,
+   "available_in": null,
+   "files": [
+    "897228.23e5da3446.js"
+   ]
+  },
+  {
+   "id": "browser.bookmarkPage",
+   "title_intl": "codex.command.browser.bookmarkPage",
+   "description_intl": "codex.commandDescription.browser.bookmarkPage",
+   "default_keybindings": [
+    "CmdOrCtrl+D",
+    "CmdOrCtrl+K"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "browser.toggleAnnotationMode",
+   "title_intl": "codex.command.browser.toggleAnnotationMode",
+   "description_intl": "codex.commandDescription.browser.toggleAnnotationMode",
+   "default_keybindings": [
+    "CmdOrCtrl+Shift+.",
+    "CmdOrCtrl+D",
+    "CmdOrCtrl+K"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "canvas.prompt",
+   "title_intl": "codex.command.canvas.prompt",
+   "description_intl": "codex.commandDescription.canvas.prompt",
+   "default_keybindings": [
+    "/",
+    "Shift+?",
+    "CmdOrCtrl+L",
+    "Shift+F10",
+    "CmdOrCtrl+Alt+M"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "browser,\n      electron,\n      extension",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "clearAllUnreads",
+   "title_intl": "codex.command.clearAllUnreads",
+   "description_intl": "codex.commandDescription.clearAllUnreads",
+   "default_keybindings": [
+    "Shift+Escape",
+    "CmdOrCtrl+O",
+    "CmdOrCtrl+Shift+S"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexLocal",
+   "menu_title": "New Project\\u2026",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "closeOtherTabs",
+   "title_intl": "codex.command.closeOtherTabs",
+   "description_intl": "codex.commandDescription.closeOtherTabs",
+   "default_keybindings": [
+    "CmdOrCtrl+Alt+W",
+    "CmdOrCtrl+Shift+F",
+    "CmdOrCtrl+Shift+B",
+    "Ctrl+Shift+G"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexLocal",
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "codexMicroSettings",
+   "title_intl": "codex.command.codexMicroSettings",
+   "description_intl": "codex.commandDescription.codexMicroSettings",
+   "default_keybindings": [
+    "CmdOrCtrl+Shift+I",
+    "CmdOrCtrl+/",
+    "Shift+Escape"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexLocal",
+   "menu_title": "Keyboard Shortcuts",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "composer.addFiles",
+   "title_intl": "codex.command.composer.addFiles",
+   "description_intl": "codex.commandDescription.composer.addFiles",
+   "default_keybindings": [
+    "CmdOrCtrl+U",
+    "Enter",
+    "Escape"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexLocal",
+   "menu_title": null,
+   "available_in": "browser,\n      electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "composer.addPhotos",
+   "title_intl": "codex.command.composer.addPhotos",
+   "description_intl": "codex.commandDescription.composer.addPhotos",
+   "default_keybindings": [
+    "CmdOrCtrl+U",
+    "Enter",
+    "Escape"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "composer.captureAppshot",
+   "title_intl": "codex.command.composer.captureAppshot",
+   "description_intl": "codex.commandDescription.composer.captureAppshot",
+   "default_keybindings": [
+    "CmdOrCtrl+U",
+    "Enter",
+    "Escape"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexLocal",
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "composer.clear",
+   "title_intl": "codex.command.composer.clear",
+   "description_intl": "codex.commandDescription.composer.clear",
+   "default_keybindings": [
+    "CmdOrCtrl+U",
+    "Enter"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "composer.cycleHost",
+   "title_intl": "codex.command.composer.cycleHost",
+   "description_intl": "codex.commandDescription.composer.cycleHost",
+   "default_keybindings": [
+    "Enter",
+    "Escape"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexLocal",
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "composer.cycleReasoningEffort",
+   "title_intl": "codex.command.composer.cycleReasoningEffort",
+   "description_intl": "codex.commandDescription.composer.cycleReasoningEffort",
+   "default_keybindings": [
+    "Enter",
+    "Escape"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexLocal",
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "composer.decreaseReasoningEffort",
+   "title_intl": "codex.command.composer.decreaseReasoningEffort",
+   "description_intl": "codex.commandDescription.composer.decreaseReasoningEffort",
+   "default_keybindings": [
+    "Enter",
+    "Escape"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexLocal",
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "composer.increaseReasoningEffort",
+   "title_intl": "codex.command.composer.increaseReasoningEffort",
+   "description_intl": "codex.commandDescription.composer.increaseReasoningEffort",
+   "default_keybindings": [
+    "Enter",
+    "Escape"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexLocal",
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "composer.openEnvironmentPicker",
+   "title_intl": "codex.command.composer.openEnvironmentPicker",
+   "description_intl": "codex.commandDescription.composer.openEnvironmentPicker",
+   "default_keybindings": [
+    "CmdOrCtrl+Alt+Shift+O",
+    "Ctrl+Shift+D",
+    "CmdOrCtrl+Shift+D",
+    "Ctrl+Shift+V"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "composer.openModelPicker",
+   "title_intl": "codex.command.composer.openModelPicker",
+   "description_intl": "codex.commandDescription.composer.openModelPicker",
+   "default_keybindings": [
+    "Ctrl+Shift+M",
+    "Ctrl+Command+M",
+    "Alt+M",
+    "CmdOrCtrl+Alt+Shift+O",
+    "Ctrl+Shift+D",
+    "CmdOrCtrl+Shift+D",
+    "Ctrl+Shift+V"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "composer.openProjectPicker",
+   "title_intl": "codex.command.composer.openProjectPicker",
+   "description_intl": "codex.commandDescription.composer.openProjectPicker",
+   "default_keybindings": [
+    "CmdOrCtrl+Alt+Shift+O",
+    "Ctrl+Shift+D",
+    "CmdOrCtrl+Shift+D",
+    "Ctrl+Shift+V"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "browser,\n      electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "composer.openRecentModels",
+   "title_intl": "codex.command.composer.openRecentModels",
+   "description_intl": "codex.commandDescription.composer.openRecentModels",
+   "default_keybindings": [
+    "Ctrl+Command+M",
+    "Alt+M",
+    "CmdOrCtrl+Alt+Shift+O",
+    "Ctrl+Shift+D",
+    "CmdOrCtrl+Shift+D",
+    "Ctrl+Shift+V"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "composer.queue",
+   "title_intl": "codex.command.composer.queue",
+   "description_intl": "codex.commandDescription.composer.queue",
+   "default_keybindings": [
+    "CmdOrCtrl+U",
+    "Enter"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "composer.startVoiceMode",
+   "title_intl": "codex.command.composer.startVoiceMode",
+   "description_intl": "codex.commandDescription.composer.startVoiceMode",
+   "default_keybindings": [
+    "Ctrl+Shift+V",
+    "Command+Shift+M",
+    "CmdOrCtrl+Shift+."
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "composer.steer",
+   "title_intl": "codex.command.composer.steer",
+   "description_intl": "codex.commandDescription.composer.steer",
+   "default_keybindings": [
+    "CmdOrCtrl+U",
+    "Enter"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "composer.submit",
+   "title_intl": "codex.command.composer.submit",
+   "description_intl": "codex.commandDescription.composer.submit",
+   "default_keybindings": [
+    "CmdOrCtrl+U"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "composer.submitInBackground",
+   "title_intl": "codex.command.composer.submitInBackground",
+   "description_intl": "codex.commandDescription.composer.submitInBackground",
+   "default_keybindings": [
+    "CmdOrCtrl+Enter",
+    "CmdOrCtrl+U"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "browser,\n      electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "composer.toggleDictation",
+   "title_intl": "codex.command.composer.toggleDictation",
+   "description_intl": "codex.commandDescription.composer.toggleDictation",
+   "default_keybindings": [
+    "Ctrl+Shift+D",
+    "CmdOrCtrl+Shift+D",
+    "Ctrl+Shift+V",
+    "Command+Shift+M"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "browser,\n      electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "composer.toggleFastMode",
+   "title_intl": "codex.command.composer.toggleFastMode",
+   "description_intl": "codex.commandDescription.composer.toggleFastMode",
+   "default_keybindings": [
+    "Enter",
+    "Escape"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexLocal",
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "composer.togglePlanMode",
+   "title_intl": "codex.command.composer.togglePlanMode",
+   "description_intl": "codex.commandDescription.composer.togglePlanMode",
+   "default_keybindings": [
+    "Enter",
+    "Escape"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexLocal",
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "composer.toggleWorktreeMode",
+   "title_intl": "codex.command.composer.toggleWorktreeMode",
+   "description_intl": "codex.commandDescription.composer.toggleWorktreeMode",
+   "default_keybindings": [
+    "Enter",
+    "Escape"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexLocal",
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "copyConversationMarkdown",
+   "title_intl": "codex.command.copyConversationMarkdown",
+   "description_intl": "codex.commandDescription.copyConversationMarkdown",
+   "default_keybindings": [
+    "CmdOrCtrl+Shift+;",
+    "CmdOrCtrl+Alt+S",
+    "Ctrl+D",
+    "CmdOrCtrl+Z",
+    "Command+Shift+Z",
+    "Ctrl+Y",
+    "Ctrl+Shift+Z"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexOrWork",
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "copyLastCodeBlock",
+   "title_intl": "codex.command.copyLastCodeBlock",
+   "description_intl": "codex.commandDescription.copyLastCodeBlock",
+   "default_keybindings": [
+    "CmdOrCtrl+Shift+;",
+    "CmdOrCtrl+Alt+S",
+    "Ctrl+D",
+    "CmdOrCtrl+Z",
+    "Command+Shift+Z",
+    "Ctrl+Y",
+    "Ctrl+Shift+Z"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexOrWork",
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "copyPageLink",
+   "title_intl": "codex.command.copyPageLink",
+   "description_intl": "codex.commandDescription.copyPageLink",
+   "default_keybindings": [
+    "CmdOrCtrl+L",
+    "Shift+F10",
+    "CmdOrCtrl+Alt+M",
+    "CmdOrCtrl+Alt+4",
+    "CmdOrCtrl+Shift+9",
+    "CmdOrCtrl+Alt+5",
+    "CmdOrCtrl+Shift+8"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "browser,\n      electron,\n      extension",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "deleteChat",
+   "title_intl": "codex.command.deleteChat",
+   "description_intl": "codex.commandDescription.deleteChat",
+   "default_keybindings": [
+    "CmdOrCtrl+Shift+Delete",
+    "Command+Shift+Backspace",
+    "CmdOrCtrl+Shift+U",
+    "CmdOrCtrl+Alt+P",
+    "CmdOrCtrl+Shift+;",
+    "CmdOrCtrl+Alt+S"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexOrWork",
+   "menu_title": "Pin/unpin chat",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "deleteOrbit",
+   "title_intl": "codex.command.deleteOrbit",
+   "description_intl": "codex.commandDescription.deleteOrbit",
+   "default_keybindings": [
+    "CmdOrCtrl+Shift+Delete",
+    "Command+Shift+Backspace",
+    "CmdOrCtrl+Shift+U",
+    "CmdOrCtrl+Alt+P",
+    "CmdOrCtrl+Shift+;",
+    "CmdOrCtrl+Alt+S"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexOrWork",
+   "menu_title": "Pin/unpin chat",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "environmentAction1",
+   "title_intl": "codex.command.environmentAction1",
+   "description_intl": "codex.commandDescription.environmentAction1",
+   "default_keybindings": [],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "browser,\n        electron,\n        extension",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "environmentAction2",
+   "title_intl": "codex.command.environmentAction2",
+   "description_intl": "codex.commandDescription.environmentAction2",
+   "default_keybindings": [],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "browser,\n        electron,\n        extension",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "environmentAction3",
+   "title_intl": "codex.command.environmentAction3",
+   "description_intl": "codex.commandDescription.environmentAction3",
+   "default_keybindings": [],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "browser,\n        electron,\n        extension",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "environmentAction4",
+   "title_intl": "codex.command.environmentAction4",
+   "description_intl": "codex.commandDescription.environmentAction4",
+   "default_keybindings": [],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "browser,\n        electron,\n        extension",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "environmentAction5",
+   "title_intl": "codex.command.environmentAction5",
+   "description_intl": "codex.commandDescription.environmentAction5",
+   "default_keybindings": [],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "browser,\n        electron,\n        extension",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "environmentAction6",
+   "title_intl": "codex.command.environmentAction6",
+   "description_intl": "codex.commandDescription.environmentAction6",
+   "default_keybindings": [],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "browser,\n        electron,\n        extension",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "environmentAction7",
+   "title_intl": "codex.command.environmentAction7",
+   "description_intl": "codex.commandDescription.environmentAction7",
+   "default_keybindings": [],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "browser,\n        electron,\n        extension",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "environmentAction8",
+   "title_intl": "codex.command.environmentAction8",
+   "description_intl": "codex.commandDescription.environmentAction8",
+   "default_keybindings": [],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "browser,\n        electron,\n        extension",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "environmentAction9",
+   "title_intl": "codex.command.environmentAction9",
+   "description_intl": "codex.commandDescription.environmentAction9",
+   "default_keybindings": [],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "browser,\n        electron,\n        extension",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "feedback",
+   "title_intl": "codex.command.feedback",
+   "description_intl": "codex.commandDescription.feedback",
+   "default_keybindings": [],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "browser,\n        electron,\n        extension",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "file.findReferences",
+   "title_intl": "codex.command.file.findReferences",
+   "description_intl": "codex.commandDescription.file.findReferences",
+   "default_keybindings": [
+    "Shift+F12",
+    "Control+-",
+    "Control+Alt+-",
+    "Control+Shift+-",
+    "CmdOrCtrl+F",
+    "Command+F",
+    "Ctrl+F"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": "Find",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "file.goToDefinition",
+   "title_intl": "codex.command.file.goToDefinition",
+   "description_intl": "codex.commandDescription.file.goToDefinition",
+   "default_keybindings": [
+    "F12",
+    "Shift+F12",
+    "Control+-",
+    "Control+Alt+-",
+    "Control+Shift+-",
+    "CmdOrCtrl+F",
+    "Command+F"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": "Find",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "file.navigateBack",
+   "title_intl": "codex.command.file.navigateBack",
+   "description_intl": "codex.commandDescription.file.navigateBack",
+   "default_keybindings": [
+    "Control+-",
+    "Control+Alt+-",
+    "Control+Shift+-",
+    "CmdOrCtrl+F",
+    "Command+F",
+    "Ctrl+F",
+    "CmdOrCtrl+L"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": "Find",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "file.navigateForward",
+   "title_intl": "codex.command.file.navigateForward",
+   "description_intl": "codex.commandDescription.file.navigateForward",
+   "default_keybindings": [
+    "Control+Shift+-",
+    "CmdOrCtrl+F",
+    "Command+F",
+    "Ctrl+F",
+    "CmdOrCtrl+L"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": "Find",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "findInThread",
+   "title_intl": "codex.command.findInThread",
+   "description_intl": "codex.commandDescription.findInThread",
+   "default_keybindings": [
+    "CmdOrCtrl+F",
+    "Command+F",
+    "Ctrl+F",
+    "CmdOrCtrl+L",
+    "Command+Left",
+    "Alt+Left"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": "Find",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "focusBrowserAddressBar",
+   "title_intl": "codex.command.focusBrowserAddressBar",
+   "description_intl": "codex.commandDescription.focusBrowserAddressBar",
+   "default_keybindings": [
+    "CmdOrCtrl+L",
+    "Command+Left",
+    "Alt+Left",
+    "Command+Right",
+    "Alt+Right",
+    "CmdOrCtrl+[",
+    "MouseBack"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": "Focus Browser Address Bar",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "focusMainChat",
+   "title_intl": "codex.command.focusMainChat",
+   "description_intl": "codex.commandDescription.focusMainChat",
+   "default_keybindings": [
+    "Shift+Escape",
+    "Alt+L",
+    "Ctrl+/",
+    "/",
+    "Shift+?"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexLocal",
+   "menu_title": null,
+   "available_in": "browser,\n      electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "focusPageBlockControls",
+   "title_intl": "codex.command.focusPageBlockControls",
+   "description_intl": "codex.commandDescription.focusPageBlockControls",
+   "default_keybindings": [
+    "Shift+F10",
+    "CmdOrCtrl+Alt+M",
+    "CmdOrCtrl+Alt+4",
+    "CmdOrCtrl+Shift+9",
+    "CmdOrCtrl+Alt+5",
+    "CmdOrCtrl+Shift+8",
+    "CmdOrCtrl+Alt+6"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "browser,\n      electron,\n      extension",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "focusSideChat",
+   "title_intl": "codex.command.focusSideChat",
+   "description_intl": "codex.commandDescription.focusSideChat",
+   "default_keybindings": [
+    "Ctrl+/",
+    "/",
+    "Shift+?"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexOrWork",
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "focusTab1",
+   "title_intl": "codex.command.focusTab1",
+   "description_intl": "codex.commandDescription.focusTab1",
+   "default_keybindings": [
+    "Ctrl+1",
+    "Alt+1",
+    "Ctrl+2",
+    "Alt+2"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "focusTab2",
+   "title_intl": "codex.command.focusTab2",
+   "description_intl": "codex.commandDescription.focusTab2",
+   "default_keybindings": [
+    "Ctrl+1",
+    "Alt+1",
+    "Ctrl+2",
+    "Alt+2"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "focusTab3",
+   "title_intl": "codex.command.focusTab3",
+   "description_intl": "codex.commandDescription.focusTab3",
+   "default_keybindings": [
+    "Ctrl+1",
+    "Alt+1",
+    "Ctrl+2",
+    "Alt+2"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "focusTab4",
+   "title_intl": "codex.command.focusTab4",
+   "description_intl": "codex.commandDescription.focusTab4",
+   "default_keybindings": [
+    "Ctrl+1",
+    "Alt+1",
+    "Ctrl+2",
+    "Alt+2"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "focusTab5",
+   "title_intl": "codex.command.focusTab5",
+   "description_intl": "codex.commandDescription.focusTab5",
+   "default_keybindings": [
+    "Ctrl+1",
+    "Alt+1",
+    "Ctrl+2",
+    "Alt+2"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "focusTab6",
+   "title_intl": "codex.command.focusTab6",
+   "description_intl": "codex.commandDescription.focusTab6",
+   "default_keybindings": [
+    "Ctrl+1",
+    "Alt+1",
+    "Ctrl+2",
+    "Alt+2"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "focusTab7",
+   "title_intl": "codex.command.focusTab7",
+   "description_intl": "codex.commandDescription.focusTab7",
+   "default_keybindings": [
+    "Ctrl+1",
+    "Alt+1",
+    "Ctrl+2",
+    "Alt+2"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "focusTab8",
+   "title_intl": "codex.command.focusTab8",
+   "description_intl": "codex.commandDescription.focusTab8",
+   "default_keybindings": [
+    "Ctrl+1",
+    "Alt+1",
+    "Ctrl+2",
+    "Alt+2"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "focusTab9",
+   "title_intl": "codex.command.focusTab9",
+   "description_intl": "codex.commandDescription.focusTab9",
+   "default_keybindings": [
+    "Ctrl+1",
+    "Alt+1",
+    "Ctrl+2",
+    "Alt+2"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "forceReloadSkills",
+   "title_intl": "codex.command.forceReloadSkills",
+   "description_intl": "codex.commandDescription.forceReloadSkills",
+   "default_keybindings": [
+    "CmdOrCtrl+O",
+    "CmdOrCtrl+Shift+S",
+    "CmdOrCtrl+B"
+   ],
+   "shortcut_scope": null,
+   "required_access": "codexLocal",
+   "menu_title": "New Project\\u2026",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "forkThread",
+   "title_intl": "codex.command.forkThread",
+   "description_intl": "codex.commandDescription.forkThread",
+   "default_keybindings": [
+    "Alt+Space",
+    "Super+Alt+P",
+    "CmdOrCtrl+K",
+    "CmdOrCtrl+Alt+U"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexLocal",
+   "menu_title": "Toggle Mini",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "git.commit",
+   "title_intl": "codex.command.git.commit",
+   "description_intl": "codex.commandDescription.git.commit",
+   "default_keybindings": [],
+   "shortcut_scope": "app",
+   "required_access": "codexLocal",
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "git.createBranch",
+   "title_intl": "codex.command.git.createBranch",
+   "description_intl": "codex.commandDescription.git.createBranch",
+   "default_keybindings": [
+    "Alt+Space",
+    "Super+Alt+P",
+    "CmdOrCtrl+K"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexLocal",
+   "menu_title": "Toggle Mini",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "git.createDraftPullRequest",
+   "title_intl": "codex.command.git.createDraftPullRequest",
+   "description_intl": "codex.commandDescription.git.createDraftPullRequest",
+   "default_keybindings": [
+    "Alt+Space",
+    "Super+Alt+P"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexLocal",
+   "menu_title": "Toggle Mini",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "git.createPullRequest",
+   "title_intl": "codex.command.git.createPullRequest",
+   "description_intl": "codex.commandDescription.git.createPullRequest",
+   "default_keybindings": [
+    "Alt+Space"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexLocal",
+   "menu_title": "Toggle Mini",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "git.mergePullRequest",
+   "title_intl": "codex.command.git.mergePullRequest",
+   "description_intl": "codex.commandDescription.git.mergePullRequest",
+   "default_keybindings": [
+    "Alt+Space",
+    "Super+Alt+P",
+    "CmdOrCtrl+K"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexLocal",
+   "menu_title": "Toggle Mini",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "git.openPullRequest",
+   "title_intl": "codex.command.git.openPullRequest",
+   "description_intl": "codex.commandDescription.git.openPullRequest",
+   "default_keybindings": [
+    "Alt+Space",
+    "Super+Alt+P",
+    "CmdOrCtrl+K"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexLocal",
+   "menu_title": "Toggle Mini",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "git.toggleBlame",
+   "title_intl": "codex.command.git.toggleBlame",
+   "description_intl": "codex.commandDescription.git.toggleBlame",
+   "default_keybindings": [
+    "Alt+Space",
+    "Super+Alt+P",
+    "CmdOrCtrl+K",
+    "CmdOrCtrl+Alt+U"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": "Toggle Mini",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "globalDictationHold",
+   "title_intl": "codex.command.globalDictationHold",
+   "description_intl": "codex.commandDescription.globalDictationHold",
+   "default_keybindings": [
+    "CmdOrCtrl+Alt+L",
+    "CmdOrCtrl+Shift+C",
+    "CmdOrCtrl+Alt+Shift+C",
+    "CmdOrCtrl+W",
+    "Ctrl+W"
+   ],
+   "shortcut_scope": "os-global",
+   "required_access": "codexLocal",
+   "menu_title": "Copy deeplink",
+   "available_in": null,
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "globalDictationSingleTap",
+   "title_intl": "codex.command.globalDictationSingleTap",
+   "description_intl": "codex.commandDescription.globalDictationSingleTap",
+   "default_keybindings": [
+    "CmdOrCtrl+Alt+L",
+    "CmdOrCtrl+Shift+C",
+    "CmdOrCtrl+Alt+Shift+C",
+    "CmdOrCtrl+W",
+    "Ctrl+W",
+    "Ctrl+F4"
+   ],
+   "shortcut_scope": "os-global",
+   "required_access": "codexLocal",
+   "menu_title": "Copy deeplink",
+   "available_in": null,
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "goToLine",
+   "title_intl": "codex.command.goToLine",
+   "description_intl": "codex.commandDescription.goToLine",
+   "default_keybindings": [
+    "CmdOrCtrl+L",
+    "Command+Left",
+    "Alt+Left",
+    "Command+Right",
+    "Alt+Right",
+    "CmdOrCtrl+["
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": "Focus Browser Address Bar",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "importExternalAgent",
+   "title_intl": "codex.command.importExternalAgent",
+   "description_intl": "codex.commandDescription.importExternalAgent",
+   "default_keybindings": [
+    "CmdOrCtrl+/",
+    "Shift+Escape"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexLocal",
+   "menu_title": "Keyboard Shortcuts",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "importPrismToLocal",
+   "title_intl": "codex.command.importPrismToLocal",
+   "description_intl": "codex.commandDescription.importPrismToLocal",
+   "default_keybindings": [
+    "CmdOrCtrl+/",
+    "Shift+Escape"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexLocal",
+   "menu_title": "Keyboard Shortcuts",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "keyboardShortcuts",
+   "title_intl": "codex.command.keyboardShortcuts",
+   "description_intl": "codex.commandDescription.keyboardShortcuts",
+   "default_keybindings": [
+    "CmdOrCtrl+/",
+    "Shift+Escape"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexLocal",
+   "menu_title": "Keyboard Shortcuts",
+   "available_in": "browser,\n      electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "logOut",
+   "title_intl": "codex.command.logOut",
+   "description_intl": "codex.commandDescription.logOut",
+   "default_keybindings": [],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": "Log Out",
+   "available_in": "browser,\n        electron,\n        extension",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "manageTasks",
+   "title_intl": "codex.command.manageTasks",
+   "description_intl": "codex.commandDescription.manageTasks",
+   "default_keybindings": [
+    "CmdOrCtrl+O",
+    "CmdOrCtrl+Shift+S",
+    "CmdOrCtrl+B"
+   ],
+   "shortcut_scope": null,
+   "required_access": "codexLocal",
+   "menu_title": "New Project\\u2026",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "markThreadUnread",
+   "title_intl": "codex.command.markThreadUnread",
+   "description_intl": "codex.commandDescription.markThreadUnread",
+   "default_keybindings": [
+    "CmdOrCtrl+Shift+U",
+    "CmdOrCtrl+Alt+P",
+    "CmdOrCtrl+Shift+;",
+    "CmdOrCtrl+Alt+S",
+    "Ctrl+D"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexOrWork",
+   "menu_title": "Pin/unpin chat",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "mcpSettings",
+   "title_intl": "codex.command.mcpSettings",
+   "description_intl": "codex.commandDescription.mcpSettings",
+   "default_keybindings": [
+    "CmdOrCtrl+Shift+I",
+    "CmdOrCtrl+/",
+    "Shift+Escape"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexLocal",
+   "menu_title": "Keyboard Shortcuts",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "navigateBack",
+   "title_intl": "codex.command.navigateBack",
+   "description_intl": "codex.commandDescription.navigateBack",
+   "default_keybindings": [
+    "CmdOrCtrl+[",
+    "MouseBack",
+    "CmdOrCtrl+]",
+    "MouseForward"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": "Back",
+   "available_in": null,
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "navigateBrowserBack",
+   "title_intl": "codex.command.navigateBrowserBack",
+   "description_intl": "codex.commandDescription.navigateBrowserBack",
+   "default_keybindings": [
+    "Command+Left",
+    "Alt+Left",
+    "Command+Right",
+    "Alt+Right",
+    "CmdOrCtrl+[",
+    "MouseBack",
+    "CmdOrCtrl+]",
+    "MouseForward"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": "Back",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "navigateBrowserForward",
+   "title_intl": "codex.command.navigateBrowserForward",
+   "description_intl": "codex.commandDescription.navigateBrowserForward",
+   "default_keybindings": [
+    "Command+Right",
+    "Alt+Right",
+    "CmdOrCtrl+[",
+    "MouseBack",
+    "CmdOrCtrl+]",
+    "MouseForward"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": "Back",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "navigateForward",
+   "title_intl": "codex.command.navigateForward",
+   "description_intl": "codex.commandDescription.navigateForward",
+   "default_keybindings": [
+    "CmdOrCtrl+]",
+    "MouseForward"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": "Forward",
+   "available_in": "browser,\n        electron,\n        extension",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "newPrivatePage",
+   "title_intl": "codex.command.newPrivatePage",
+   "description_intl": "codex.commandDescription.newPrivatePage",
+   "default_keybindings": [
+    "CmdOrCtrl+L",
+    "Shift+F10",
+    "CmdOrCtrl+Alt+M",
+    "CmdOrCtrl+Alt+4",
+    "CmdOrCtrl+Shift+9",
+    "CmdOrCtrl+Alt+5"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "newProject",
+   "title_intl": "codex.command.newProject",
+   "description_intl": "codex.commandDescription.newProject",
+   "default_keybindings": [
+    "CmdOrCtrl+O",
+    "CmdOrCtrl+Shift+S",
+    "CmdOrCtrl+B",
+    "CmdOrCtrl+Shift+E"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexOrWorkLocal",
+   "menu_title": "New Project\\u2026",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "newProjectlessTask",
+   "title_intl": "codex.command.newProjectlessTask",
+   "description_intl": "codex.commandDescription.newProjectlessTask",
+   "default_keybindings": [
+    "CmdOrCtrl+Alt+O",
+    "CmdOrCtrl+Shift+N",
+    "CmdOrCtrl+Shift+A",
+    "CmdOrCtrl+Shift+Delete"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexLocal",
+   "menu_title": "New standalone chat",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "newTab",
+   "title_intl": "codex.command.newTab",
+   "description_intl": "codex.commandDescription.newTab",
+   "default_keybindings": [
+    "CmdOrCtrl+T",
+    "CmdOrCtrl+Alt+W",
+    "CmdOrCtrl+Shift+F",
+    "CmdOrCtrl+Shift+B",
+    "Ctrl+Shift+G"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexLocal",
+   "menu_title": "New tab",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "newTask",
+   "title_intl": "codex.command.newThread",
+   "description_intl": "codex.commandDescription.newTask",
+   "default_keybindings": [
+    "CmdOrCtrl+Shift+O",
+    "CmdOrCtrl+N",
+    "ctrl+n",
+    "CmdOrCtrl+Alt+O",
+    "CmdOrCtrl+Shift+N"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexLocal",
+   "menu_title": "New Chat",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "nextRecentThread",
+   "title_intl": "codex.command.nextRecentThread",
+   "description_intl": "codex.commandDescription.nextRecentThread",
+   "default_keybindings": [
+    "Ctrl+1",
+    "Alt+1"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "nextTab",
+   "title_intl": "codex.command.nextTab",
+   "description_intl": "codex.commandDescription.nextTab",
+   "default_keybindings": [
+    "CmdOrCtrl+Shift+]",
+    "Command+Shift+]",
+    "Ctrl+Tab",
+    "Ctrl+Shift+]",
+    "Ctrl+PageDown",
+    "CmdOrCtrl+Alt+]",
+    "Command+Alt+]",
+    "Command+Alt+Right",
+    "Ctrl+Alt+]",
+    "Ctrl+Alt+Right"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": "Next Tab",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "nextThread",
+   "title_intl": "codex.command.nextThread",
+   "description_intl": "codex.commandDescription.nextThread",
+   "default_keybindings": [
+    "CmdOrCtrl+Alt+]",
+    "Command+Alt+]",
+    "Command+Alt+Right",
+    "Ctrl+Alt+]",
+    "Ctrl+Alt+Right"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": "Next Sidebar Item",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "nextThreadNeedingAttention",
+   "title_intl": "codex.command.nextThreadNeedingAttention",
+   "description_intl": "codex.commandDescription.nextThreadNeedingAttention",
+   "default_keybindings": [
+    "CmdOrCtrl+Alt+A",
+    "CmdOrCtrl+Shift+[",
+    "Command+Shift+[",
+    "Ctrl+Shift+Tab",
+    "Ctrl+Shift+[",
+    "Ctrl+PageUp",
+    "CmdOrCtrl+Alt+[",
+    "Command+Alt+[",
+    "Command+Alt+Left",
+    "Ctrl+Alt+["
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": "Previous Tab",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "notchVoice",
+   "title_intl": "codex.command.notchVoice",
+   "description_intl": "codex.commandDescription.notchVoice",
+   "default_keybindings": [
+    "Alt+V",
+    "Control+Shift+4",
+    "Control+Alt+Shift+4",
+    "CmdOrCtrl+Alt+L"
+   ],
+   "shortcut_scope": "os-global",
+   "required_access": "codexOrWorkLocal",
+   "menu_title": "Voice in Notch",
+   "available_in": null,
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "openAvatarOverlay",
+   "title_intl": "codex.command.showMiniOverlay",
+   "description_intl": "codex.commandDescription.openAvatarOverlay",
+   "default_keybindings": [
+    "Alt+Space",
+    "Super+Alt+P",
+    "CmdOrCtrl+K",
+    "CmdOrCtrl+Alt+U"
+   ],
+   "shortcut_scope": "os-global",
+   "required_access": "codexLocal",
+   "menu_title": "Toggle Mini",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "openControlWindow",
+   "title_intl": "codex.command.openControlWindow",
+   "description_intl": "codex.commandDescription.openControlWindow",
+   "default_keybindings": [
+    "Ctrl+D",
+    "CmdOrCtrl+Z",
+    "Command+Shift+Z",
+    "Ctrl+Y",
+    "Ctrl+Shift+Z",
+    "CmdOrCtrl+Shift+T",
+    "Ctrl+Shift+M"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "browser,\n      electron,\n      extension",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "openFolder",
+   "title_intl": "codex.command.openFolder",
+   "description_intl": "codex.commandDescription.openFolder",
+   "default_keybindings": [
+    "CmdOrCtrl+O",
+    "CmdOrCtrl+Shift+S",
+    "CmdOrCtrl+B",
+    "CmdOrCtrl+Shift+E"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexOrWorkLocal",
+   "menu_title": "Open Folder\\u2026",
+   "available_in": "electron,\n      browser",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "openOrbit",
+   "title_intl": "codex.command.openOrbit.dot",
+   "description_intl": "codex.commandDescription.openOrbit",
+   "default_keybindings": [
+    "CmdOrCtrl+.",
+    "CmdOrCtrl+Alt+.",
+    "CmdOrCtrl+Alt+A",
+    "CmdOrCtrl+Shift+[",
+    "Command+Shift+[",
+    "Ctrl+Shift+Tab",
+    "Ctrl+Shift+[",
+    "Ctrl+PageUp"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": "Previous Tab",
+   "available_in": "browser,\n      electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "openReviewTab",
+   "title_intl": "codex.command.openReviewTab",
+   "description_intl": "codex.commandDescription.openReviewTab",
+   "default_keybindings": [
+    "Ctrl+Shift+G",
+    "CmdOrCtrl+Alt+B",
+    "F12",
+    "Shift+F12"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexLocal",
+   "menu_title": "Toggle Changes Panel",
+   "available_in": "electron,\n      browser",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "openSideChat",
+   "title_intl": "codex.command.openSideChat",
+   "description_intl": "codex.commandDescription.openSideChat",
+   "default_keybindings": [
+    "CmdOrCtrl+Alt+S",
+    "Ctrl+D",
+    "CmdOrCtrl+Z",
+    "Command+Shift+Z",
+    "Ctrl+Y",
+    "Ctrl+Shift+Z",
+    "CmdOrCtrl+Shift+T"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexOrWork",
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "openSkills",
+   "title_intl": "codex.command.openSkills",
+   "description_intl": "codex.commandDescription.openSkills",
+   "default_keybindings": [
+    "CmdOrCtrl+O",
+    "CmdOrCtrl+Shift+S",
+    "CmdOrCtrl+B",
+    "CmdOrCtrl+Shift+E"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexLocal",
+   "menu_title": "New Project\\u2026",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "openThreadInNewWindow",
+   "title_intl": "codex.command.openThreadInNewWindow",
+   "description_intl": "codex.commandDescription.openThreadInNewWindow",
+   "default_keybindings": [
+    "CmdOrCtrl+Shift+A",
+    "CmdOrCtrl+Shift+Delete",
+    "Command+Shift+Backspace",
+    "CmdOrCtrl+Shift+U",
+    "CmdOrCtrl+Alt+P"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": "Open in New Window",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "page.addComment",
+   "title_intl": "codex.command.page.addComment",
+   "description_intl": "codex.commandDescription.page.addComment",
+   "default_keybindings": [
+    "CmdOrCtrl+Alt+M",
+    "CmdOrCtrl+Alt+4",
+    "CmdOrCtrl+Shift+9",
+    "CmdOrCtrl+Alt+5",
+    "CmdOrCtrl+Shift+8",
+    "CmdOrCtrl+Alt+6",
+    "CmdOrCtrl+."
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "browser,\n      electron,\n      extension",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "page.editSheetLink",
+   "title_intl": "codex.command.page.editSheetLink",
+   "description_intl": "codex.commandDescription.page.editSheetLink",
+   "default_keybindings": [
+    "CmdOrCtrl+K",
+    "CmdOrCtrl+D",
+    "CmdOrCtrl+Enter"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "browser,\n      electron,\n      extension",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "page.formatBulletedList",
+   "title_intl": "codex.command.page.formatBulletedList",
+   "description_intl": "codex.commandDescription.page.formatBulletedList",
+   "default_keybindings": [
+    "CmdOrCtrl+Alt+5",
+    "CmdOrCtrl+Shift+8",
+    "CmdOrCtrl+Alt+6",
+    "CmdOrCtrl+.",
+    "CmdOrCtrl+Alt+.",
+    "CmdOrCtrl+Alt+A"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "browser,\n      electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "page.formatChecklist",
+   "title_intl": "codex.command.page.formatChecklist",
+   "description_intl": "codex.commandDescription.page.formatChecklist",
+   "default_keybindings": [
+    "CmdOrCtrl+Alt+6",
+    "CmdOrCtrl+.",
+    "CmdOrCtrl+Alt+.",
+    "CmdOrCtrl+Alt+A",
+    "CmdOrCtrl+Shift+[",
+    "Command+Shift+["
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": "Previous Tab",
+   "available_in": "browser,\n      electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "page.formatNumberedList",
+   "title_intl": "codex.command.page.formatNumberedList",
+   "description_intl": "codex.commandDescription.page.formatNumberedList",
+   "default_keybindings": [
+    "CmdOrCtrl+Alt+4",
+    "CmdOrCtrl+Shift+9",
+    "CmdOrCtrl+Alt+5",
+    "CmdOrCtrl+Shift+8",
+    "CmdOrCtrl+Alt+6",
+    "CmdOrCtrl+.",
+    "CmdOrCtrl+Alt+."
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "browser,\n      electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "personalitySettings",
+   "title_intl": "codex.command.personalitySettings",
+   "description_intl": "codex.commandDescription.personalitySettings",
+   "default_keybindings": [
+    "CmdOrCtrl+Shift+I",
+    "CmdOrCtrl+/",
+    "Shift+Escape"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexLocal",
+   "menu_title": "Keyboard Shortcuts",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "presentation.duplicateSelection",
+   "title_intl": "codex.command.presentation.duplicateSelection",
+   "description_intl": "codex.commandDescription.presentation.duplicateSelection",
+   "default_keybindings": [
+    "CmdOrCtrl+D",
+    "CmdOrCtrl+Enter"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "browser,\n      electron,\n      extension",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "presentation.editLink",
+   "title_intl": "codex.command.presentation.editLink",
+   "description_intl": "codex.commandDescription.presentation.editLink",
+   "default_keybindings": [
+    "CmdOrCtrl+K",
+    "CmdOrCtrl+D",
+    "CmdOrCtrl+Enter"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "browser,\n      electron,\n      extension",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "previousRecentThread",
+   "title_intl": "codex.command.previousRecentThread",
+   "description_intl": "codex.commandDescription.previousRecentThread",
+   "default_keybindings": [
+    "CmdOrCtrl+Shift+]",
+    "Command+Shift+]",
+    "Ctrl+Tab",
+    "Ctrl+Shift+]",
+    "Ctrl+PageDown",
+    "CmdOrCtrl+Alt+]",
+    "Command+Alt+]",
+    "Command+Alt+Right",
+    "Ctrl+Alt+]",
+    "Ctrl+Alt+Right"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": "Next Tab",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "previousTab",
+   "title_intl": "codex.command.previousTab",
+   "description_intl": "codex.commandDescription.previousTab",
+   "default_keybindings": [
+    "CmdOrCtrl+Shift+[",
+    "Command+Shift+[",
+    "Ctrl+Shift+Tab",
+    "Ctrl+Shift+[",
+    "Ctrl+PageUp",
+    "CmdOrCtrl+Alt+[",
+    "Command+Alt+[",
+    "Command+Alt+Left",
+    "Ctrl+Alt+[",
+    "Ctrl+Alt+Left"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": "Previous Tab",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "previousThread",
+   "title_intl": "codex.command.previousThread",
+   "description_intl": "codex.commandDescription.previousThread",
+   "default_keybindings": [
+    "CmdOrCtrl+Alt+[",
+    "Command+Alt+[",
+    "Command+Alt+Left",
+    "Ctrl+Alt+[",
+    "Ctrl+Alt+Left",
+    "CmdOrCtrl+Shift+]",
+    "Command+Shift+]",
+    "Ctrl+Tab",
+    "Ctrl+Shift+]",
+    "Ctrl+PageDown"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": "Previous Sidebar Item",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "realtimeVoice",
+   "title_intl": "codex.command.realtimeVoice",
+   "description_intl": "codex.commandDescription.realtimeVoice",
+   "default_keybindings": [
+    "CmdOrCtrl+Alt+L",
+    "CmdOrCtrl+Shift+C",
+    "CmdOrCtrl+Alt+Shift+C",
+    "CmdOrCtrl+W",
+    "Ctrl+W",
+    "Ctrl+F4"
+   ],
+   "shortcut_scope": "os-global",
+   "required_access": "codexLocal",
+   "menu_title": "Copy deeplink",
+   "available_in": null,
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "realtimeVoice.endCall",
+   "title_intl": "codex.command.realtimeVoice.endCall",
+   "description_intl": "codex.commandDescription.realtimeVoice.endCall",
+   "default_keybindings": [
+    "Command+Shift+M",
+    "CmdOrCtrl+Shift+.",
+    "CmdOrCtrl+D",
+    "CmdOrCtrl+K"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "realtimeVoice.toggleMicrophoneMute",
+   "title_intl": "codex.command.realtimeVoice.toggleMicrophoneMute",
+   "description_intl": "codex.commandDescription.realtimeVoice.toggleMicrophoneMute",
+   "default_keybindings": [
+    "Command+Shift+M",
+    "CmdOrCtrl+Shift+.",
+    "CmdOrCtrl+D"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "realtimeVoice.toggleOutputMute",
+   "title_intl": "codex.command.realtimeVoice.toggleOutputMute",
+   "description_intl": "codex.commandDescription.realtimeVoice.toggleOutputMute",
+   "default_keybindings": [
+    "Command+Shift+M",
+    "CmdOrCtrl+Shift+.",
+    "CmdOrCtrl+D",
+    "CmdOrCtrl+K"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "recentThread1",
+   "title_intl": "codex.command.recentThread1",
+   "description_intl": "codex.commandDescription.recentThread1",
+   "default_keybindings": [
+    "Ctrl+1",
+    "Alt+1",
+    "Ctrl+2"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "recentThread2",
+   "title_intl": "codex.command.recentThread2",
+   "description_intl": "codex.commandDescription.recentThread2",
+   "default_keybindings": [
+    "Ctrl+1",
+    "Alt+1",
+    "Ctrl+2"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "recentThread3",
+   "title_intl": "codex.command.recentThread3",
+   "description_intl": "codex.commandDescription.recentThread3",
+   "default_keybindings": [
+    "Ctrl+1",
+    "Alt+1",
+    "Ctrl+2"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "recentThread4",
+   "title_intl": "codex.command.recentThread4",
+   "description_intl": "codex.commandDescription.recentThread4",
+   "default_keybindings": [
+    "Ctrl+1",
+    "Alt+1",
+    "Ctrl+2"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "recentThread5",
+   "title_intl": "codex.command.recentThread5",
+   "description_intl": "codex.commandDescription.recentThread5",
+   "default_keybindings": [
+    "Ctrl+1",
+    "Alt+1",
+    "Ctrl+2"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "recentThread6",
+   "title_intl": "codex.command.recentThread6",
+   "description_intl": "codex.commandDescription.recentThread6",
+   "default_keybindings": [
+    "Ctrl+1",
+    "Alt+1",
+    "Ctrl+2"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "redoAppAction",
+   "title_intl": "codex.command.redoAppAction",
+   "description_intl": "codex.commandDescription.redoAppAction",
+   "default_keybindings": [
+    "Command+Shift+Z",
+    "Ctrl+Y",
+    "Ctrl+Shift+Z",
+    "CmdOrCtrl+Shift+T",
+    "Ctrl+Shift+M",
+    "Ctrl+Command+M",
+    "Alt+M",
+    "CmdOrCtrl+Alt+Shift+O"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "reopenClosedTab",
+   "title_intl": "codex.command.reopenClosedTab",
+   "description_intl": "codex.commandDescription.reopenClosedTab",
+   "default_keybindings": [
+    "CmdOrCtrl+Shift+T",
+    "Ctrl+Shift+M",
+    "Ctrl+Command+M",
+    "Alt+M",
+    "CmdOrCtrl+Alt+Shift+O",
+    "Ctrl+Shift+D",
+    "CmdOrCtrl+Shift+D"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "screenshotToCurrentChat",
+   "title_intl": "codex.command.screenshotToCurrentChat",
+   "description_intl": "codex.commandDescription.screenshotToCurrentChat",
+   "default_keybindings": [
+    "Control+Shift+4",
+    "Control+Alt+Shift+4",
+    "CmdOrCtrl+Alt+L"
+   ],
+   "shortcut_scope": "os-global",
+   "required_access": "codexOrWorkLocal",
+   "menu_title": "Copy deeplink",
+   "available_in": null,
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "screenshotToNewChat",
+   "title_intl": "codex.command.screenshotToNewChat",
+   "description_intl": "codex.commandDescription.screenshotToNewChat",
+   "default_keybindings": [
+    "Control+Alt+Shift+4",
+    "CmdOrCtrl+Alt+L",
+    "CmdOrCtrl+Shift+C",
+    "CmdOrCtrl+Alt+Shift+C"
+   ],
+   "shortcut_scope": "os-global",
+   "required_access": "codexOrWorkLocal",
+   "menu_title": "Copy deeplink",
+   "available_in": null,
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "searchChats",
+   "title_intl": "codex.command.searchChats",
+   "description_intl": "codex.commandDescription.searchChats",
+   "default_keybindings": [
+    "CmdOrCtrl+K",
+    "CmdOrCtrl+Alt+U",
+    "Shift+Escape",
+    "Alt+L"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexLocal",
+   "menu_title": "Search Chats\\u2026",
+   "available_in": "browser,\n      electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "searchChatsPrevious",
+   "title_intl": "codex.command.searchChatsPrevious",
+   "description_intl": "codex.commandDescription.searchChatsPrevious",
+   "default_keybindings": [
+    "CmdOrCtrl+Alt+U",
+    "Shift+Escape",
+    "Alt+L",
+    "Ctrl+/"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexLocal",
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "settings",
+   "title_intl": "codex.command.settings",
+   "description_intl": "codex.commandDescription.settings",
+   "default_keybindings": [
+    "CmdOrCtrl+,",
+    "CmdOrCtrl+Shift+I",
+    "CmdOrCtrl+/"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexLocal",
+   "menu_title": "Settings\\u2026",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "showKeyboardShortcuts",
+   "title_intl": "codex.command.showKeyboardShortcuts",
+   "description_intl": "codex.commandDescription.showKeyboardShortcuts",
+   "default_keybindings": [
+    "CmdOrCtrl+/",
+    "Shift+Escape"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexLocal",
+   "menu_title": "Keyboard Shortcuts",
+   "available_in": "browser,\n      electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "showWorkspaceTabView",
+   "title_intl": "codex.command.showWorkspaceTabView",
+   "description_intl": "codex.commandDescription.showWorkspaceTabView",
+   "default_keybindings": [
+    "CmdOrCtrl+Shift+F",
+    "CmdOrCtrl+Shift+B",
+    "Ctrl+Shift+G",
+    "CmdOrCtrl+Alt+B"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexLocal",
+   "menu_title": "Toggle Changes Panel",
+   "available_in": "electron,\n      browser",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "spotlightSearch",
+   "title_intl": "codex.command.spotlightSearch",
+   "description_intl": "codex.commandDescription.spotlightSearch",
+   "default_keybindings": [
+    "Alt+K",
+    "Alt+C",
+    "Alt+V",
+    "Control+Shift+4",
+    "Control+Alt+Shift+4"
+   ],
+   "shortcut_scope": "os-global",
+   "required_access": "codexOrWorkLocal",
+   "menu_title": "Toggle Notch",
+   "available_in": null,
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "stepWorkspaceLayout",
+   "title_intl": "codex.command.stepWorkspaceLayout",
+   "description_intl": "codex.commandDescription.stepWorkspaceLayout",
+   "default_keybindings": [
+    "CmdOrCtrl+Shift+B",
+    "Ctrl+Shift+G",
+    "CmdOrCtrl+Alt+B",
+    "F12"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexLocal",
+   "menu_title": "Toggle Changes Panel",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "switchToMode1",
+   "title_intl": "codex.command.switchToChat",
+   "description_intl": "codex.commandDescription.switchToMode1",
+   "default_keybindings": [
+    "Ctrl+1",
+    "Alt+1",
+    "Ctrl+2",
+    "Alt+2",
+    "Ctrl+3",
+    "Alt+3"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": "Settings\\u2026",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "switchToMode2",
+   "title_intl": "codex.command.switchToWork",
+   "description_intl": "codex.commandDescription.switchToMode2",
+   "default_keybindings": [
+    "Ctrl+2",
+    "Alt+2",
+    "Ctrl+3",
+    "Alt+3",
+    "CmdOrCtrl+,",
+    "CmdOrCtrl+Shift+I"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": "Settings\\u2026",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "switchToMode3",
+   "title_intl": "codex.command.switchToCodex",
+   "description_intl": "codex.commandDescription.switchToMode3",
+   "default_keybindings": [
+    "Ctrl+3",
+    "Alt+3",
+    "CmdOrCtrl+,",
+    "CmdOrCtrl+Shift+I"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexLocal",
+   "menu_title": "Settings\\u2026",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "temporaryChat",
+   "title_intl": "codex.command.temporaryChat",
+   "description_intl": "codex.commandDescription.temporaryChat",
+   "default_keybindings": [
+    "CmdOrCtrl+Shift+N",
+    "CmdOrCtrl+Shift+A",
+    "CmdOrCtrl+Shift+Delete",
+    "Command+Shift+Backspace",
+    "CmdOrCtrl+Shift+U"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": "New Temporary Chat",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "thread1",
+   "title_intl": "codex.command.thread1",
+   "description_intl": "codex.commandDescription.thread1",
+   "default_keybindings": [],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "browser,\n        electron,\n        extension",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "thread2",
+   "title_intl": "codex.command.thread2",
+   "description_intl": "codex.commandDescription.thread2",
+   "default_keybindings": [],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "browser,\n        electron,\n        extension",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "thread3",
+   "title_intl": "codex.command.thread3",
+   "description_intl": "codex.commandDescription.thread3",
+   "default_keybindings": [],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "browser,\n        electron,\n        extension",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "thread4",
+   "title_intl": "codex.command.thread4",
+   "description_intl": "codex.commandDescription.thread4",
+   "default_keybindings": [],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "browser,\n        electron,\n        extension",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "thread5",
+   "title_intl": "codex.command.thread5",
+   "description_intl": "codex.commandDescription.thread5",
+   "default_keybindings": [],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "browser,\n        electron,\n        extension",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "thread6",
+   "title_intl": "codex.command.thread6",
+   "description_intl": "codex.commandDescription.thread6",
+   "default_keybindings": [],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "browser,\n        electron,\n        extension",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "thread7",
+   "title_intl": "codex.command.thread7",
+   "description_intl": "codex.commandDescription.thread7",
+   "default_keybindings": [],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "browser,\n        electron,\n        extension",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "thread8",
+   "title_intl": "codex.command.thread8",
+   "description_intl": "codex.commandDescription.thread8",
+   "default_keybindings": [],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "browser,\n        electron,\n        extension",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "thread9",
+   "title_intl": "codex.command.thread9",
+   "description_intl": "codex.commandDescription.thread9",
+   "default_keybindings": [],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "browser,\n        electron,\n        extension",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "toggleChatFocus",
+   "title_intl": "codex.command.toggleChatFocus",
+   "description_intl": "codex.commandDescription.toggleChatFocus",
+   "default_keybindings": [
+    "Ctrl+/",
+    "/",
+    "Shift+?",
+    "CmdOrCtrl+L"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexOrWork",
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "toggleDebugModal",
+   "title_intl": "codex.command.toggleDebugModal",
+   "description_intl": "codex.commandDescription.toggleDebugModal",
+   "default_keybindings": [
+    "Ctrl+D",
+    "CmdOrCtrl+Z",
+    "Command+Shift+Z",
+    "Ctrl+Y",
+    "Ctrl+Shift+Z",
+    "CmdOrCtrl+Shift+T",
+    "Ctrl+Shift+M",
+    "Ctrl+Command+M",
+    "Alt+M"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "browser,\n      electron,\n      extension",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "toggleFileTreePanel",
+   "title_intl": "codex.commandMenuTitle.toggleFileTreePanel",
+   "description_intl": "codex.commandDescription.toggleFileTreePanel",
+   "default_keybindings": [
+    "CmdOrCtrl+Shift+E",
+    "Control+`",
+    "CmdOrCtrl+J",
+    "CmdOrCtrl+T"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexLocal",
+   "menu_title": "Toggle navigation panel",
+   "available_in": "electron,\n      browser",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "toggleNotch",
+   "title_intl": "codex.command.toggleNotch",
+   "description_intl": "codex.commandDescription.toggleNotch",
+   "default_keybindings": [
+    "Alt+C",
+    "Alt+V",
+    "Control+Shift+4",
+    "Control+Alt+Shift+4"
+   ],
+   "shortcut_scope": "os-global",
+   "required_access": "codexOrWorkLocal",
+   "menu_title": "Toggle Notch",
+   "available_in": null,
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "toggleOmniDot",
+   "title_intl": "codex.command.toggleOmniDot",
+   "description_intl": "codex.commandDescription.toggleOmniDot",
+   "default_keybindings": [
+    "CmdOrCtrl+Alt+.",
+    "CmdOrCtrl+Alt+A",
+    "CmdOrCtrl+Shift+[",
+    "Command+Shift+[",
+    "Ctrl+Shift+Tab",
+    "Ctrl+Shift+[",
+    "Ctrl+PageUp",
+    "CmdOrCtrl+Alt+["
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": "Previous Tab",
+   "available_in": "browser,\n      electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "togglePinnedSummary",
+   "title_intl": "codex.command.togglePinnedSummary",
+   "description_intl": "codex.commandDescription.togglePinnedSummary",
+   "default_keybindings": [
+    "Control+`",
+    "CmdOrCtrl+J",
+    "CmdOrCtrl+T",
+    "CmdOrCtrl+Alt+W",
+    "CmdOrCtrl+Shift+F"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexLocal",
+   "menu_title": "Toggle Pinned Summary",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "togglePriorityFilter",
+   "title_intl": "codex.command.togglePriorityFilter",
+   "description_intl": "codex.commandDescription.togglePriorityFilter",
+   "default_keybindings": [
+    "CmdOrCtrl+Alt+U",
+    "Shift+Escape",
+    "Alt+L",
+    "Ctrl+/"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexLocal",
+   "menu_title": null,
+   "available_in": "browser,\n      electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "toggleReviewTab",
+   "title_intl": "codex.command.toggleReviewTab",
+   "description_intl": "codex.commandDescription.toggleReviewTab",
+   "default_keybindings": [
+    "CmdOrCtrl+Alt+B",
+    "F12",
+    "Shift+F12",
+    "Control+-",
+    "Control+Alt+-"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexLocal",
+   "menu_title": "Toggle Changes Panel",
+   "available_in": "electron,\n      browser",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "toggleSidebar",
+   "title_intl": "codex.command.toggleSidebar",
+   "description_intl": "codex.commandDescription.toggleSidebar",
+   "default_keybindings": [
+    "CmdOrCtrl+Shift+S",
+    "CmdOrCtrl+B",
+    "CmdOrCtrl+Shift+E"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexLocal",
+   "menu_title": "Toggle Sidebar",
+   "available_in": "electron,\n      browser",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "toggleSidePanel",
+   "title_intl": "codex.command.toggleReviewPanel",
+   "description_intl": "codex.commandDescription.toggleSidePanel",
+   "default_keybindings": [
+    "CmdOrCtrl+Alt+B",
+    "F12",
+    "Shift+F12",
+    "Control+-",
+    "Control+Alt+-",
+    "Control+Shift+-"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": "Toggle Changes Panel",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "toggleTerminal",
+   "title_intl": "codex.command.toggleTerminal",
+   "description_intl": "codex.commandDescription.toggleTerminal",
+   "default_keybindings": [
+    "Control+`",
+    "CmdOrCtrl+J",
+    "CmdOrCtrl+T",
+    "CmdOrCtrl+Alt+W",
+    "CmdOrCtrl+Shift+F",
+    "CmdOrCtrl+Shift+B"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexLocal",
+   "menu_title": "Open Terminal",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "toggleThreadPin",
+   "title_intl": "codex.command.toggleThreadPin",
+   "description_intl": "codex.commandDescription.toggleThreadPin",
+   "default_keybindings": [
+    "CmdOrCtrl+Alt+P",
+    "CmdOrCtrl+Shift+;",
+    "CmdOrCtrl+Alt+S",
+    "Ctrl+D",
+    "CmdOrCtrl+Z"
+   ],
+   "shortcut_scope": "app",
+   "required_access": "codexOrWork",
+   "menu_title": "Pin/unpin chat",
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "id": "undoAppAction",
+   "title_intl": "codex.command.undoAppAction",
+   "description_intl": "codex.commandDescription.undoAppAction",
+   "default_keybindings": [
+    "CmdOrCtrl+Z",
+    "Command+Shift+Z",
+    "Ctrl+Y",
+    "Ctrl+Shift+Z",
+    "CmdOrCtrl+Shift+T",
+    "Ctrl+Shift+M",
+    "Ctrl+Command+M",
+    "Alt+M"
+   ],
+   "shortcut_scope": "app",
+   "required_access": null,
+   "menu_title": null,
+   "available_in": "electron",
+   "files": [
+    "897228.23e5da3446.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  }
+ ],
+ "diff_26_1117": {
+  "added": [
+   "composer.openEnvironmentPicker",
+   "focusTab1",
+   "focusTab2",
+   "focusTab3",
+   "focusTab4",
+   "focusTab5",
+   "focusTab6",
+   "focusTab7",
+   "focusTab8",
+   "focusTab9",
+   "newPrivatePage",
+   "page.editSheetLink",
+   "toggleChatFocus",
+   "toggleOmniDot"
+  ],
+  "removed": [
+   "composer.toggleWorkRunLocation",
+   "toggleBottomPanel"
+  ]
+ }
+}

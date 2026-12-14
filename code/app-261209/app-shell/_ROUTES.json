@@ -1,0 +1,3182 @@
+{
+ "generated_at": "2026-12-14T02:50:57.547Z",
+ "app_version": "26.1209.21633",
+ "source": "webview/assets/**/*.js: path:\"/…\" (route table), RQ)() match, navigate(), to: link",
+ "note": "Route strings are registration evidence; component ownership is inferred from the containing chunk.",
+ "by_kind": {
+  "link": 37,
+  "match": 45,
+  "navigate": 6,
+  "route": 120
+ },
+ "count": 184,
+ "prefixes": [
+  {
+   "prefix": "/settings",
+   "count": 33
+  },
+  {
+   "prefix": "/backend-api",
+   "count": 19
+  },
+  {
+   "prefix": "/space",
+   "count": 10
+  },
+  {
+   "prefix": "/classes",
+   "count": 8
+  },
+  {
+   "prefix": "/security",
+   "count": 8
+  },
+  {
+   "prefix": "/business-hub",
+   "count": 5
+  },
+  {
+   "prefix": "/library",
+   "count": 4
+  },
+  {
+   "prefix": "/rosalind",
+   "count": 3
+  },
+  {
+   "prefix": "/scheduled",
+   "count": 3
+  },
+  {
+   "prefix": "/spaces",
+   "count": 3
+  },
+  {
+   "prefix": "/trusted-contact",
+   "count": 3
+  },
+  {
+   "prefix": "/{containerName}",
+   "count": 2
+  },
+  {
+   "prefix": "/codex",
+   "count": 2
+  },
+  {
+   "prefix": "/gpts",
+   "count": 2
+  },
+  {
+   "prefix": "/o",
+   "count": 2
+  },
+  {
+   "prefix": "/payments",
+   "count": 2
+  },
+  {
+   "prefix": "/plugins",
+   "count": 2
+  },
+  {
+   "prefix": "/sites",
+   "count": 2
+  },
+  {
+   "prefix": "/skills",
+   "count": 2
+  },
+  {
+   "prefix": "/students",
+   "count": 2
+  },
+  {
+   "prefix": "/(root)",
+   "count": 1
+  },
+  {
+   "prefix": "/:locale?",
+   "count": 1
+  },
+  {
+   "prefix": "/?paid_image_handoff_carryover=unavailable",
+   "count": 1
+  },
+  {
+   "prefix": "/accounts",
+   "count": 1
+  },
+  {
+   "prefix": "/api",
+   "count": 1
+  },
+  {
+   "prefix": "/archive",
+   "count": 1
+  },
+  {
+   "prefix": "/automations",
+   "count": 1
+  },
+  {
+   "prefix": "/automations?automationMode=create",
+   "count": 1
+  },
+  {
+   "prefix": "/avatar-overlay",
+   "count": 1
+  },
+  {
+   "prefix": "/branch",
+   "count": 1
+  },
+  {
+   "prefix": "/business-profiles",
+   "count": 1
+  },
+  {
+   "prefix": "/cfc-verification",
+   "count": 1
+  },
+  {
+   "prefix": "/chatgpt_health_oauth_redirect",
+   "count": 1
+  },
+  {
+   "prefix": "/checkout",
+   "count": 1
+  },
+  {
+   "prefix": "/cloud-environments",
+   "count": 1
+  },
+  {
+   "prefix": "/cme",
+   "count": 1
+  },
+  {
+   "prefix": "/codex-mobile",
+   "count": 1
+  },
+  {
+   "prefix": "/college-plan",
+   "count": 1
+  },
+  {
+   "prefix": "/connector",
+   "count": 1
+  },
+  {
+   "prefix": "/create-workspace",
+   "count": 1
+  },
+  {
+   "prefix": "/diff",
+   "count": 1
+  },
+  {
+   "prefix": "/dots",
+   "count": 1
+  },
+  {
+   "prefix": "/elicitation",
+   "count": 1
+  },
+  {
+   "prefix": "/explore",
+   "count": 1
+  },
+  {
+   "prefix": "/extension",
+   "count": 1
+  },
+  {
+   "prefix": "/first-run",
+   "count": 1
+  },
+  {
+   "prefix": "/g",
+   "count": 1
+  },
+  {
+   "prefix": "/images",
+   "count": 1
+  },
+  {
+   "prefix": "/inbox",
+   "count": 1
+  },
+  {
+   "prefix": "/internal",
+   "count": 1
+  },
+  {
+   "prefix": "/ledger",
+   "count": 1
+  },
+  {
+   "prefix": "/level-up",
+   "count": 1
+  },
+  {
+   "prefix": "/library?tab=all",
+   "count": 1
+  },
+  {
+   "prefix": "/local",
+   "count": 1
+  },
+  {
+   "prefix": "/login",
+   "count": 1
+  },
+  {
+   "prefix": "/maps",
+   "count": 1
+  },
+  {
+   "prefix": "/meetings",
+   "count": 1
+  },
+  {
+   "prefix": "/onboarding",
+   "count": 1
+  },
+  {
+   "prefix": "/plan-summary",
+   "count": 1
+  },
+  {
+   "prefix": "/plugins-redirect",
+   "count": 1
+  },
+  {
+   "prefix": "/plugins?directoryTab=personal",
+   "count": 1
+  },
+  {
+   "prefix": "/plugins?search=Calendar",
+   "count": 1
+  },
+  {
+   "prefix": "/plugins?search=Gmail",
+   "count": 1
+  },
+  {
+   "prefix": "/plugins?search=Google%20Drive",
+   "count": 1
+  },
+  {
+   "prefix": "/pricing-plan",
+   "count": 1
+  },
+  {
+   "prefix": "/pricing",
+   "count": 1
+  },
+  {
+   "prefix": "/products",
+   "count": 1
+  },
+  {
+   "prefix": "/profile",
+   "count": 1
+  },
+  {
+   "prefix": "/projects",
+   "count": 1
+  },
+  {
+   "prefix": "/pull-requests",
+   "count": 1
+  },
+  {
+   "prefix": "/purchase",
+   "count": 1
+  },
+  {
+   "prefix": "/redeem",
+   "count": 1
+  },
+  {
+   "prefix": "/refer",
+   "count": 1
+  },
+  {
+   "prefix": "/remote-connections",
+   "count": 1
+  },
+  {
+   "prefix": "/remote",
+   "count": 1
+  },
+  {
+   "prefix": "/select-workspace",
+   "count": 1
+  },
+  {
+   "prefix": "/shopping",
+   "count": 1
+  },
+  {
+   "prefix": "/space?tab=suggested",
+   "count": 1
+  },
+  {
+   "prefix": "/spotlight",
+   "count": 1
+  },
+  {
+   "prefix": "/u",
+   "count": 1
+  },
+  {
+   "prefix": "/verify_age",
+   "count": 1
+  },
+  {
+   "prefix": "/verify_guardian",
+   "count": 1
+  },
+  {
+   "prefix": "/voice",
+   "count": 1
+  },
+  {
+   "prefix": "/w",
+   "count": 1
+  },
+  {
+   "prefix": "/welcome",
+   "count": 1
+  },
+  {
+   "prefix": "/work",
+   "count": 1
+  },
+  {
+   "prefix": "/workspace",
+   "count": 1
+  }
+ ],
+ "routes": [
+  {
+   "route": "/",
+   "kinds": [
+    "link",
+    "match",
+    "navigate",
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 30
+    },
+    {
+     "file": "485418.7347f619df.js",
+     "count": 8
+    },
+    {
+     "file": "292567.70397f96c0.js",
+     "count": 6
+    },
+    {
+     "file": "897228.23e5da3446.js",
+     "count": 6
+    },
+    {
+     "file": "448236.ccf1dfb4cd.js",
+     "count": 5
+    },
+    {
+     "file": "635448.390f09db82.js",
+     "count": 5
+    }
+   ],
+   "hits": 209
+  },
+  {
+   "route": "/:locale?/veterans-claim",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/?paid_image_handoff_carryover=unavailable",
+   "kinds": [
+    "link"
+   ],
+   "files": [
+    {
+     "file": "553558.905d824aed.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/{containerName}",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "485418.7347f619df.js",
+     "count": 18
+    }
+   ],
+   "hits": 18
+  },
+  {
+   "route": "/{containerName}/{blob}",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "485418.7347f619df.js",
+     "count": 43
+    }
+   ],
+   "hits": 43
+  },
+  {
+   "route": "/accounts/add_email/verify",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "279068.4cae4f256a.js",
+     "count": 1
+    },
+    {
+     "file": "635448.390f09db82.js",
+     "count": 1
+    }
+   ],
+   "hits": 2
+  },
+  {
+   "route": "/api/v2/profiling/quota",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "751201.d887a0b34d.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/archive",
+   "kinds": [
+    "link",
+    "route"
+   ],
+   "files": [
+    {
+     "file": "356589.6df003a3af.js",
+     "count": 1
+    },
+    {
+     "file": "654138.0aa1c5d5b8.js",
+     "count": 1
+    },
+    {
+     "file": "693120.7d9585f564.js",
+     "count": 1
+    },
+    {
+     "file": "925076.36b97ed78f.js",
+     "count": 1
+    },
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 5
+  },
+  {
+   "route": "/automations",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/automations?automationMode=create",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "492586.d3d5787a29.js",
+     "count": 3
+    },
+    {
+     "file": "892323.7bd384ed1c.js",
+     "count": 3
+    },
+    {
+     "file": "835890.0c3032a59d.js",
+     "count": 1
+    }
+   ],
+   "hits": 7
+  },
+  {
+   "route": "/avatar-overlay",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/backend-api/aip/ledger/credit/connection",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "81226.e6ca29f4dd.js",
+     "count": 2
+    }
+   ],
+   "hits": 2
+  },
+  {
+   "route": "/backend-api/aip/ledger/credit/score",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "81226.e6ca29f4dd.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/backend-api/aip/ledger/credit/verification/complete",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "81226.e6ca29f4dd.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/backend-api/aip/ledger/credit/verification/start",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "81226.e6ca29f4dd.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/backend-api/aip/ledger/funnel-events",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "81226.e6ca29f4dd.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/backend-api/aip/ledger/institutions",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "81226.e6ca29f4dd.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/backend-api/aip/ledger/links",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "81226.e6ca29f4dd.js",
+     "count": 2
+    }
+   ],
+   "hits": 2
+  },
+  {
+   "route": "/backend-api/aip/ledger/oauth/start",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "81226.e6ca29f4dd.js",
+     "count": 2
+    }
+   ],
+   "hits": 2
+  },
+  {
+   "route": "/backend-api/aip/ledger/oauth/state/",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "81226.e6ca29f4dd.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/backend-api/aip/ledger/oauth/submit-public-token",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "81226.e6ca29f4dd.js",
+     "count": 2
+    }
+   ],
+   "hits": 2
+  },
+  {
+   "route": "/backend-api/aip/ledger/profile",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "81226.e6ca29f4dd.js",
+     "count": 2
+    }
+   ],
+   "hits": 2
+  },
+  {
+   "route": "/backend-api/aip/ledger/tax_checkup",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "263398.7d03ce8751.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/backend-api/aip/ledger/tax_documents/",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "81226.e6ca29f4dd.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/backend-api/aip/ledger/widgets",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "81226.e6ca29f4dd.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/backend-api/ecosystem/call_mcp",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "81226.e6ca29f4dd.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/backend-api/explore/feed/dil",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "191458.e26e3b6381.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/backend-api/learning/courses",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "623676.597528514f.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/backend-api/music/play",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "872850.dfbb20fdeb.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/backend-api/telemetry/sentry",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "872850.dfbb20fdeb.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/branch/:conversationId/:messageId",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/business-hub/:profileId/agent",
+   "kinds": [
+    "match"
+   ],
+   "files": [
+    {
+     "file": "478137.81e0df0f7c.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/business-hub/:profileId/edit/:section",
+   "kinds": [
+    "match"
+   ],
+   "files": [
+    {
+     "file": "478137.81e0df0f7c.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/business-hub/:profileId/insights",
+   "kinds": [
+    "match"
+   ],
+   "files": [
+    {
+     "file": "478137.81e0df0f7c.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/business-hub/:profileId/products",
+   "kinds": [
+    "match"
+   ],
+   "files": [
+    {
+     "file": "478137.81e0df0f7c.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/business-hub/:profileId/verification/:flowId",
+   "kinds": [
+    "match"
+   ],
+   "files": [
+    {
+     "file": "478137.81e0df0f7c.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/business-profiles/shopify/connect",
+   "kinds": [
+    "match"
+   ],
+   "files": [
+    {
+     "file": "478137.81e0df0f7c.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/cfc-verification",
+   "kinds": [
+    "match"
+   ],
+   "files": [
+    {
+     "file": "187470.e79a9ba263.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/chatgpt_health_oauth_redirect",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/checkout/*",
+   "kinds": [
+    "match"
+   ],
+   "files": [
+    {
+     "file": "187470.e79a9ba263.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/classes",
+   "kinds": [
+    "link",
+    "match",
+    "route"
+   ],
+   "files": [
+    {
+     "file": "358614.257367f1dc.js",
+     "count": 5
+    },
+    {
+     "file": "486014.91bf34b9be.js",
+     "count": 1
+    },
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 7
+  },
+  {
+   "route": "/classes/:courseId/offerings/:offeringId/tools/new",
+   "kinds": [
+    "match"
+   ],
+   "files": [
+    {
+     "file": "358614.257367f1dc.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/classes/*",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/classes/instructor",
+   "kinds": [
+    "link"
+   ],
+   "files": [
+    {
+     "file": "358614.257367f1dc.js",
+     "count": 2
+    },
+    {
+     "file": "602903.e1ea369e78.js",
+     "count": 1
+    },
+    {
+     "file": "97914.e8c0185cbe.js",
+     "count": 1
+    }
+   ],
+   "hits": 4
+  },
+  {
+   "route": "/classes/new",
+   "kinds": [
+    "link"
+   ],
+   "files": [
+    {
+     "file": "602903.e1ea369e78.js",
+     "count": 2
+    }
+   ],
+   "hits": 2
+  },
+  {
+   "route": "/classes/offerings/:offeringReceipt",
+   "kinds": [
+    "match",
+    "route"
+   ],
+   "files": [
+    {
+     "file": "358614.257367f1dc.js",
+     "count": 1
+    },
+    {
+     "file": "486014.91bf34b9be.js",
+     "count": 1
+    },
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 3
+  },
+  {
+   "route": "/classes/tools/new",
+   "kinds": [
+    "match"
+   ],
+   "files": [
+    {
+     "file": "358614.257367f1dc.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/classes/tutors/:tutorId/author",
+   "kinds": [
+    "match"
+   ],
+   "files": [
+    {
+     "file": "358614.257367f1dc.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/cloud-environments/new",
+   "kinds": [
+    "link",
+    "route"
+   ],
+   "files": [
+    {
+     "file": "579232.0fed72d092.js",
+     "count": 1
+    },
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 2
+  },
+  {
+   "route": "/cme",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/codex-mobile",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/codex/cloud",
+   "kinds": [
+    "link",
+    "route"
+   ],
+   "files": [
+    {
+     "file": "277790.c128983f60.js",
+     "count": 1
+    },
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 2
+  },
+  {
+   "route": "/codex/purchase/*",
+   "kinds": [
+    "match"
+   ],
+   "files": [
+    {
+     "file": "187470.e79a9ba263.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/college-plan/share/:planId",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "897228.23e5da3446.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/connector/oauth_callback",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/create-workspace",
+   "kinds": [
+    "match"
+   ],
+   "files": [
+    {
+     "file": "187470.e79a9ba263.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/diff",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/dots",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/elicitation",
+   "kinds": [
+    "match"
+   ],
+   "files": [
+    {
+     "file": "187470.e79a9ba263.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/explore",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/extension/panel/new",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/first-run",
+   "kinds": [
+    "link",
+    "route"
+   ],
+   "files": [
+    {
+     "file": "167327.119cc84f8a.js",
+     "count": 1
+    },
+    {
+     "file": "665820.44e5b3bb9a.js",
+     "count": 1
+    },
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 3
+  },
+  {
+   "route": "/g/g-TYEliDU6A-actionsgpt",
+   "kinds": [
+    "link"
+   ],
+   "files": [
+    {
+     "file": "948809.ee56493d93.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/gpts",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/gpts/editor/:gizmoId?",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/images",
+   "kinds": [
+    "link"
+   ],
+   "files": [
+    {
+     "file": "338757.6c84a17bdc.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/inbox",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/internal/demo-tools",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/ledger/plaid/web/oauth_redirect",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/level-up",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/library",
+   "kinds": [
+    "link"
+   ],
+   "files": [
+    {
+     "file": "416871.d9f8100857.js",
+     "count": 1
+    },
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 2
+  },
+  {
+   "route": "/library?tab=all",
+   "kinds": [
+    "navigate"
+   ],
+   "files": [
+    {
+     "file": "916431.4080bc2487.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/library/*",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/library/file/:libraryFileId",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/library/share/*",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/local/:conversationId",
+   "kinds": [
+    "match"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 2
+    },
+    {
+     "file": "338318.3711fdee9d.js",
+     "count": 1
+    },
+    {
+     "file": "835890.0c3032a59d.js",
+     "count": 1
+    }
+   ],
+   "hits": 4
+  },
+  {
+   "route": "/login",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/maps/:entityId?",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/meetings",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "448563.36528c8104.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/o",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/o/*",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/onboarding/owner",
+   "kinds": [
+    "match"
+   ],
+   "files": [
+    {
+     "file": "187470.e79a9ba263.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/payments/*",
+   "kinds": [
+    "match"
+   ],
+   "files": [
+    {
+     "file": "187470.e79a9ba263.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/payments/success-team",
+   "kinds": [
+    "match"
+   ],
+   "files": [
+    {
+     "file": "187470.e79a9ba263.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/plan-summary",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/plugins",
+   "kinds": [
+    "link",
+    "route"
+   ],
+   "files": [
+    {
+     "file": "470649.2c2a168b25.js",
+     "count": 1
+    },
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 2
+  },
+  {
+   "route": "/plugins-redirect",
+   "kinds": [
+    "match"
+   ],
+   "files": [
+    {
+     "file": "187470.e79a9ba263.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/plugins?directoryTab=personal",
+   "kinds": [
+    "link"
+   ],
+   "files": [
+    {
+     "file": "794867.fb49f42e24.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/plugins?search=Calendar",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "492586.d3d5787a29.js",
+     "count": 1
+    },
+    {
+     "file": "892323.7bd384ed1c.js",
+     "count": 1
+    }
+   ],
+   "hits": 2
+  },
+  {
+   "route": "/plugins?search=Gmail",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "492586.d3d5787a29.js",
+     "count": 1
+    },
+    {
+     "file": "892323.7bd384ed1c.js",
+     "count": 1
+    }
+   ],
+   "hits": 2
+  },
+  {
+   "route": "/plugins?search=Google%20Drive",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "492586.d3d5787a29.js",
+     "count": 1
+    },
+    {
+     "file": "892323.7bd384ed1c.js",
+     "count": 1
+    }
+   ],
+   "hits": 2
+  },
+  {
+   "route": "/plugins/:pluginId/app/:toolName",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/pricing-plan",
+   "kinds": [
+    "link"
+   ],
+   "files": [
+    {
+     "file": "162421.3912ed600c.js",
+     "count": 2
+    }
+   ],
+   "hits": 2
+  },
+  {
+   "route": "/pricing/credits",
+   "kinds": [
+    "match"
+   ],
+   "files": [
+    {
+     "file": "187470.e79a9ba263.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/products/:entityShareId",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/profile",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/projects",
+   "kinds": [
+    "match",
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 2
+    }
+   ],
+   "hits": 2
+  },
+  {
+   "route": "/pull-requests",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/purchase/*",
+   "kinds": [
+    "match"
+   ],
+   "files": [
+    {
+     "file": "187470.e79a9ba263.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/redeem",
+   "kinds": [
+    "match"
+   ],
+   "files": [
+    {
+     "file": "187470.e79a9ba263.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/refer/:linkId",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/remote-connections",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/remote/:taskId",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/rosalind/application",
+   "kinds": [
+    "match",
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    },
+    {
+     "file": "989459.d205305b28.js",
+     "count": 1
+    }
+   ],
+   "hits": 2
+  },
+  {
+   "route": "/rosalind/application/status",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/rosalind/lab/application",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/scheduled",
+   "kinds": [
+    "link",
+    "route"
+   ],
+   "files": [
+    {
+     "file": "6069.5d8cd09965.js",
+     "count": 3
+    },
+    {
+     "file": "448563.36528c8104.js",
+     "count": 1
+    }
+   ],
+   "hits": 4
+  },
+  {
+   "route": "/scheduled/:automationId",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/scheduled/automation/:automationId",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/security/*",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/security/findings",
+   "kinds": [
+    "match"
+   ],
+   "files": [
+    {
+     "file": "393093.5e5681875c.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/security/findings/:findingId",
+   "kinds": [
+    "match"
+   ],
+   "files": [
+    {
+     "file": "393093.5e5681875c.js",
+     "count": 2
+    }
+   ],
+   "hits": 2
+  },
+  {
+   "route": "/security/new",
+   "kinds": [
+    "match"
+   ],
+   "files": [
+    {
+     "file": "393093.5e5681875c.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/security/repositories",
+   "kinds": [
+    "match"
+   ],
+   "files": [
+    {
+     "file": "393093.5e5681875c.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/security/repositories/:targetId",
+   "kinds": [
+    "match"
+   ],
+   "files": [
+    {
+     "file": "393093.5e5681875c.js",
+     "count": 2
+    }
+   ],
+   "hits": 2
+  },
+  {
+   "route": "/security/scans/:scanId",
+   "kinds": [
+    "match"
+   ],
+   "files": [
+    {
+     "file": "393093.5e5681875c.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/security/scans/:scanId/findings/:occurrenceId",
+   "kinds": [
+    "match"
+   ],
+   "files": [
+    {
+     "file": "393093.5e5681875c.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/select-workspace",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/settings",
+   "kinds": [
+    "link",
+    "route"
+   ],
+   "files": [
+    {
+     "file": "961101.d68d0658d6.js",
+     "count": 2
+    },
+    {
+     "file": "448563.36528c8104.js",
+     "count": 1
+    },
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 4
+  },
+  {
+   "route": "/settings/:section",
+   "kinds": [
+    "match"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/settings/:section/*",
+   "kinds": [
+    "match"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 2
+    },
+    {
+     "file": "187470.e79a9ba263.js",
+     "count": 1
+    },
+    {
+     "file": "610328.76ea21ce4f.js",
+     "count": 1
+    }
+   ],
+   "hits": 4
+  },
+  {
+   "route": "/settings/*",
+   "kinds": [
+    "match"
+   ],
+   "files": [
+    {
+     "file": "120709.be805ff237.js",
+     "count": 1
+    },
+    {
+     "file": "127688.6a87a35e0b.js",
+     "count": 1
+    },
+    {
+     "file": "129289.638aa069a3.js",
+     "count": 1
+    },
+    {
+     "file": "135964.09ad9d7bf3.js",
+     "count": 1
+    },
+    {
+     "file": "144104.f05df29f22.js",
+     "count": 1
+    },
+    {
+     "file": "154206.c1a6c74907.js",
+     "count": 1
+    }
+   ],
+   "hits": 24
+  },
+  {
+   "route": "/settings/account",
+   "kinds": [
+    "link"
+   ],
+   "files": [
+    {
+     "file": "119390.dbe78dab1d.js",
+     "count": 1
+    },
+    {
+     "file": "73237.e0bf59c655.js",
+     "count": 1
+    },
+    {
+     "file": "744039.03fd356c16.js",
+     "count": 1
+    },
+    {
+     "file": "862354.66c11db6b7.js",
+     "count": 1
+    }
+   ],
+   "hits": 4
+  },
+  {
+   "route": "/settings/agreements",
+   "kinds": [
+    "link"
+   ],
+   "files": [
+    {
+     "file": "984770.6417ef4a71.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/settings/archived-chats",
+   "kinds": [
+    "link"
+   ],
+   "files": [
+    {
+     "file": "28554.68ddb5dc9a.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/settings/billing",
+   "kinds": [
+    "link"
+   ],
+   "files": [
+    {
+     "file": "580414.97782cc155.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/settings/billing?expense_invoice=latest",
+   "kinds": [
+    "navigate"
+   ],
+   "files": [
+    {
+     "file": "486447.9d7c928b34.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/settings/browser-use",
+   "kinds": [
+    "link"
+   ],
+   "files": [
+    {
+     "file": "681719.502b43e71a.js",
+     "count": 5
+    },
+    {
+     "file": "714544.0346e04c7e.js",
+     "count": 1
+    }
+   ],
+   "hits": 6
+  },
+  {
+   "route": "/settings/code-review?tab=app",
+   "kinds": [
+    "link"
+   ],
+   "files": [
+    {
+     "file": "681719.502b43e71a.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/settings/codex-cloud",
+   "kinds": [
+    "link",
+    "navigate"
+   ],
+   "files": [
+    {
+     "file": "230194.1250ca463c.js",
+     "count": 1
+    },
+    {
+     "file": "486447.9d7c928b34.js",
+     "count": 1
+    },
+    {
+     "file": "901175.59af7a2200.js",
+     "count": 1
+    },
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 4
+  },
+  {
+   "route": "/settings/codex-micro",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "448563.36528c8104.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/settings/computer-use",
+   "kinds": [
+    "link",
+    "route"
+   ],
+   "files": [
+    {
+     "file": "555256.30f110fb99.js",
+     "count": 3
+    },
+    {
+     "file": "492586.d3d5787a29.js",
+     "count": 2
+    },
+    {
+     "file": "892323.7bd384ed1c.js",
+     "count": 2
+    },
+    {
+     "file": "854919.e062fe1798.js",
+     "count": 1
+    },
+    {
+     "file": "893409.83c0cc434c.js",
+     "count": 1
+    },
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 10
+  },
+  {
+   "route": "/settings/connections",
+   "kinds": [
+    "link"
+   ],
+   "files": [
+    {
+     "file": "49517.c8210babc2.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/settings/connections/wsl",
+   "kinds": [
+    "link"
+   ],
+   "files": [
+    {
+     "file": "526419.962d13c712.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/settings/keyboard-shortcuts",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "448563.36528c8104.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/settings/local-environments",
+   "kinds": [
+    "link"
+   ],
+   "files": [
+    {
+     "file": "754281.d4807a5f33.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/settings/mcp-settings",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "448563.36528c8104.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/settings/passwords",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "927475.d2ae7d1c69.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/settings/personalization",
+   "kinds": [
+    "navigate",
+    "route"
+   ],
+   "files": [
+    {
+     "file": "448563.36528c8104.js",
+     "count": 1
+    },
+    {
+     "file": "493889.14062af376.js",
+     "count": 1
+    },
+    {
+     "file": "698876.7805513f84.js",
+     "count": 1
+    },
+    {
+     "file": "839088.d47b26c10e.js",
+     "count": 1
+    }
+   ],
+   "hits": 4
+  },
+  {
+   "route": "/settings/personalization?about_you=summary#chatgpt-memory",
+   "kinds": [
+    "link"
+   ],
+   "files": [
+    {
+     "file": "669180.f13df5ab5e.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/settings/personalization?instructions=nickname",
+   "kinds": [
+    "link"
+   ],
+   "files": [
+    {
+     "file": "167327.119cc84f8a.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/settings/plugins-settings",
+   "kinds": [
+    "link"
+   ],
+   "files": [
+    {
+     "file": "397116.298575ce20.js",
+     "count": 2
+    },
+    {
+     "file": "261647.21fd45ea8a.js",
+     "count": 1
+    },
+    {
+     "file": "346703.452ce20c8c.js",
+     "count": 1
+    },
+    {
+     "file": "380495.db2ed30d75.js",
+     "count": 1
+    },
+    {
+     "file": "627603.343456029b.js",
+     "count": 1
+    }
+   ],
+   "hits": 6
+  },
+  {
+   "route": "/settings/plugins-settings/*",
+   "kinds": [
+    "match"
+   ],
+   "files": [
+    {
+     "file": "257497.50e4f71fe6.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/settings/plugins-settings/hosts/:hostId/plugins/:pluginId",
+   "kinds": [
+    "match"
+   ],
+   "files": [
+    {
+     "file": "120709.be805ff237.js",
+     "count": 1
+    },
+    {
+     "file": "127688.6a87a35e0b.js",
+     "count": 1
+    },
+    {
+     "file": "129289.638aa069a3.js",
+     "count": 1
+    },
+    {
+     "file": "135964.09ad9d7bf3.js",
+     "count": 1
+    },
+    {
+     "file": "144104.f05df29f22.js",
+     "count": 1
+    },
+    {
+     "file": "154206.c1a6c74907.js",
+     "count": 1
+    }
+   ],
+   "hits": 24
+  },
+  {
+   "route": "/settings/profile",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/settings/security",
+   "kinds": [
+    "link"
+   ],
+   "files": [
+    {
+     "file": "688976.74467af3b6.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/settings/security?view=account-pin",
+   "kinds": [
+    "navigate"
+   ],
+   "files": [
+    {
+     "file": "599671.2baae601aa.js",
+     "count": 2
+    }
+   ],
+   "hits": 2
+  },
+  {
+   "route": "/settings/teams",
+   "kinds": [
+    "match"
+   ],
+   "files": [
+    {
+     "file": "610328.76ea21ce4f.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/settings/teams/:teamId",
+   "kinds": [
+    "match"
+   ],
+   "files": [
+    {
+     "file": "610328.76ea21ce4f.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/settings/teams/:teamId/join",
+   "kinds": [
+    "match"
+   ],
+   "files": [
+    {
+     "file": "744837.5111a2e357.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/settings/usage",
+   "kinds": [
+    "link",
+    "route"
+   ],
+   "files": [
+    {
+     "file": "460412.aabd5183fa.js",
+     "count": 1
+    },
+    {
+     "file": "567689.6e923c9519.js",
+     "count": 1
+    },
+    {
+     "file": "815163.ffda117328.js",
+     "count": 1
+    }
+   ],
+   "hits": 3
+  },
+  {
+   "route": "/shopping",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/sites",
+   "kinds": [
+    "link",
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 2
+    },
+    {
+     "file": "111855.a7074087de.js",
+     "count": 1
+    },
+    {
+     "file": "209638.9f2deadd26.js",
+     "count": 1
+    },
+    {
+     "file": "486491.f10f926d8b.js",
+     "count": 1
+    },
+    {
+     "file": "55485.734f18bb51.js",
+     "count": 1
+    },
+    {
+     "file": "636626.7ad50fe6cf.js",
+     "count": 1
+    }
+   ],
+   "hits": 10
+  },
+  {
+   "route": "/sites/:projectId",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/skills",
+   "kinds": [
+    "link",
+    "match",
+    "route"
+   ],
+   "files": [
+    {
+     "file": "492586.d3d5787a29.js",
+     "count": 2
+    },
+    {
+     "file": "892323.7bd384ed1c.js",
+     "count": 2
+    },
+    {
+     "file": "350905.5ac65c82ff.js",
+     "count": 1
+    },
+    {
+     "file": "436644.6e3dde1a41.js",
+     "count": 1
+    },
+    {
+     "file": "448563.36528c8104.js",
+     "count": 1
+    },
+    {
+     "file": "596509.7befcc60d2.js",
+     "count": 1
+    }
+   ],
+   "hits": 11
+  },
+  {
+   "route": "/skills/*",
+   "kinds": [
+    "match"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/space",
+   "kinds": [
+    "link",
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 3
+    },
+    {
+     "file": "166748.f91ac40396.js",
+     "count": 2
+    },
+    {
+     "file": "578379.908e7205f1.js",
+     "count": 2
+    },
+    {
+     "file": "10219.ee1edea44e.js",
+     "count": 1
+    },
+    {
+     "file": "448563.36528c8104.js",
+     "count": 1
+    },
+    {
+     "file": "814291.6d0e9a8a52.js",
+     "count": 1
+    }
+   ],
+   "hits": 11
+  },
+  {
+   "route": "/space?tab=suggested",
+   "kinds": [
+    "link"
+   ],
+   "files": [
+    {
+     "file": "232015.caa1cbb985.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/space/:pageId",
+   "kinds": [
+    "match",
+    "route"
+   ],
+   "files": [
+    {
+     "file": "141673.f854c2c7ec.js",
+     "count": 1
+    },
+    {
+     "file": "586395.e14c1ea485.js",
+     "count": 1
+    },
+    {
+     "file": "765065.b2b2f5ddfb.js",
+     "count": 1
+    },
+    {
+     "file": "835512.21ca45089f.js",
+     "count": 1
+    },
+    {
+     "file": "885939.403044d363.js",
+     "count": 1
+    },
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 6
+  },
+  {
+   "route": "/space/:pageId/:instanceId",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/space/browser/:url/:instanceId?",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/space/d/:directoryId",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "897228.23e5da3446.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/space/file/:libraryFileId/:instanceId?",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/space/files",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "897228.23e5da3446.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/space/files/d/:directoryId",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "897228.23e5da3446.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/space/local-file/:path/:instanceId?",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/space/sites/*",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/spaces",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "897228.23e5da3446.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/spaces/:spaceId",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/spaces/new",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/spotlight",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/students/claim",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/students/verify",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/trusted-contact/decline",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/trusted-contact/nominee",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/trusted-contact/remove",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/u/:username",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/verify_age",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/verify_guardian",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/voice",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "187470.e79a9ba263.js",
+     "count": 1
+    },
+    {
+     "file": "195729.0232e2d33a.js",
+     "count": 1
+    },
+    {
+     "file": "237243.c982ada05b.js",
+     "count": 1
+    },
+    {
+     "file": "479674.b30d666ef0.js",
+     "count": 1
+    },
+    {
+     "file": "589508.654a5aff94.js",
+     "count": 1
+    }
+   ],
+   "hits": 5
+  },
+  {
+   "route": "/w/:slug/:username",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/welcome",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  },
+  {
+   "route": "/work",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "187470.e79a9ba263.js",
+     "count": 1
+    },
+    {
+     "file": "195729.0232e2d33a.js",
+     "count": 1
+    },
+    {
+     "file": "237243.c982ada05b.js",
+     "count": 1
+    },
+    {
+     "file": "479674.b30d666ef0.js",
+     "count": 1
+    },
+    {
+     "file": "589508.654a5aff94.js",
+     "count": 1
+    },
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 6
+  },
+  {
+   "route": "/workspace/deactivated",
+   "kinds": [
+    "route"
+   ],
+   "files": [
+    {
+     "file": "925098.35be929f0b.js",
+     "count": 1
+    }
+   ],
+   "hits": 1
+  }
+ ],
+ "diff_26_1117": {
+  "added": [
+   "/backend-api/aip/ledger/tax_documents/",
+   "/backend-api/learning/courses",
+   "/backend-api/music/play",
+   "/classes/:courseId/offerings/:offeringId/tools/new",
+   "/classes/tools/new",
+   "/classes/tutors/:tutorId/author",
+   "/library?tab=all",
+   "/plugins?directoryTab=personal",
+   "/scheduled/:automationId",
+   "/scheduled/automation/:automationId",
+   "/settings/passwords"
+  ],
+  "removed": [
+   "/mission-control",
+   "/settings/cloud-environments",
+   "/settings/cloud-environments?tab=preferences",
+   "/settings/connections/ssh"
+  ]
+ }
+}

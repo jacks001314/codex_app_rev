@@ -1,0 +1,600 @@
+{
+ "module": "main-process",
+ "generated_at": "2026-12-14T03:26:41.037Z",
+ "archives": [
+  "app.asar"
+ ],
+ "app_version": "26.1209.21633",
+ "files": [
+  {
+   "archive_path": ".vite/build/app-data.js",
+   "archive": "app.asar",
+   "file": "build/app-data.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 383,
+   "formatted_bytes": 562,
+   "formatter": "prettier",
+   "sha256_raw": "596cfecea82f4d7aa0941661c90d4899727cfd0a15d9c79972454ea60209c910"
+  },
+  {
+   "archive_path": ".vite/build/app-server-host-240-73f0777b74d0a899.js",
+   "archive": "app.asar",
+   "file": "build/app-server-host-240-73f0777b74d0a899.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 844328,
+   "formatted_bytes": 1356686,
+   "formatter": "light",
+   "sha256_raw": "fcf1c164e1a7239cb4136a66e649e833735069bcffa4786c32ab01eac1e40d20"
+  },
+  {
+   "archive_path": ".vite/build/app-server-host-266-2e2ed7bb4176db77.js",
+   "archive": "app.asar",
+   "file": "build/app-server-host-266-2e2ed7bb4176db77.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 2086,
+   "formatted_bytes": 3750,
+   "formatter": "prettier",
+   "sha256_raw": "ce325b2c31e4e3c923fbcbc79e1b1ea52c08998e2ce35049183d5992fc06ee26"
+  },
+  {
+   "archive_path": ".vite/build/app-server-host-66-f74b8c04078ee895.js",
+   "archive": "app.asar",
+   "file": "build/app-server-host-66-f74b8c04078ee895.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 390235,
+   "formatted_bytes": 664219,
+   "formatter": "prettier",
+   "sha256_raw": "cba9fc3faeb6bdf7bd1f43594d088b65acb97c1a3980be36d6f28b7c8aaef6e0"
+  },
+  {
+   "archive_path": ".vite/build/app-server-host-72-fd08825e3609d49a.js",
+   "archive": "app.asar",
+   "file": "build/app-server-host-72-fd08825e3609d49a.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 336746,
+   "formatted_bytes": 567845,
+   "formatter": "prettier",
+   "sha256_raw": "671a0092c5f5884fe7560256f174533d887e34193ab70284475fd73f762dc45c"
+  },
+  {
+   "archive_path": ".vite/build/app-server-host-845-63376e157b2ac75c.js",
+   "archive": "app.asar",
+   "file": "build/app-server-host-845-63376e157b2ac75c.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 116261,
+   "formatted_bytes": 213032,
+   "formatter": "prettier",
+   "sha256_raw": "e74b67a63548952f1ad9d0b3639ad455ba32a1bb084a5747931ac045fd2a63ae"
+  },
+  {
+   "archive_path": ".vite/build/app-server-host.js",
+   "archive": "app.asar",
+   "file": "build/app-server-host.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 2069873,
+   "formatted_bytes": 3048284,
+   "formatter": "light",
+   "sha256_raw": "4cb4e144ad1e5030846fba5eaa3794fb96c73b3ec5127ca92ac2867aa1e9725a"
+  },
+  {
+   "archive_path": ".vite/build/application-websocket-preload.js",
+   "archive": "app.asar",
+   "file": "build/application-websocket-preload.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 55827,
+   "formatted_bytes": 88821,
+   "formatter": "prettier",
+   "sha256_raw": "6c693aa4f1e4ec07bbd32f278fa156f8851d8cf44b605713feeaa1d7e3d348d1"
+  },
+  {
+   "archive_path": ".vite/build/browser-page-preload.js",
+   "archive": "app.asar",
+   "file": "build/browser-page-preload.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 615955,
+   "formatted_bytes": 1217496,
+   "formatter": "prettier",
+   "sha256_raw": "4b228870fa6637593eac56add80779b594eb5b7ccd8e4b2b417229d33be1efde"
+  },
+  {
+   "archive_path": ".vite/build/chat-search-worker.js",
+   "archive": "app.asar",
+   "file": "build/chat-search-worker.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 841933,
+   "formatted_bytes": 1097321,
+   "formatter": "light",
+   "sha256_raw": "4129cf85fec77c81d7c7c9ded878470941ab3cb5a4dc7adb023bc692f5017bd1"
+  },
+  {
+   "archive_path": ".vite/build/document-search-worker.js",
+   "archive": "app.asar",
+   "file": "build/document-search-worker.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 65202,
+   "formatted_bytes": 120318,
+   "formatter": "prettier",
+   "sha256_raw": "ab7aa86f240ebc84555546fadf09ba51ffe2e8359e7dd1e5ced4c7d0c18e8467"
+  },
+  {
+   "archive_path": ".vite/build/early-bootstrap-113-f067b20f81b32a29.js",
+   "archive": "app.asar",
+   "file": "build/early-bootstrap-113-f067b20f81b32a29.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 1128,
+   "formatted_bytes": 1901,
+   "formatter": "prettier",
+   "sha256_raw": "788a5c3e4ab4c0ef7bcb59173f53125c600c8933ef133204e2ed88a77be58d1b"
+  },
+  {
+   "archive_path": ".vite/build/early-bootstrap-176-cea0068a0e903974.js",
+   "archive": "app.asar",
+   "file": "build/early-bootstrap-176-cea0068a0e903974.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 1898,
+   "formatted_bytes": 3543,
+   "formatter": "prettier",
+   "sha256_raw": "899a064e39fb61a05e2ac2e7653af3b4e0d6155ccdb4d03cfbd689b8282a2beb"
+  },
+  {
+   "archive_path": ".vite/build/early-bootstrap-181-9208feceb6407769.js",
+   "archive": "app.asar",
+   "file": "build/early-bootstrap-181-9208feceb6407769.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 166281,
+   "formatted_bytes": 172142,
+   "formatter": "prettier",
+   "sha256_raw": "4799e416facec729549a1154df8af23f108359a491e073effe3aa4d3a11efef3"
+  },
+  {
+   "archive_path": ".vite/build/early-bootstrap-198-2f63c172deb5a993.js",
+   "archive": "app.asar",
+   "file": "build/early-bootstrap-198-2f63c172deb5a993.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 54392,
+   "formatted_bytes": 68936,
+   "formatter": "prettier",
+   "sha256_raw": "d2c1d3c70f03f1483905c4773132f0feb53e4c09b329474ac619b7f9172870e6"
+  },
+  {
+   "archive_path": ".vite/build/early-bootstrap-207-650163685606ae20.js",
+   "archive": "app.asar",
+   "file": "build/early-bootstrap-207-650163685606ae20.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 851,
+   "formatted_bytes": 1440,
+   "formatter": "prettier",
+   "sha256_raw": "fde9a650520963798c36290922cb951483ee0a11feea2ec906528126d7530354"
+  },
+  {
+   "archive_path": ".vite/build/early-bootstrap-274-049461a0a8703f0e.js",
+   "archive": "app.asar",
+   "file": "build/early-bootstrap-274-049461a0a8703f0e.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 381071,
+   "formatted_bytes": 653249,
+   "formatter": "prettier",
+   "sha256_raw": "076b24cc7ea74461c1eb348139e4cb65d420c3db49758a56fb8d768eeec183a6"
+  },
+  {
+   "archive_path": ".vite/build/early-bootstrap-300-ac58cdcfa1583077.js",
+   "archive": "app.asar",
+   "file": "build/early-bootstrap-300-ac58cdcfa1583077.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 2086,
+   "formatted_bytes": 4080,
+   "formatter": "prettier",
+   "sha256_raw": "6d17d24df700ec26d440df1614b75d3db955b860de0fe0bd2a8727888bb59624"
+  },
+  {
+   "archive_path": ".vite/build/early-bootstrap-337-586c97155defdf81.js",
+   "archive": "app.asar",
+   "file": "build/early-bootstrap-337-586c97155defdf81.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 9721,
+   "formatted_bytes": 17633,
+   "formatter": "prettier",
+   "sha256_raw": "a89bca3343386ab0d41e6fae0418f95e596ea219d36d038ca65810b1df325a38"
+  },
+  {
+   "archive_path": ".vite/build/early-bootstrap-351-f28bc5f1d9269ca3.js",
+   "archive": "app.asar",
+   "file": "build/early-bootstrap-351-f28bc5f1d9269ca3.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 1008,
+   "formatted_bytes": 1711,
+   "formatter": "prettier",
+   "sha256_raw": "82f070161f2815bb70deffef40b904ae3035ad3dfe8e8f98b2ce370d45ca8938"
+  },
+  {
+   "archive_path": ".vite/build/early-bootstrap-428-b4c47d7017cd4af0.js",
+   "archive": "app.asar",
+   "file": "build/early-bootstrap-428-b4c47d7017cd4af0.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 28689,
+   "formatted_bytes": 32524,
+   "formatter": "prettier",
+   "sha256_raw": "2e9c904075bd4ce6a6ebd0bb88ed78876389d64093ea9762df0fcae633d42084"
+  },
+  {
+   "archive_path": ".vite/build/early-bootstrap-545-aeb8a3a8c9c99b4b.js",
+   "archive": "app.asar",
+   "file": "build/early-bootstrap-545-aeb8a3a8c9c99b4b.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 3627,
+   "formatted_bytes": 5675,
+   "formatter": "prettier",
+   "sha256_raw": "79c1ccd5e33be52a7ae5771c86a873bb5c20d849442118c7c26e8dc49d9cad87"
+  },
+  {
+   "archive_path": ".vite/build/early-bootstrap-573-739e31d3ac000c03.js",
+   "archive": "app.asar",
+   "file": "build/early-bootstrap-573-739e31d3ac000c03.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 2783,
+   "formatted_bytes": 5206,
+   "formatter": "prettier",
+   "sha256_raw": "84b025e41ca1659f28a351394678e1d1cc2347fd1310d13308fbf48910d26220"
+  },
+  {
+   "archive_path": ".vite/build/early-bootstrap-586-be6490975fa9f9d8.js",
+   "archive": "app.asar",
+   "file": "build/early-bootstrap-586-be6490975fa9f9d8.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 2908,
+   "formatted_bytes": 5396,
+   "formatter": "prettier",
+   "sha256_raw": "08e0e256ed63e919a25e3cf61937041fa581b0851a755ca9a5689bfb33e14fc7"
+  },
+  {
+   "archive_path": ".vite/build/early-bootstrap-623-30bddf1caa236a2e.js",
+   "archive": "app.asar",
+   "file": "build/early-bootstrap-623-30bddf1caa236a2e.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 713,
+   "formatted_bytes": 1049,
+   "formatter": "prettier",
+   "sha256_raw": "6c9eab5e54f3741a9a93d799eac66cf46aeb71866ccda6e69fdec3ab750f7412"
+  },
+  {
+   "archive_path": ".vite/build/early-bootstrap-650-d0a74cc192e53f3e.js",
+   "archive": "app.asar",
+   "file": "build/early-bootstrap-650-d0a74cc192e53f3e.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 7294,
+   "formatted_bytes": 11154,
+   "formatter": "prettier",
+   "sha256_raw": "ba1965833bd00dca005481d91e7f96c01653f405bdb5e84af17cbb95171e8cb3"
+  },
+  {
+   "archive_path": ".vite/build/early-bootstrap-683-e76fefa0ad8a300e.js",
+   "archive": "app.asar",
+   "file": "build/early-bootstrap-683-e76fefa0ad8a300e.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 30000,
+   "formatted_bytes": 47444,
+   "formatter": "prettier",
+   "sha256_raw": "f25b15c2faed0b421638f3fae3a919af3d60e4b75a8624e451f8fb11d17745ac"
+  },
+  {
+   "archive_path": ".vite/build/early-bootstrap-687-a78bb11d9e37aa42.js",
+   "archive": "app.asar",
+   "file": "build/early-bootstrap-687-a78bb11d9e37aa42.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 301085,
+   "formatted_bytes": 511749,
+   "formatter": "prettier",
+   "sha256_raw": "faf13fd66d7b69a1b765422b27c3ba624416de6a4871ed082827db8cf2a574c8"
+  },
+  {
+   "archive_path": ".vite/build/early-bootstrap-694-69d8eace30d87705.js",
+   "archive": "app.asar",
+   "file": "build/early-bootstrap-694-69d8eace30d87705.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 148,
+   "formatted_bytes": 204,
+   "formatter": "prettier",
+   "sha256_raw": "fab23d8fe1f8b838b259e9c6eaf91412bd6bc7a4927954de60f54704ec8240f5"
+  },
+  {
+   "archive_path": ".vite/build/early-bootstrap-708-44fae070f70d971e.js",
+   "archive": "app.asar",
+   "file": "build/early-bootstrap-708-44fae070f70d971e.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 308483,
+   "formatted_bytes": 525159,
+   "formatter": "prettier",
+   "sha256_raw": "a290d15c07cdb6a27e588ff578f9bc8b2f4f7592f4843b681abdb3746c3a2c72"
+  },
+  {
+   "archive_path": ".vite/build/early-bootstrap-709-e1788bc87c9579d5.js",
+   "archive": "app.asar",
+   "file": "build/early-bootstrap-709-e1788bc87c9579d5.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 13809,
+   "formatted_bytes": 24040,
+   "formatter": "prettier",
+   "sha256_raw": "b18c6a1a8a7f31709519315c4905831888b8bc4dc3b2bed7903c4c4091348c82"
+  },
+  {
+   "archive_path": ".vite/build/early-bootstrap-718-ab42e7e2b81e1b3b.js",
+   "archive": "app.asar",
+   "file": "build/early-bootstrap-718-ab42e7e2b81e1b3b.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 55230,
+   "formatted_bytes": 91867,
+   "formatter": "prettier",
+   "sha256_raw": "77e41b59b111b4befc2f42ab161d8718da55bf9a4c639f92b25456d3bd06974a"
+  },
+  {
+   "archive_path": ".vite/build/early-bootstrap-719-53eb3f84c2a5ec2a.js",
+   "archive": "app.asar",
+   "file": "build/early-bootstrap-719-53eb3f84c2a5ec2a.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 19095,
+   "formatted_bytes": 31911,
+   "formatter": "prettier",
+   "sha256_raw": "941e67b59c0dd1103ce226992b12b4c538ca70f39ee38fc9ccaa323b2d6e420e"
+  },
+  {
+   "archive_path": ".vite/build/early-bootstrap-791-188be04bb1e128b7.js",
+   "archive": "app.asar",
+   "file": "build/early-bootstrap-791-188be04bb1e128b7.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 592,
+   "formatted_bytes": 943,
+   "formatter": "prettier",
+   "sha256_raw": "d287e79d24693b0056d04b57e5831ade8c2e0839048b04453cf0019515fb05af"
+  },
+  {
+   "archive_path": ".vite/build/early-bootstrap-800-c7f0aeeda6dd4654.js",
+   "archive": "app.asar",
+   "file": "build/early-bootstrap-800-c7f0aeeda6dd4654.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 188,
+   "formatted_bytes": 276,
+   "formatter": "prettier",
+   "sha256_raw": "3965504fa35c500b048e38877593fc9a5e87525f534d20c7b3f0ec6846230401"
+  },
+  {
+   "archive_path": ".vite/build/early-bootstrap-842-a4db5e1554a1854c.js",
+   "archive": "app.asar",
+   "file": "build/early-bootstrap-842-a4db5e1554a1854c.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 448171,
+   "formatted_bytes": 531772,
+   "formatter": "prettier",
+   "sha256_raw": "33173274143da2714494d93e0fb133fb8157e50417856af16eeb55a53b7e5443"
+  },
+  {
+   "archive_path": ".vite/build/early-bootstrap-868-cd0ff5e4458dd792.js",
+   "archive": "app.asar",
+   "file": "build/early-bootstrap-868-cd0ff5e4458dd792.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 1612806,
+   "formatted_bytes": 2195271,
+   "formatter": "light",
+   "sha256_raw": "5889ed6d96b457f5e59857106be6160d34069f3bfd7597d4b6eb5428db915d93"
+  },
+  {
+   "archive_path": ".vite/build/early-bootstrap-887-f7ed78e57a5e2e4f.js",
+   "archive": "app.asar",
+   "file": "build/early-bootstrap-887-f7ed78e57a5e2e4f.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 724,
+   "formatted_bytes": 1181,
+   "formatter": "prettier",
+   "sha256_raw": "be2970891e186b4e77e0528475070f920fb6ea950875d0799c062d6f3b5f6e06"
+  },
+  {
+   "archive_path": ".vite/build/early-bootstrap-904-7cf0df7d2b242d62.js",
+   "archive": "app.asar",
+   "file": "build/early-bootstrap-904-7cf0df7d2b242d62.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 1567,
+   "formatted_bytes": 2926,
+   "formatter": "prettier",
+   "sha256_raw": "2e5e79d050f1861dff8484d9aaf4057a8da43b3d165b9eda004fefdc9580cfae"
+  },
+  {
+   "archive_path": ".vite/build/early-bootstrap-916-e757f8dcf84b8754.js",
+   "archive": "app.asar",
+   "file": "build/early-bootstrap-916-e757f8dcf84b8754.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 4834297,
+   "formatted_bytes": 5948591,
+   "formatter": "light",
+   "sha256_raw": "7e2bbbd9fe6b70fdf018a4e35416c57b48a118c32810066786612ba1ab526ea4"
+  },
+  {
+   "archive_path": ".vite/build/early-bootstrap-927-85ca3403a4c34024.js",
+   "archive": "app.asar",
+   "file": "build/early-bootstrap-927-85ca3403a4c34024.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 3758,
+   "formatted_bytes": 6789,
+   "formatter": "prettier",
+   "sha256_raw": "be5a56cf69afb90e57291203e5b1d6573cf3aa0aa965f47ad5282825c99eadf0"
+  },
+  {
+   "archive_path": ".vite/build/early-bootstrap-95-03e0174ffd76b1bb.js",
+   "archive": "app.asar",
+   "file": "build/early-bootstrap-95-03e0174ffd76b1bb.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 650,
+   "formatted_bytes": 1040,
+   "formatter": "prettier",
+   "sha256_raw": "89578b0c6487202f78f4408c59bd734d50c8bdced33c23ac0a13cba482297510"
+  },
+  {
+   "archive_path": ".vite/build/early-bootstrap-966-9f5e6a85574ee1fa.js",
+   "archive": "app.asar",
+   "file": "build/early-bootstrap-966-9f5e6a85574ee1fa.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 29342,
+   "formatted_bytes": 49453,
+   "formatter": "prettier",
+   "sha256_raw": "5484426a601ee23149a3a7eb22e9609ef9c7942a169efbeaf28b82890f5cec40"
+  },
+  {
+   "archive_path": ".vite/build/early-bootstrap-977-bb30f543f81a4813.js",
+   "archive": "app.asar",
+   "file": "build/early-bootstrap-977-bb30f543f81a4813.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 29462,
+   "formatted_bytes": 30241,
+   "formatter": "prettier",
+   "sha256_raw": "53885b791bd07bfc764324e48a7718193bfa4469c37cbd841f0eeeee1ec13847"
+  },
+  {
+   "archive_path": ".vite/build/early-bootstrap.js",
+   "archive": "app.asar",
+   "file": "build/early-bootstrap.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 611113,
+   "formatted_bytes": 977643,
+   "formatter": "prettier",
+   "sha256_raw": "db88fac3881ea433a5855c5549b955e627fbceb083079291da21962b5ec465c9"
+  },
+  {
+   "archive_path": ".vite/build/experian-verification-preload.js",
+   "archive": "app.asar",
+   "file": "build/experian-verification-preload.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 701,
+   "formatted_bytes": 978,
+   "formatter": "prettier",
+   "sha256_raw": "ead037f6f49a3141182b393b6f0d3d1427b8fca41435c3124a8446989ae56887"
+  },
+  {
+   "archive_path": ".vite/build/mcp-annotation-runtime.js",
+   "archive": "app.asar",
+   "file": "build/mcp-annotation-runtime.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 529976,
+   "formatted_bytes": 1031446,
+   "formatter": "prettier",
+   "sha256_raw": "a86c8803c0d52ab77d8fc01d5dae5905c4bca6ecfced07e88d4c73b4ad806584"
+  },
+  {
+   "archive_path": ".vite/build/preload.js",
+   "archive": "app.asar",
+   "file": "build/preload.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 61931,
+   "formatted_bytes": 96405,
+   "formatter": "prettier",
+   "sha256_raw": "5a6ed4ed60d5522f62dab558f25e64c898d9a7f0c999e23d0d0c8727335bc0ff"
+  },
+  {
+   "archive_path": ".vite/build/process-telemetry-worker.js",
+   "archive": "app.asar",
+   "file": "build/process-telemetry-worker.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 61818,
+   "formatted_bytes": 106192,
+   "formatter": "prettier",
+   "sha256_raw": "00b319b5353944d6cb3e49a7096231d87b0a7dea496cf2e4aeda194f395ae2c6"
+  },
+  {
+   "archive_path": ".vite/build/runtime-probe-worker.js",
+   "archive": "app.asar",
+   "file": "build/runtime-probe-worker.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 297113,
+   "formatted_bytes": 516218,
+   "formatter": "prettier",
+   "sha256_raw": "0b2eec60b3b8fea2a7b225f0ee49be57b37f0ee401ea2f7e28378627aff2fdab"
+  },
+  {
+   "archive_path": ".vite/build/sandbox-preload.js",
+   "archive": "app.asar",
+   "file": "build/sandbox-preload.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 118439,
+   "formatted_bytes": 191718,
+   "formatter": "prettier",
+   "sha256_raw": "ef5f0213afbd6d6930549b56c3541b84911b286ab9e78e60e0a28ab75a1dd5bd"
+  },
+  {
+   "archive_path": ".vite/build/sqlite-writer.js",
+   "archive": "app.asar",
+   "file": "build/sqlite-writer.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 716260,
+   "formatted_bytes": 1180785,
+   "formatter": "prettier",
+   "sha256_raw": "b19bad537ea7dbb061d1d037998c4303f6ca90a48fcb3a79bb71dac03812ee0e"
+  },
+  {
+   "archive_path": ".vite/build/thread-catalog-entry-worker.js",
+   "archive": "app.asar",
+   "file": "build/thread-catalog-entry-worker.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 391068,
+   "formatted_bytes": 657811,
+   "formatter": "prettier",
+   "sha256_raw": "353aa880b6428abab0ad8bebc879c6cc0c87687e415374cbd89e60b8db51491a"
+  },
+  {
+   "archive_path": ".vite/build/visualize-cache-worker.js",
+   "archive": "app.asar",
+   "file": "build/visualize-cache-worker.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 80615,
+   "formatted_bytes": 131212,
+   "formatter": "prettier",
+   "sha256_raw": "9e1995c03ba235f6286e2323086d15250ee7677f9168632b8db372013e55159f"
+  },
+  {
+   "archive_path": ".vite/build/windows-appshot-worker.js",
+   "archive": "app.asar",
+   "file": "build/windows-appshot-worker.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 54479,
+   "formatted_bytes": 86427,
+   "formatter": "prettier",
+   "sha256_raw": "9bb5b34be4670a1821da20fca828ddf0b3e19290ad27f26c62f07f159bbdac3c"
+  },
+  {
+   "archive_path": ".vite/build/worker-492-d9c5f2fcbd9f90cb.js",
+   "archive": "app.asar",
+   "file": "build/worker-492-d9c5f2fcbd9f90cb.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 55219,
+   "formatted_bytes": 91856,
+   "formatter": "prettier",
+   "sha256_raw": "850dad1cb9579dd4440a612da8fb0fafaa6063cf0cb8bb9d3a347ba8ac3bbefd"
+  },
+  {
+   "archive_path": ".vite/build/worker-797-81f8dce01c24dcf7.js",
+   "archive": "app.asar",
+   "file": "build/worker-797-81f8dce01c24dcf7.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 111638,
+   "formatted_bytes": 170029,
+   "formatter": "prettier",
+   "sha256_raw": "e527ba65581524488e718ccfd35fb2f481dfcc4d6a0ae53d22122156df6af48d"
+  },
+  {
+   "archive_path": ".vite/build/worker-862-2552257e795ccd53.js",
+   "archive": "app.asar",
+   "file": "build/worker-862-2552257e795ccd53.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 35617,
+   "formatted_bytes": 66887,
+   "formatter": "prettier",
+   "sha256_raw": "3838195756e5ba4c64d2f4c3f76d4e82d14613a03d78e92f97a4ace196f1c05a"
+  },
+  {
+   "archive_path": ".vite/build/worker.js",
+   "archive": "app.asar",
+   "file": "build/worker.js",
+   "selected_by": "path:.vite/build/",
+   "raw_bytes": 1234168,
+   "formatted_bytes": 1416974,
+   "formatter": "light",
+   "sha256_raw": "420696869f9749cb9b9cf60e8e36827c5bc543e977a8c257eaf26506ee31ba12"
+  }
+ ]
+}

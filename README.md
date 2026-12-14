@@ -2,7 +2,11 @@
 
 对本机安装的 **Codex desktop app（Windows MSIX 发行版）** 的静态逆向分析。
 
-- **最新全量基线：`26.1117.4957.0`（应用版本 `26.1117.41037`，build `29803`），2026-11-24 采集**，
+- **最新全量基线：`26.1209.2433.0`（应用版本 `26.1209.21633`，build `38623`），2026-12-14 采集**，
+  **asar 拆成 `app.asar`（27.4 MB，主进程）+ `webview.asar`（436.6 MB，渲染层）**，
+  覆盖双档案全量清单、22 个模块、344 个代表文件、**63,095 条 i18n 文案**；见
+  [changelog-26.1209.md](changelog-26.1209.md)、`code/app-261209/`、`inventories/inventory-261209.json`
+- **上一全量基线：`26.1117.4957.0`（应用版本 `26.1117.41037`，build `29803`），2026-11-24 采集**，
   覆盖 `.vite/build` 与 `webview/assets` 全量清单、20 个模块、272 个代表文件、
   **59,872 条 i18n 文案**；仍是 **Rspack**，语言包改为 gzip、asar 降到 443.8 MB。见
   [changelog-26.1117.md](changelog-26.1117.md)、`code/app-261117/`、`inventories/inventory-261117.json`
@@ -28,13 +32,13 @@
 - **Computer Use：`26.928.3736.0`（应用版本 `26.928.31416`，build `12553`），2026-10-01 采集**，见 [computer-use.md](computer-use.md)、[changelog-26.928.md](changelog-26.928.md)、`code/computer-use-26928/`
 - **外部浏览器扩展链路：`26.1007.2314.0`，2026-10-11 采集**，见 [browser-extension.md](browser-extension.md)（只覆盖 Chrome / Edge 扩展链路，未做全量抽取）
 
-也就是说本目录里有**九个不同版本**的快照，按主题分开：最新全量是 26.1117，
+也就是说本目录里有**十个不同版本**的快照，按主题分开：最新全量是 26.1209，
 上一全量是 26.1106、26.1103、26.1016 与 26.1013，面板与协议基线是 26.903，插件管理是 26.908，
 Computer Use 是 26.928，外部浏览器扩展链路是 26.1007。
 引用 chunk / 产物前先确认它属于哪一版。
 
 分析对象是安装包中的 `app.asar`（26.903 为 309.5 MB，26.1013 为 582.1 MB，
-26.1016 为 625.9 MB，26.1103 为 761.0 MB，26.1106 为 772.8 MB，**26.1117 为 443.8 MB**）、`AppxManifest.xml` 与安装目录结构；
+26.1016 为 625.9 MB，26.1103 为 761.0 MB，26.1106 为 772.8 MB，26.1117 为 443.8 MB，**26.1209 拆成 app.asar 27.4 MB + webview.asar 436.6 MB**）、`AppxManifest.xml` 与安装目录结构；
 仓库侧对照仍未针对最新版重新核验。
 **未修改 `C:\Program Files\WindowsApps` 下任何文件，未读取凭据、token、设置内容、
 SQLite 数据库或用户对话内容。**
@@ -42,7 +46,7 @@ SQLite 数据库或用户对话内容。**
 ## 本次范围
 
 > 下表是 **26.903 基线**的五块界面与支撑模块（历史对照）。最新模块、
-> chunk 数与代码路径见下面的“26.1117 最新结论”与 `code/app-261117/README.md`。
+> chunk 数与代码路径见下面的“26.1209 最新结论”与 `code/app-261209/README.md`。
 
 按用户要求重点覆盖五块界面，外加支撑它们的外壳与协议：
 
@@ -57,7 +61,44 @@ SQLite 数据库或用户对话内容。**
 | （支撑）主进程与 IPC                | [architecture.md](architecture.md)、[ipc-protocol.md](ipc-protocol.md)         | `code/main-process/` (84 chunks)        |
 | **Computer Use**（26.928 追加范围） | [computer-use.md](computer-use.md)、[changelog-26.928.md](changelog-26.928.md) | `code/computer-use-26928/` (116 chunks) |
 
-## 26.1117 最新结论
+## 26.1209 最新结论
+
+这一版把渲染层拆成独立档案，同时把 **Dashboard（数据看板）** 与 **Dot / Orbit** 两条产品线铺开：
+
+- **asar 一分为二**：`app.asar` 27,378,501 B（主进程）+ `webview.asar` 436,625,240 B（渲染层），
+  合计 464.0 MB，比 26.1117 的 443.8 MB **+4.6%**。所有读取脚本必须同时打开两个档案
+  （`code/tools/reader-261209.mjs`），否则会把 93.8% 的“瘦身”误读成真实缩减。
+- **新二进制**：`app\resources\codex-code-mode-host.exe`（67,983,152 B，26.1117 无此文件）；
+  Chromium **159.0.8154.59**；`codex.exe` 407.4 → 389.1 MB。
+- **资源**：新增 42 个 `.dict` 拼写词典（6.2 MiB）、13 个 `.glb` 3D 图标（`business-upgrade/v1/`，
+  含 `security/dot_alfred.glb`）、2 份 PDF 附录；785 个 learning-block JSON 改 gzip；
+  async CSS 600 → 694 个（14.7 → 18.4 MiB）。
+- **i18n 59,872 → 63,095**（+4,742 / −1,519 / 170 改写），分组 8,462 → 8,865；
+  描述只剩 3,783 条，但**集中在新功能**上（`codex.dashboard` 150 条里 134 条带描述）。
+- **Dashboard**：把插件连接器当数据仓库客户端——Trino / Spark / Rockset / BigQuery /
+  Databricks / Snowflake / Statsig StatQL 的查询白名单、Sources/Queries/Tables/Functions
+  检查器、血缘、发布快照、按查看者权限刷新与工作区策略拦截。
+- **Dot / Orbit 扩张**：`workspaceAgents.convertToDot`（206 条）把工作区 Agent 转成 Dot、
+  团队 Dot 目录、Dot 活动流、Dot 岛自动化（Slack 监控）、共享 Dot 连接/资料/设备，
+  命令 `toggleOmniDot`（`CmdOrCtrl+Alt+.`）与 `openOrbit.dot`（`CmdOrCtrl+.`）；
+  Orbit 侧补齐 Meetings / Email / Messaging / Activity。
+- **广告与商家**：Business Profile 广告账户提权与 Campaign 联动、商家认领（DNS TXT 或
+  根目录验证文件）、跨工作区迁移；`bazaar.*` 是广告个性化同意弹窗。
+- **教学与自动化**：Classroom Tutor/Studio/Home（`/classes/tools/new`、
+  `/classes/tutors/:tutorId/author` 等新路由）、定时任务日历目录（`/scheduled*`）。
+- **设置**：slug 53 → 52（+`accessibility`，−`cloud-settings`/`cloud-environments`）；
+  `app` 组 9→10、`integrations` 13→14、`coding` 11→8；capability 40 不变。
+- **协议/命令**：命令 159 → 171（`focusTab1`–`focusTab9`、`toggleOmniDot`、`toggleChatFocus`…）；
+  IPC 30 → **18**（跨双档案全量重扫确认，不是拆包漏采）；app-server 191 → 194
+  （`thread/search/stream`、`thread/search/stream/cancel`、`thread/sample/textDelta`、
+  `fs/createUniqueDirectory`）；路由 177 → 184。
+- **移除**：Cloud Environments 全套（slug/导航组/58 条文案/4 条路由）、
+  `/settings/connections/ssh`、`/mission-control`、`inbox.automations`、`settings.userRules`。
+
+代码：[code/app-261209/README.md](code/app-261209/README.md)（344 个代表文件 / 22 个模块 /
+raw 66.9 MiB）。逐条证据见 [changelog-26.1209.md](changelog-26.1209.md)。
+
+## 26.1117 上一全量基线
 
 这一版同时是**打包瘦身**与**产品面扩张**：
 
@@ -253,6 +294,14 @@ raw 49.6 MB；`image-editing/` 为新模块）。
 **Computer Use（26.928 专项）**：这条能力在 26.903 只是雏形（`resources/cua_node/` 仅 `{bin, manifest.json}`），26.928 已经是一个 **239.7 MB 的独立运行时**：自带 Node `24.21.0-cua.1`、`node_repl.exe`、`@oai/{cua,sky,cua-repl,browser-desktop}`、Playwright 与 sharp，配合 asar 外的随包 marketplace（`computer-use` / `unified-computer-use` / `chrome` / `browser` 四个插件）。模型侧只看到两个 MCP server：`computer-use`（10 个原生应用工具）与隐藏的 `cua_repl`（一个 `js` 工具）；**启用哪些面由主进程在运行时改写插件 `.mcp.json` 决定**，不在磁盘上有静态答案。安全上区分「硬拒绝」（Windows 终端/密码管理器/Windows 键等 13 条）与「允许但需确认」（浏览器面 17 类风险分四档摩擦），授权模型是「一次性首用披露 + 逐应用授权」。详见 [computer-use.md](computer-use.md) 与 [changelog-26.928.md](changelog-26.928.md)。
 
 ## 文档索引
+
+### 26.1209 新功能面
+
+- [changelog-26.1209.md](changelog-26.1209.md)：26.1117 → 26.1209 的身份、**双 asar 拆分**、
+  i18n +4,742/−1,519、Dashboard、Dot/Orbit、Business 广告账户与商家认领、Classroom、
+  定时任务目录、设置与协议表增删、本轮四处采集缺陷修正。
+- 代码：[code/app-261209/README.md](code/app-261209/README.md)（344 个代表文件 / 22 个模块）。
+- 清单：[inventories/inventory-261209.json](inventories/inventory-261209.json)。
 
 ### 26.1106 新功能面
 
@@ -477,6 +526,10 @@ raw 49.6 MB；`image-editing/` 为新模块）。
 ## 复现
 
 见 [code/README.md](code/README.md#重新生成) 与 [code/tools/README.md](code/tools/README.md)。
+**26.1209 的链路**是双档案版本：`reader-261209.mjs` 同时打开 `app.asar` 与 `webview.asar`，
+脚本版本化为 `*-261209.mjs`；抽取计划在 `plan-261209.mjs` 之后还要跑
+`add-settings` / `add-entry` / `dedupe-plan` 三步，命令见
+[code/app-261209/README.md](code/app-261209/README.md#5-重新生成)。
 **26.1106 的链路**与 26.1103 相同，脚本已版本化为 `*-261106.mjs`
 （`chunkmap` → `scan-messages` → `cluster` → `plan` → `extract-plan`，
 注册表另有 `settings-map` / `commands` / `ipc-channels` / `routes`；命令见

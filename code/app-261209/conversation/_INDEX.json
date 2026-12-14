@@ -1,0 +1,344 @@
+{
+ "module": "conversation",
+ "generated_at": "2026-12-14T03:07:41.035Z",
+ "archives": [
+  "app.asar",
+  "webview.asar"
+ ],
+ "app_version": "26.1209.21633",
+ "files": [
+  {
+   "archive_path": "webview/assets/async/164460.fe78c871a9.js",
+   "archive": "webview.asar",
+   "file": "164460.fe78c871a9.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 321134,
+   "formatted_bytes": 438217,
+   "formatter": "prettier",
+   "sha256_raw": "15de0a04ad6b9d8d8f637774a8cc535f8d8211aafe016a3483aac16a384d3e4f",
+   "message_count": 1046,
+   "namespace_score": 1034,
+   "namespaces": [
+    "localConversation.mcpToolActivity:721",
+    "localConversation.codexTool:101",
+    "localConversation.mcpToolApproval:101",
+    "localConversation.pageToolActivity:84"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/210371.f34bef2780.js",
+   "archive": "webview.asar",
+   "file": "210371.f34bef2780.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 602120,
+   "formatted_bytes": 1113036,
+   "formatter": "prettier",
+   "sha256_raw": "f4cf29c12647ce97e95828c20b9a45fef906c99a98737ba701efb2e5a5baf0be",
+   "message_count": 445,
+   "namespace_score": 163,
+   "namespaces": [
+    "localConversation.multiAgentAction:52",
+    "codex.unifiedDiff:30",
+    "codex.userMessage:24",
+    "localConversation.agentActivity:23"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/440149.cfb6a5b83c.js",
+   "archive": "webview.asar",
+   "file": "440149.cfb6a5b83c.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 179348,
+   "formatted_bytes": 329006,
+   "formatter": "prettier",
+   "sha256_raw": "5eeb5670e60e86561afe3f879606d4a86cf2fdfc1cd256489d333f105156216c",
+   "message_count": 132,
+   "namespace_score": 112,
+   "namespaces": [
+    "review.fileLanguage:63",
+    "review.fileSource:45",
+    "fileEditor.mode:6",
+    "codex.goToLine:5"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/829535.4cf0bb0897.js",
+   "archive": "webview.asar",
+   "file": "829535.4cf0bb0897.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 532192,
+   "formatted_bytes": 994527,
+   "formatter": "prettier",
+   "sha256_raw": "cfa6405b6499404cdb0ec07b5773252f68b9d6dfc293dff742d0391646bbd9ea",
+   "message_count": 388,
+   "namespace_score": 105,
+   "namespaces": [
+    "composer.submit:28",
+    "pullRequestsPage.detail:25",
+    "pullRequestSidePanel.approvals:25",
+    "pullRequestDetail.comment:23"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/98869.be91c9c34c.js",
+   "archive": "webview.asar",
+   "file": "98869.be91c9c34c.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 122874,
+   "formatted_bytes": 219690,
+   "formatter": "prettier",
+   "sha256_raw": "703879c278696dad12de3b253c33d44d955e49de303a9d0ba336caefaa4f8391",
+   "message_count": 115,
+   "namespace_score": 100,
+   "namespaces": [
+    "chatgptConversations.shareDialog:74",
+    "chatgptConversations.mobileImageShare:12",
+    "chatgpt.userMessage:7",
+    "shareDialog.thread:7"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/676334.7f36d31d8e.js",
+   "archive": "webview.asar",
+   "file": "676334.7f36d31d8e.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 638254,
+   "formatted_bytes": 1189582,
+   "formatter": "prettier",
+   "sha256_raw": "e3f113c2ff9debbdc2c8cd65e44fb7f9627e0a290f88f0a4fb83c3a60c016315",
+   "message_count": 205,
+   "namespace_score": 99,
+   "namespaces": [
+    "chatgptConversations.composer:66",
+    "chatgptConversations.lockdown:15",
+    "chatgptConversations.fileUploadLimitBanner:13",
+    "chatgpt.audioAttachment:6"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/312708.4ec1071a1a.js",
+   "archive": "webview.asar",
+   "file": "312708.4ec1071a1a.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 65647,
+   "formatted_bytes": 118530,
+   "formatter": "prettier",
+   "sha256_raw": "e92685cc38e3c701b3b68ba85c8949fa648c0e0a291a6c1734b49f76b92e84d2",
+   "message_count": 89,
+   "namespace_score": 89,
+   "namespaces": [
+    "chatgptConversations.gpts:89"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/171503.52f6ef236a.js",
+   "archive": "webview.asar",
+   "file": "171503.52f6ef236a.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 235133,
+   "formatted_bytes": 438019,
+   "formatter": "prettier",
+   "sha256_raw": "6e72ccc931d982ea813a8da6b81fada2fd3382e5f64c7caf252f2bccc49f5c09",
+   "message_count": 153,
+   "namespace_score": 85,
+   "namespaces": [
+    "codex.review:75",
+    "composer.footer:22",
+    "codeReview.menu:10",
+    "codex.diffView:8"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/583168.087d71dcb8.js",
+   "archive": "webview.asar",
+   "file": "583168.087d71dcb8.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 76817,
+   "formatted_bytes": 156947,
+   "formatter": "prettier",
+   "sha256_raw": "36f06d70cda25c298b7de39fa53fba3760e913d4e336d95815d76f1f7f63e881",
+   "message_count": 84,
+   "namespace_score": 83,
+   "namespaces": [
+    "codex.cme:83",
+    "skills.pageSearchInput:1"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/254969.bb3419286a.js",
+   "archive": "webview.asar",
+   "file": "254969.bb3419286a.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 74087,
+   "formatted_bytes": 143734,
+   "formatter": "prettier",
+   "sha256_raw": "0348547204959bda8ba939e3358c8119f3eb809ce3a13dc3607661eaa1b72fb1",
+   "message_count": 86,
+   "namespace_score": 70,
+   "namespaces": [
+    "chatgptConversations.sidebar:49",
+    "chatgptConversations.projectSettings:18",
+    "chatgptProjectHome.sources:7",
+    "chatgptConversations.fileDropTarget:3"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/716164.69ffb7fd1f.js",
+   "archive": "webview.asar",
+   "file": "716164.69ffb7fd1f.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 52841,
+   "formatted_bytes": 100667,
+   "formatter": "prettier",
+   "sha256_raw": "93cf9c8eaa3a20ea9d711a0b2010dabc69971eb230009e70b243d39d8ac61637",
+   "message_count": 68,
+   "namespace_score": 68,
+   "namespaces": [
+    "chatgptConversations.gpts:68"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/426743.870e50847d.js",
+   "archive": "webview.asar",
+   "file": "426743.870e50847d.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 98078,
+   "formatted_bytes": 183457,
+   "formatter": "prettier",
+   "sha256_raw": "10fa19ee48898187a66c5338b30c3e615b8b441f2643fcd0fc0cd0c3640a88c6",
+   "message_count": 88,
+   "namespace_score": 66,
+   "namespaces": [
+    "codex.joinApproval:66",
+    "workspaceOwnerHome.join:21",
+    "skills.pageSearchInput:1"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/386502.463c4ece70.js",
+   "archive": "webview.asar",
+   "file": "386502.463c4ece70.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 99912,
+   "formatted_bytes": 182666,
+   "formatter": "prettier",
+   "sha256_raw": "a8a9039bf6e1f204e3f97061ca0af92f756d7e5ec4c8618e8e4c13228be1ed76",
+   "message_count": 100,
+   "namespace_score": 64,
+   "namespaces": [
+    "chatgptConversations.referenceImages:47",
+    "codex.threadFindBar:17",
+    "composer.mode:10",
+    "chatgpt.threadFindBar:6"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/973184.19b1c7e2e0.js",
+   "archive": "webview.asar",
+   "file": "973184.19b1c7e2e0.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 200385,
+   "formatted_bytes": 370504,
+   "formatter": "prettier",
+   "sha256_raw": "eaed31bd69b27837528531a3a1501ed6fc78b9d89eaa4d6400d8004d5be26b26",
+   "message_count": 151,
+   "namespace_score": 60,
+   "namespaces": [
+    "chatgptConversations.referenceImages:47",
+    "personalFinance.dashboard:18",
+    "codex.mcpTool:13",
+    "composer.mode:10"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/567031.49ecf116ad.js",
+   "archive": "webview.asar",
+   "file": "567031.49ecf116ad.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 167913,
+   "formatted_bytes": 312806,
+   "formatter": "prettier",
+   "sha256_raw": "f798bbe82db372349e766e800ea9ffdf68c7d45185a8ca8e7713fb3d88b1b06e",
+   "message_count": 95,
+   "namespace_score": 56,
+   "namespaces": [
+    "chatgptConversations.referenceImages:47",
+    "composer.mode:10",
+    "shareDialog.teamMembers:7",
+    "codex.conversation:4"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/654138.0aa1c5d5b8.js",
+   "archive": "webview.asar",
+   "file": "654138.0aa1c5d5b8.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 116281,
+   "formatted_bytes": 226755,
+   "formatter": "prettier",
+   "sha256_raw": "f9c1c09d43eb9a31bbc287ce35e3965b367d0824056ffdb472c769cd77f55f19",
+   "message_count": 100,
+   "namespace_score": 54,
+   "namespaces": [
+    "codex.localConversation:35",
+    "restricted.aeon:14",
+    "pullRequestsPage.detail:11",
+    "restricted.aeonMessaging:8"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/181871.b7e0125a1d.js",
+   "archive": "webview.asar",
+   "file": "181871.b7e0125a1d.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 77637,
+   "formatted_bytes": 143688,
+   "formatter": "prettier",
+   "sha256_raw": "ca321cd808239a284cbcdfae6feb759fc41ec6f483e0a98e04842e9d5ff7a850",
+   "message_count": 77,
+   "namespace_score": 53,
+   "namespaces": [
+    "chatgptConversations.summaryPanel:33",
+    "codex.localConversation:16",
+    "inbox.automations:12",
+    "chatgptConversations.cloudBrowser:4"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/707363.7d7b3482de.js",
+   "archive": "webview.asar",
+   "file": "707363.7d7b3482de.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 97214,
+   "formatted_bytes": 171064,
+   "formatter": "prettier",
+   "sha256_raw": "5bb7a9e643b0af778594f55ce22f755d923b66f04043cbd2acf0d2732085f94d",
+   "message_count": 74,
+   "namespace_score": 53,
+   "namespaces": [
+    "chatgptConversations.referenceImages:47",
+    "composer.mode:10",
+    "chatgptConversations.composer:6",
+    "quickChat.dock:3"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/483412.4177caf311.js",
+   "archive": "webview.asar",
+   "file": "483412.4177caf311.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 64286,
+   "formatted_bytes": 117085,
+   "formatter": "prettier",
+   "sha256_raw": "d799182ab64d12fb1242f98a678a56878e2c1b33d391afc59a5dd27f978181bb",
+   "message_count": 56,
+   "namespace_score": 52,
+   "namespaces": [
+    "codeReview.mergeReason:19",
+    "pullRequestDetail.merge:12",
+    "pullRequestDetail.actions:11",
+    "codeReview.gitlab:6"
+   ]
+  }
+ ]
+}

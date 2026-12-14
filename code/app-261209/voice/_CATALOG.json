@@ -1,0 +1,1821 @@
+{
+ "module": "voice",
+ "generated_at": "2026-12-14T03:12:50.610Z",
+ "files_scanned": 5,
+ "message_count": 87,
+ "messages": [
+  {
+   "id": "codex.visualization.loading",
+   "text": "Loading visualization",
+   "description": null,
+   "files": [
+    "434397.5b47e65af2.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.realtime.cancel.label",
+   "text": "Cancel",
+   "description": null,
+   "files": [
+    "434397.5b47e65af2.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composer.realtime.createThreadError",
+   "text": "Unable to start voice chat",
+   "description": null,
+   "files": [
+    "679632.353bce5cbb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "dil.modelWrittenV2.responseFailure",
+   "text": "This response couldn\\u2019t load",
+   "description": null,
+   "files": [
+    "434397.5b47e65af2.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.launch.back",
+   "text": "Back",
+   "description": null,
+   "files": [
+    "434397.5b47e65af2.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.launch.failedDescription",
+   "text": "Try again, or go back",
+   "description": null,
+   "files": [
+    "434397.5b47e65af2.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.launch.failedTitle",
+   "text": "Voice chat couldn\\u2019t start",
+   "description": null,
+   "files": [
+    "434397.5b47e65af2.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.launch.feedback",
+   "text": "Send feedback",
+   "description": null,
+   "files": [
+    "434397.5b47e65af2.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.launch.microphonePermissionDeniedDescription",
+   "text": "Allow microphone access in system settings to start a voice chat",
+   "description": null,
+   "files": [
+    "434397.5b47e65af2.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.launch.microphonePermissionDeniedTitle",
+   "text": "Microphone permission denied",
+   "description": null,
+   "files": [
+    "434397.5b47e65af2.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.launch.openMicrophoneSettings",
+   "text": "Open system settings",
+   "description": null,
+   "files": [
+    "434397.5b47e65af2.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.launch.retry",
+   "text": "Try again",
+   "description": null,
+   "files": [
+    "434397.5b47e65af2.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.launch.starting",
+   "text": "Starting voice chat",
+   "description": null,
+   "files": [
+    "434397.5b47e65af2.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.launch.waitingForMicrophone",
+   "text": "Waiting for microphone\\u2026",
+   "description": null,
+   "files": [
+    "434397.5b47e65af2.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.nux.desktop.description",
+   "text": "Use your files, apps, and connected tools\\u2014from Slack and GitHub to Notion and beyond",
+   "description": null,
+   "files": [
+    "679632.353bce5cbb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.nux.desktop.description.chatgpt",
+   "text": "Bring together your files, apps, and connected tools\\u2014from Slack and Notion to the documents you use every day",
+   "description": null,
+   "files": [
+    "679632.353bce5cbb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.nux.desktop.title",
+   "text": "Work across your desktop",
+   "description": null,
+   "files": [
+    "679632.353bce5cbb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.nux.learn.description",
+   "text": "Talk through a PR, ask questions about a codebase, or learn a new topic through natural back-and-forth",
+   "description": null,
+   "files": [
+    "679632.353bce5cbb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.nux.learn.description.chatgpt",
+   "text": "Brainstorm ideas, prepare for a big meeting, or learn something new through natural back-and-forth",
+   "description": null,
+   "files": [
+    "679632.353bce5cbb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.nux.learn.title",
+   "text": "Explore, plan, and learn",
+   "description": null,
+   "files": [
+    "679632.353bce5cbb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.nux.projects.description",
+   "text": "Start new tasks, coordinate work in progress, and pick up where you left off\\u2014without micromanaging",
+   "description": null,
+   "files": [
+    "679632.353bce5cbb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.nux.projects.description.chatgpt",
+   "text": "Turn ideas into action, keep work moving, and pick up where you left off\\u2014without micromanaging",
+   "description": null,
+   "files": [
+    "679632.353bce5cbb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.nux.projects.title",
+   "text": "Work across projects",
+   "description": null,
+   "files": [
+    "679632.353bce5cbb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.nux.title",
+   "text": "Meet ChatGPT Voice",
+   "description": null,
+   "files": [
+    "679632.353bce5cbb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.onboarding.appshots.description",
+   "text": "Appshots let ChatGPT use the active window\\u2019s image and text when you ask about what\\u2019s on screen",
+   "description": null,
+   "files": [
+    "679632.353bce5cbb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.onboarding.appshots.error",
+   "text": "Appshots couldn\\u2019t be updated",
+   "description": null,
+   "files": [
+    "679632.353bce5cbb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.onboarding.appshots.saving",
+   "text": "Saving Appshots preference",
+   "description": null,
+   "files": [
+    "679632.353bce5cbb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.onboarding.appshots.title",
+   "text": "Bring your screen into the conversation",
+   "description": null,
+   "files": [
+    "679632.353bce5cbb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.onboarding.appshots.toggleAriaLabel",
+   "text": "Use Appshots",
+   "description": null,
+   "files": [
+    "679632.353bce5cbb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.onboarding.appshots.toggleDescription",
+   "text": "You can turn this off anytime in Settings",
+   "description": null,
+   "files": [
+    "679632.353bce5cbb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.onboarding.appshots.toggleLabel",
+   "text": "Use Appshots",
+   "description": null,
+   "files": [
+    "679632.353bce5cbb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.onboarding.appshots.unavailable",
+   "text": "Appshots aren\\u2019t available on this device",
+   "description": null,
+   "files": [
+    "679632.353bce5cbb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.onboarding.back",
+   "text": "Back",
+   "description": null,
+   "files": [
+    "679632.353bce5cbb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.onboarding.close",
+   "text": "Close voice chat setup",
+   "description": null,
+   "files": [
+    "679632.353bce5cbb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.onboarding.next",
+   "text": "Next",
+   "description": null,
+   "files": [
+    "679632.353bce5cbb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.onboarding.start",
+   "text": "Start voice chat",
+   "description": null,
+   "files": [
+    "679632.353bce5cbb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.onboarding.title",
+   "text": "Set up voice chat",
+   "description": null,
+   "files": [
+    "679632.353bce5cbb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.onboarding.voice.description",
+   "text": "You can change this anytime in Settings",
+   "description": null,
+   "files": [
+    "679632.353bce5cbb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "realtimeVoice.onboarding.voice.title",
+   "text": "Choose your voice",
+   "description": null,
+   "files": [
+    "679632.353bce5cbb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "settings.general.realtimeVoice.choose",
+   "text": "Choose a voice",
+   "description": null,
+   "files": [
+    "679632.353bce5cbb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "settings.general.realtimeVoice.loading",
+   "text": "Loading\\u2026",
+   "description": null,
+   "files": [
+    "679632.353bce5cbb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "settings.general.realtimeVoice.next",
+   "text": "Next voice",
+   "description": null,
+   "files": [
+    "679632.353bce5cbb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "settings.general.realtimeVoice.noVoices",
+   "text": "No compatible voices are available",
+   "description": null,
+   "files": [
+    "679632.353bce5cbb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "settings.general.realtimeVoice.optionLabel",
+   "text": "{name}: {description}",
+   "description": null,
+   "files": [
+    "679632.353bce5cbb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "settings.general.realtimeVoice.previewPause",
+   "text": "Pause {name} preview",
+   "description": null,
+   "files": [
+    "679632.353bce5cbb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "settings.general.realtimeVoice.previewPlay",
+   "text": "Play {name} preview",
+   "description": null,
+   "files": [
+    "679632.353bce5cbb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "settings.general.realtimeVoice.previewReplay",
+   "text": "Replay {name} preview",
+   "description": null,
+   "files": [
+    "679632.353bce5cbb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "settings.general.realtimeVoice.previewRetry",
+   "text": "Retry {name} preview",
+   "description": null,
+   "files": [
+    "679632.353bce5cbb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "settings.general.realtimeVoice.previewUnavailable",
+   "text": "Preview unavailable",
+   "description": null,
+   "files": [
+    "679632.353bce5cbb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "settings.general.realtimeVoice.previous",
+   "text": "Previous voice",
+   "description": null,
+   "files": [
+    "679632.353bce5cbb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "settings.general.realtimeVoice.retry",
+   "text": "Retry",
+   "description": null,
+   "files": [
+    "679632.353bce5cbb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "settings.general.realtimeVoice.saveError",
+   "text": "Unable to save voice",
+   "description": null,
+   "files": [
+    "679632.353bce5cbb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "settings.general.realtimeVoice.selectedAnnouncement",
+   "text": "Selected voice: {name}. {description}",
+   "description": null,
+   "files": [
+    "679632.353bce5cbb.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "settings.voice.dictionary.atCapacity",
+   "text": "Your dictionary is full. Your saved words are kept. Remove words to make room for new ones",
+   "description": null,
+   "files": [
+    "126704.14cbd4b5c9.js",
+    "904323.e1f1d1a994.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "settings.voice.dictionary.cancelImport",
+   "text": "Cancel",
+   "description": null,
+   "files": [
+    "126704.14cbd4b5c9.js",
+    "904323.e1f1d1a994.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "settings.voice.dictionary.capacityError",
+   "text": "Your dictionary is full. Remove a saved word before adding more. Words from this device are kept for retry",
+   "description": null,
+   "files": [
+    "126704.14cbd4b5c9.js",
+    "904323.e1f1d1a994.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "settings.voice.dictionary.confirmImport",
+   "text": "Import words",
+   "description": null,
+   "files": [
+    "126704.14cbd4b5c9.js",
+    "904323.e1f1d1a994.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "settings.voice.dictionary.duplicateError",
+   "text": "This word is already in your dictionary",
+   "description": null,
+   "files": [
+    "126704.14cbd4b5c9.js",
+    "904323.e1f1d1a994.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "settings.voice.dictionary.importDescription",
+   "text": "Import these words from this device into your current account and workspace. Saved words will be available on your other devices",
+   "description": null,
+   "files": [
+    "126704.14cbd4b5c9.js",
+    "904323.e1f1d1a994.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "settings.voice.dictionary.invalidEntryError",
+   "text": "Check the word\\u2019s length and remove any line breaks or attachments.",
+   "description": null,
+   "files": [
+    "126704.14cbd4b5c9.js",
+    "904323.e1f1d1a994.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "settings.voice.dictionary.limits",
+   "text": "Dictionary capacity: {maxWords, number}. Each word can contain up to {maxLength, plural, one {# character} other {# characters}} after text normalization. Some characters, including emoji, count as two or more",
+   "description": null,
+   "files": [
+    "126704.14cbd4b5c9.js",
+    "904323.e1f1d1a994.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "settings.voice.dictionary.loading",
+   "text": "Loading words\\u2026",
+   "description": null,
+   "files": [
+    "126704.14cbd4b5c9.js",
+    "904323.e1f1d1a994.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "settings.voice.dictionary.reviewImport",
+   "text": "Import words from this device\\u2026",
+   "description": null,
+   "files": [
+    "126704.14cbd4b5c9.js",
+    "904323.e1f1d1a994.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "settings.voice.dictionary.saveError",
+   "text": "Couldn\\u2019t save dictionary changes. Check the words and try again",
+   "description": null,
+   "files": [
+    "126704.14cbd4b5c9.js",
+    "904323.e1f1d1a994.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "settings.voice.dictionary.serverTooLong",
+   "text": "This word is too long after text normalization. Shorten it to the current limit shown above",
+   "description": null,
+   "files": [
+    "126704.14cbd4b5c9.js",
+    "904323.e1f1d1a994.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "speechSettings.content.customDictionary.addWord.heading",
+   "text": "Add word",
+   "description": null,
+   "files": [
+    "126704.14cbd4b5c9.js",
+    "904323.e1f1d1a994.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "speechSettings.content.customDictionary.button.add",
+   "text": "Add",
+   "description": null,
+   "files": [
+    "126704.14cbd4b5c9.js",
+    "904323.e1f1d1a994.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "speechSettings.content.customDictionary.button.remove.ariaLabel",
+   "text": "Remove {word}",
+   "description": null,
+   "files": [
+    "126704.14cbd4b5c9.js",
+    "904323.e1f1d1a994.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "speechSettings.content.customDictionary.button.retry",
+   "text": "Retry",
+   "description": null,
+   "files": [
+    "126704.14cbd4b5c9.js",
+    "904323.e1f1d1a994.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "speechSettings.content.customDictionary.empty",
+   "text": "No words yet",
+   "description": null,
+   "files": [
+    "126704.14cbd4b5c9.js",
+    "904323.e1f1d1a994.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "speechSettings.content.customDictionary.emptySearch",
+   "text": "No matching words",
+   "description": null,
+   "files": [
+    "126704.14cbd4b5c9.js",
+    "904323.e1f1d1a994.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "speechSettings.content.customDictionary.input.add.placeholder",
+   "text": "Word ChatGPT should recognize when spoken",
+   "description": null,
+   "files": [
+    "126704.14cbd4b5c9.js",
+    "904323.e1f1d1a994.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "speechSettings.content.customDictionary.input.search.ariaLabel",
+   "text": "Search words",
+   "description": null,
+   "files": [
+    "126704.14cbd4b5c9.js",
+    "904323.e1f1d1a994.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "speechSettings.content.customDictionary.input.search.placeholder",
+   "text": "Search",
+   "description": null,
+   "files": [
+    "126704.14cbd4b5c9.js",
+    "904323.e1f1d1a994.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "speechSettings.content.customDictionary.loadError",
+   "text": "We couldn\\u2019t load your saved words",
+   "description": null,
+   "files": [
+    "126704.14cbd4b5c9.js",
+    "904323.e1f1d1a994.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "speechSettings.content.customDictionary.page.title",
+   "text": "Voice dictionary",
+   "description": null,
+   "files": [
+    "126704.14cbd4b5c9.js",
+    "904323.e1f1d1a994.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "speechSettings.content.customDictionary.savedWords.heading",
+   "text": "Words",
+   "description": null,
+   "files": [
+    "126704.14cbd4b5c9.js",
+    "904323.e1f1d1a994.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "speechSettings.content.customDictionary.wordCount",
+   "text": "{wordCount}/{maxWords}",
+   "description": null,
+   "files": [
+    "126704.14cbd4b5c9.js",
+    "904323.e1f1d1a994.js"
+   ],
+   "file_count": 2
+  },
+  {
+   "id": "voice.feedback.detailsLabel",
+   "text": "Something else",
+   "description": null,
+   "files": [
+    "661979.7b37dc1bf6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "voice.feedback.detailsPlaceholder",
+   "text": "Something else",
+   "description": null,
+   "files": [
+    "661979.7b37dc1bf6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "voice.feedback.disclosure",
+   "text": "Submitting feedback will include this full conversation to help improve ChatGPT, even if 'Improve the model for everyone' is turned off. <link>Learn more</link>",
+   "description": null,
+   "files": [
+    "661979.7b37dc1bf6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "voice.feedback.loading",
+   "text": "Loading feedback options\\u2026",
+   "description": null,
+   "files": [
+    "661979.7b37dc1bf6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "voice.feedback.negativeTitle",
+   "text": "What went wrong?",
+   "description": null,
+   "files": [
+    "661979.7b37dc1bf6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "voice.feedback.optionsError",
+   "text": "Couldn\\u2019t load feedback options",
+   "description": null,
+   "files": [
+    "661979.7b37dc1bf6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "voice.feedback.retry",
+   "text": "Try again",
+   "description": null,
+   "files": [
+    "661979.7b37dc1bf6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "voice.feedback.submit",
+   "text": "Submit",
+   "description": null,
+   "files": [
+    "661979.7b37dc1bf6.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "voice.rateLimitModal.dismiss",
+   "text": "OK",
+   "description": null,
+   "files": [
+    "434397.5b47e65af2.js"
+   ],
+   "file_count": 1
+  }
+ ],
+ "imports": [],
+ "hot_props": [
+  {
+   "name": "children",
+   "count": 203
+  },
+  {
+   "name": "className",
+   "count": 172
+  },
+  {
+   "name": "id",
+   "count": 134
+  },
+  {
+   "name": "defaultMessage",
+   "count": 115
+  },
+  {
+   "name": "type",
+   "count": 32
+  },
+  {
+   "name": "disabled",
+   "count": 32
+  },
+  {
+   "name": "onClick",
+   "count": 26
+  },
+  {
+   "name": "size",
+   "count": 22
+  },
+  {
+   "name": "color",
+   "count": 18
+  },
+  {
+   "name": "role",
+   "count": 18
+  },
+  {
+   "name": "label",
+   "count": 15
+  },
+  {
+   "name": "name",
+   "count": 15
+  },
+  {
+   "name": "variant",
+   "count": 14
+  },
+  {
+   "name": "style",
+   "count": 13
+  },
+  {
+   "name": "onSubmit",
+   "count": 12
+  },
+  {
+   "name": "accountId",
+   "count": 11
+  },
+  {
+   "name": "userId",
+   "count": 11
+  },
+  {
+   "name": "signal",
+   "count": 11
+  },
+  {
+   "name": "ref",
+   "count": 11
+  },
+  {
+   "name": "hostId",
+   "count": 11
+  },
+  {
+   "name": "onClose",
+   "count": 10
+  },
+  {
+   "name": "loading",
+   "count": 10
+  },
+  {
+   "name": "value",
+   "count": 10
+  },
+  {
+   "name": "onChange",
+   "count": 9
+  },
+  {
+   "name": "description",
+   "count": 9
+  },
+  {
+   "name": "control",
+   "count": 8
+  },
+  {
+   "name": "presentation",
+   "count": 8
+  },
+  {
+   "name": "paletteIndex",
+   "count": 8
+  },
+  {
+   "name": "phase",
+   "count": 8
+  },
+  {
+   "name": "voiceActivity",
+   "count": 8
+  },
+  {
+   "name": "projectId",
+   "count": 8
+  },
+  {
+   "name": "queryKey",
+   "count": 7
+  },
+  {
+   "name": "null",
+   "count": 7
+  },
+  {
+   "name": "previewAudioLevel",
+   "count": 7
+  },
+  {
+   "name": "height",
+   "count": 7
+  },
+  {
+   "name": "animate",
+   "count": 7
+  },
+  {
+   "name": "before",
+   "count": 7
+  },
+  {
+   "name": "after",
+   "count": 7
+  },
+  {
+   "name": "text",
+   "count": 6
+  },
+  {
+   "name": "words",
+   "count": 6
+  },
+  {
+   "name": "isSaving",
+   "count": 6
+  },
+  {
+   "name": "isPending",
+   "count": 6
+  },
+  {
+   "name": "values",
+   "count": 6
+  },
+  {
+   "name": "checked",
+   "count": 6
+  },
+  {
+   "name": "autoFocus",
+   "count": 6
+  },
+  {
+   "name": "hover",
+   "count": 6
+  },
+  {
+   "name": "previewTimeMs",
+   "count": 6
+  },
+  {
+   "name": "sm",
+   "count": 6
+  },
+  {
+   "name": "error",
+   "count": 6
+  },
+  {
+   "name": "onBack",
+   "count": 6
+  },
+  {
+   "name": "onError",
+   "count": 5
+  },
+  {
+   "name": "data",
+   "count": 5
+  },
+  {
+   "name": "refetch",
+   "count": 5
+  },
+  {
+   "name": "placeholder",
+   "count": 5
+  },
+  {
+   "name": "open",
+   "count": 5
+  },
+  {
+   "name": "onOpenChange",
+   "count": 5
+  },
+  {
+   "name": "width",
+   "count": 5
+  },
+  {
+   "name": "opacity",
+   "count": 5
+  },
+  {
+   "name": "entryPoint",
+   "count": 5
+  },
+  {
+   "name": "primaryAction",
+   "count": 5
+  },
+  {
+   "name": "memoryPreferences",
+   "count": 5
+  },
+  {
+   "name": "locator",
+   "count": 5
+  },
+  {
+   "name": "tabIndex",
+   "count": 5
+  },
+  {
+   "name": "icon",
+   "count": 5
+  },
+  {
+   "name": "dark",
+   "count": 5
+  },
+  {
+   "name": "surface",
+   "count": 4
+  },
+  {
+   "name": "queryClient",
+   "count": 4
+  },
+  {
+   "name": "search",
+   "count": 4
+  },
+  {
+   "name": "deletingId",
+   "count": 4
+  },
+  {
+   "name": "onDelete",
+   "count": 4
+  },
+  {
+   "name": "isError",
+   "count": 4
+  },
+  {
+   "name": "maxWords",
+   "count": 4
+  },
+  {
+   "name": "contentProps",
+   "count": 4
+  },
+  {
+   "name": "additionalHeaders",
+   "count": 4
+  },
+  {
+   "name": "expectedIdentity",
+   "count": 4
+  },
+  {
+   "name": "e",
+   "count": 4
+  },
+  {
+   "name": "default",
+   "count": 4
+  },
+  {
+   "name": "P",
+   "count": 4
+  },
+  {
+   "name": "glowEnabled",
+   "count": 4
+  },
+  {
+   "name": "onDraw",
+   "count": 4
+  },
+  {
+   "name": "onRenderError",
+   "count": 4
+  },
+  {
+   "name": "onStateSample",
+   "count": 4
+  },
+  {
+   "name": "placement",
+   "count": 4
+  },
+  {
+   "name": "reduceMotion",
+   "count": 4
+  },
+  {
+   "name": "duration",
+   "count": 4
+  },
+  {
+   "name": "prompt",
+   "count": 4
+  },
+  {
+   "name": "workspaceRoots",
+   "count": 4
+  },
+  {
+   "name": "isAppshotAvailable",
+   "count": 4
+  },
+  {
+   "name": "updateError",
+   "count": 4
+  },
+  {
+   "name": "onEnabledChange",
+   "count": 4
+  },
+  {
+   "name": "onboarding",
+   "count": 4
+  },
+  {
+   "name": "isOpenRef",
+   "count": 4
+  },
+  {
+   "name": "backAction",
+   "count": 4
+  },
+  {
+   "name": "ariaLabel",
+   "count": 4
+  },
+  {
+   "name": "initialVoice",
+   "count": 4
+  },
+  {
+   "name": "voices",
+   "count": 4
+  },
+  {
+   "name": "onVoiceChange",
+   "count": 4
+  },
+  {
+   "name": "activeCollaborationMode",
+   "count": 4
+  },
+  {
+   "name": "pageCompanion",
+   "count": 4
+  },
+  {
+   "name": "serviceTier",
+   "count": 4
+  },
+  {
+   "name": "memoryPreferencesToInitialize",
+   "count": 4
+  },
+  {
+   "name": "verticalAlignment",
+   "count": 4
+  },
+  {
+   "name": "onSuccess",
+   "count": 3
+  },
+  {
+   "name": "layout",
+   "count": 3
+  },
+  {
+   "name": "errorAnalytics",
+   "count": 3
+  },
+  {
+   "name": "toastId",
+   "count": 3
+  },
+  {
+   "name": "maxLength",
+   "count": 3
+  },
+  {
+   "name": "htmlFor",
+   "count": 3
+  },
+  {
+   "name": "expectedErrorStatuses",
+   "count": 3
+  },
+  {
+   "name": "queryFn",
+   "count": 3
+  },
+  {
+   "name": "product",
+   "count": 3
+  },
+  {
+   "name": "t",
+   "count": 3
+  },
+  {
+   "name": "enabled",
+   "count": 3
+  },
+  {
+   "name": "ease",
+   "count": 3
+  },
+  {
+   "name": "initial",
+   "count": 3
+  },
+  {
+   "name": "transition",
+   "count": 3
+  },
+  {
+   "name": "restoreFocus",
+   "count": 3
+  },
+  {
+   "name": "get",
+   "count": 3
+  },
+  {
+   "name": "sourceComposerScope",
+   "count": 3
+  },
+  {
+   "name": "originPath",
+   "count": 3
+  },
+  {
+   "name": "request",
+   "count": 3
+  },
+  {
+   "name": "workHomePolicyAcceptance",
+   "count": 3
+  },
+  {
+   "name": "scope",
+   "count": 3
+  },
+  {
+   "name": "primaryDisabled",
+   "count": 3
+  },
+  {
+   "name": "previewEnabled",
+   "count": 3
+  },
+  {
+   "name": "agentMode",
+   "count": 3
+  },
+  {
+   "name": "currentLocalExecutionCwd",
+   "count": 3
+  },
+  {
+   "name": "permissionProfileId",
+   "count": 3
+  },
+  {
+   "name": "shouldSendPermissionOverrides",
+   "count": 3
+  },
+  {
+   "name": "workspaceRootsForLocalExecution",
+   "count": 3
+  },
+  {
+   "name": "realtimeVoiceDynamicTools",
+   "count": 3
+  },
+  {
+   "name": "safe",
+   "count": 3
+  },
+  {
+   "name": "sensitive",
+   "count": 3
+  },
+  {
+   "name": "conversationId",
+   "count": 3
+  },
+  {
+   "name": "featured",
+   "count": 3
+  },
+  {
+   "name": "padding",
+   "count": 3
+  },
+  {
+   "name": "gap",
+   "count": 3
+  },
+  {
+   "name": "labelSizing",
+   "count": 3
+  },
+  {
+   "name": "labelWeight",
+   "count": 3
+  },
+  {
+   "name": "$type",
+   "count": 2
+  },
+  {
+   "name": "word",
+   "count": 2
+  },
+  {
+   "name": "DictionaryDialog",
+   "count": 2
+  },
+  {
+   "name": "isFetching",
+   "count": 2
+  },
+  {
+   "name": "cancelRefetch",
+   "count": 2
+  },
+  {
+   "name": "mutationFn",
+   "count": 2
+  },
+  {
+   "name": "onSettled",
+   "count": 2
+  },
+  {
+   "name": "mutate",
+   "count": 2
+  },
+  {
+   "name": "variables",
+   "count": 2
+  },
+  {
+   "name": "title",
+   "count": 2
+  },
+  {
+   "name": "capacity",
+   "count": 2
+  },
+  {
+   "name": "onCheckedChange",
+   "count": 2
+  },
+  {
+   "name": "wordCount",
+   "count": 2
+  },
+  {
+   "name": "as",
+   "count": 2
+  },
+  {
+   "name": "staleTime",
+   "count": 2
+  },
+  {
+   "name": "retry",
+   "count": 2
+  },
+  {
+   "name": "parameters",
+   "count": 2
+  },
+  {
+   "name": "dictationSessionId",
+   "count": 2
+  },
+  {
+   "name": "productExperience",
+   "count": 2
+  },
+  {
+   "name": "S",
+   "count": 2
+  },
+  {
+   "name": "template",
+   "count": 2
+  },
+  {
+   "name": "d",
+   "count": 2
+  },
+  {
+   "name": "presentationAnchorRef",
+   "count": 2
+  },
+  {
+   "name": "subscribeToAudio",
+   "count": 2
+  },
+  {
+   "name": "displayScale",
+   "count": 2
+  },
+  {
+   "name": "filter",
+   "count": 2
+  },
+  {
+   "name": "background",
+   "count": 2
+  },
+  {
+   "name": "V",
+   "count": 2
+  },
+  {
+   "name": "accentColor",
+   "count": 2
+  },
+  {
+   "name": "fallbackColors",
+   "count": 2
+  },
+  {
+   "name": "isConnecting",
+   "count": 2
+  },
+  {
+   "name": "onHandoffComplete",
+   "count": 2
+  },
+  {
+   "name": "orb",
+   "count": 2
+  },
+  {
+   "name": "orbDiameter",
+   "count": 2
+  },
+  {
+   "name": "scale",
+   "count": 2
+  },
+  {
+   "name": "onAnimationComplete",
+   "count": 2
+  },
+  {
+   "name": "w",
+   "count": 2
+  },
+  {
+   "name": "options",
+   "count": 2
+  },
+  {
+   "name": "pending",
+   "count": 2
+  },
+  {
+   "name": "showDisclosure",
+   "count": 2
+  },
+  {
+   "name": "requireResponse",
+   "count": 2
+  },
+  {
+   "name": "detailsMaxLength",
+   "count": 2
+  },
+  {
+   "name": "onRetry",
+   "count": 2
+  },
+  {
+   "name": "fill",
+   "count": 2
+  },
+  {
+   "name": "p",
+   "count": 2
+  },
+  {
+   "name": "s",
+   "count": 2
+  },
+  {
+   "name": "projectAssignment",
+   "count": 2
+  },
+  {
+   "name": "pendingEnabled",
+   "count": 2
+  },
+  {
+   "name": "onNext",
+   "count": 2
+  },
+  {
+   "name": "src",
+   "count": 2
+  },
+  {
+   "name": "voiceCatalog",
+   "count": 2
+  },
+  {
+   "name": "preserveSelectionOnRefresh",
+   "count": 2
+  },
+  {
+   "name": "promoteSelectedGroup",
+   "count": 2
+  },
+  {
+   "name": "primaryLoading",
+   "count": 2
+  },
+  {
+   "name": "startupAnalytics",
+   "count": 2
+  },
+  {
+   "name": "existingThreadVoiceEnabled",
+   "count": 2
+  },
+  {
+   "name": "newThreadBaseInstructions",
+   "count": 2
+  },
+  {
+   "name": "newThreadDeveloperInstructions",
+   "count": 2
+  },
+  {
+   "name": "realtimeVoiceToolsDeveloperInstructions",
+   "count": 2
+  },
+  {
+   "name": "source",
+   "count": 2
+  },
+  {
+   "name": "autoFocusSelectedVoice",
+   "count": 2
+  },
+  {
+   "name": "playPreviewOnInitialRender",
+   "count": 2
+  },
+  {
+   "name": "indicator",
+   "count": 2
+  },
+  {
+   "name": "preload",
+   "count": 2
+  },
+  {
+   "name": "onEnded",
+   "count": 2
+  },
+  {
+   "name": "onPause",
+   "count": 2
+  },
+  {
+   "name": "onPlay",
+   "count": 2
+  },
+  {
+   "name": "level",
+   "count": 2
+  },
+  {
+   "name": "activity",
+   "count": 2
+  },
+  {
+   "name": "button",
+   "count": 2
+  },
+  {
+   "name": "useAppServerPermissionDefault",
+   "count": 2
+  },
+  {
+   "name": "threadSource",
+   "count": 2
+  },
+  {
+   "name": "cwd",
+   "count": 2
+  },
+  {
+   "name": "nested",
+   "count": 2
+  },
+  {
+   "name": "regular",
+   "count": 2
+  },
+  {
+   "name": "labelId",
+   "count": 2
+  },
+  {
+   "name": "descriptionId",
+   "count": 2
+  },
+  {
+   "name": "searchAnchor",
+   "count": 2
+  },
+  {
+   "name": "BE",
+   "count": 1
+  },
+  {
+   "name": "Fv",
+   "count": 1
+  },
+  {
+   "name": "p1",
+   "count": 1
+  },
+  {
+   "name": "word_count_bucket",
+   "count": 1
+  },
+  {
+   "name": "_",
+   "count": 1
+  },
+  {
+   "name": "requestBody",
+   "count": 1
+  },
+  {
+   "name": "$W",
+   "count": 1
+  },
+  {
+   "name": "max_entry_utf16_units",
+   "count": 1
+  },
+  {
+   "name": "refetchOnWindowFocus",
+   "count": 1
+  },
+  {
+   "name": "Fo",
+   "count": 1
+  },
+  {
+   "name": "optimistic",
+   "count": 1
+  },
+  {
+   "name": "Up",
+   "count": 1
+  },
+  {
+   "name": "sQ",
+   "count": 1
+  },
+  {
+   "name": "path",
+   "count": 1
+  },
+  {
+   "name": "word_id",
+   "count": 1
+  },
+  {
+   "name": "SE",
+   "count": 1
+  },
+  {
+   "name": "chat",
+   "count": 1
+  },
+  {
+   "name": "work",
+   "count": 1
+  },
+  {
+   "name": "hV",
+   "count": 1
+  },
+  {
+   "name": "attemptId",
+   "count": 1
+  },
+  {
+   "name": "isRetry",
+   "count": 1
+  },
+  {
+   "name": "recordingSource",
+   "count": 1
+  },
+  {
+   "name": "startGesture",
+   "count": 1
+  },
+  {
+   "name": "tap",
+   "count": 1
+  },
+  {
+   "name": "ih",
+   "count": 1
+  },
+  {
+   "name": "action",
+   "count": 1
+  },
+  {
+   "name": "stop",
+   "count": 1
+  },
+  {
+   "name": "send",
+   "count": 1
+  },
+  {
+   "name": "mk",
+   "count": 1
+  },
+  {
+   "name": "wb",
+   "count": 1
+  },
+  {
+   "name": "i",
+   "count": 1
+  },
+  {
+   "name": "detail",
+   "count": 1
+  },
+  {
+   "name": "code",
+   "count": 1
+  }
+ ],
+ "literal_count": 807,
+ "literals_file": ".work/261209/literals/voice.json"
+}

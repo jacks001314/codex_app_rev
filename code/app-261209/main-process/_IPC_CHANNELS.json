@@ -1,0 +1,156 @@
+{
+ "generated_at": "2026-12-14T02:50:11.645Z",
+ "app_version": "26.1209.21633",
+ "source": "main-process/build/*.js",
+ "count": 18,
+ "channels": [
+  {
+   "channel": "codex_desktop:app-server-window-port",
+   "files": [
+    "early-bootstrap-916-e757f8dcf84b8754.js",
+    "preload.js"
+   ]
+  },
+  {
+   "channel": "codex_desktop:chunked-message-ack",
+   "files": [
+    "early-bootstrap-868-cd0ff5e4458dd792.js",
+    "preload.js"
+   ]
+  },
+  {
+   "channel": "codex_desktop:connect-app-data-worker",
+   "files": [
+    "early-bootstrap-916-e757f8dcf84b8754.js",
+    "preload.js"
+   ]
+  },
+  {
+   "channel": "codex_desktop:connect-app-host",
+   "files": [
+    "early-bootstrap-868-cd0ff5e4458dd792.js",
+    "preload.js"
+   ]
+  },
+  {
+   "channel": "codex_desktop:connect-app-server-manager",
+   "files": [
+    "early-bootstrap-916-e757f8dcf84b8754.js",
+    "preload.js"
+   ]
+  },
+  {
+   "channel": "codex_desktop:connect-browser-page",
+   "files": [
+    "browser-page-preload.js",
+    "early-bootstrap-868-cd0ff5e4458dd792.js"
+   ]
+  },
+  {
+   "channel": "codex_desktop:connect-git-worker",
+   "files": [
+    "early-bootstrap.js",
+    "preload.js"
+   ]
+  },
+  {
+   "channel": "codex_desktop:get-browser-annotation-api-policy",
+   "files": [
+    "browser-page-preload.js",
+    "early-bootstrap-916-e757f8dcf84b8754.js"
+   ]
+  },
+  {
+   "channel": "codex_desktop:get-preload-bootstrap-info",
+   "files": [
+    "early-bootstrap-868-cd0ff5e4458dd792.js",
+    "preload.js"
+   ]
+  },
+  {
+   "channel": "codex_desktop:git-worker-port",
+   "files": [
+    "early-bootstrap.js",
+    "preload.js"
+   ]
+  },
+  {
+   "channel": "codex_desktop:mcp-app-sandbox-guest-message",
+   "files": [
+    "early-bootstrap-868-cd0ff5e4458dd792.js",
+    "sandbox-preload.js"
+   ]
+  },
+  {
+   "channel": "codex_desktop:mcp-app-sandbox-host-message",
+   "files": [
+    "early-bootstrap-868-cd0ff5e4458dd792.js",
+    "preload.js"
+   ]
+  },
+  {
+   "channel": "codex_desktop:message-for-view",
+   "files": [
+    "early-bootstrap-868-cd0ff5e4458dd792.js",
+    "preload.js"
+   ]
+  },
+  {
+   "channel": "codex_desktop:message-from-view",
+   "files": [
+    "early-bootstrap-868-cd0ff5e4458dd792.js",
+    "preload.js"
+   ]
+  },
+  {
+   "channel": "codex_desktop:read-dragged-image",
+   "files": [
+    "early-bootstrap-868-cd0ff5e4458dd792.js",
+    "preload.js"
+   ]
+  },
+  {
+   "channel": "codex_desktop:record-meeting-click",
+   "files": [
+    "early-bootstrap-868-cd0ff5e4458dd792.js",
+    "preload.js"
+   ]
+  },
+  {
+   "channel": "codex_desktop:remote-hosted-pip-video-frame",
+   "files": [
+    "early-bootstrap-868-cd0ff5e4458dd792.js",
+    "preload.js"
+   ]
+  },
+  {
+   "channel": "codex_desktop:start-file-drag",
+   "files": [
+    "early-bootstrap-868-cd0ff5e4458dd792.js",
+    "preload.js"
+   ]
+  }
+ ],
+ "added_vs_26_1117": [
+  "codex_desktop:connect-app-data-worker",
+  "codex_desktop:connect-browser-page",
+  "codex_desktop:record-meeting-click"
+ ],
+ "removed_vs_26_1117": [
+  "codex_desktop:app-server-window-ready",
+  "codex_desktop:browser-page-event",
+  "codex_desktop:browser-sidebar-runtime-message",
+  "codex_desktop:check-for-updates",
+  "codex_desktop:get-browser-webmcp-policy",
+  "codex_desktop:get-fast-mode-rollout-metrics",
+  "codex_desktop:get-initial-sidebar-bootstrap",
+  "codex_desktop:get-initial-window-appearance",
+  "codex_desktop:network-online",
+  "codex_desktop:show-context-menu",
+  "codex_desktop:start-link-drag",
+  "codex_desktop:startup-progress",
+  "codex_desktop:system-theme-variant-updated",
+  "codex_desktop:take-initial-switch-status",
+  "codex_desktop:trigger-sentry-test"
+ ]
+}

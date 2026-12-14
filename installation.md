@@ -1,10 +1,16 @@
 # 本机安装信息
 
-> **最新：26.1103.4239.0（2026-11-09，安装于 2026-11-08 06:34）**。完整差异与资源清单见
-> [changelog-26.1103.md](changelog-26.1103.md) §2 与 [manifest.json](manifest.json)。
-> 下面 26.1016 / 26.903 的表格是历史记录。
+> **最新：`26.1209.2433.0`（2026-12-14 采集）**。安装根
+> `C:\Program Files\WindowsApps\OpenAI.Codex_26.1209.2433.0_x64__2p2nqsd0c76g0`；
+> 应用版本 `26.1209.21633`，build `38623`，Chromium `159.0.8154.59`。
+> 包内有两个 asar：`app\resources\app.asar` **27,378,501 B**（主进程）+
+> `app\resources\webview.asar` **436,625,240 B**（渲染层）；新增
+> `app\resources\codex-code-mode-host.exe` 67,983,152 B，`codex.exe` 降到 389,056,816 B。
+> PrimaryRuntime 为 `OpenAI.CodexPrimaryRuntime.v26-1209-1414-0`（Node `24.24.0-cua.1`、
+> Python `3.12.16`）。完整差异见 [changelog-26.1209.md](changelog-26.1209.md) §2/§7 与
+> [manifest.json](manifest.json)。下面 26.1103 / 26.1016 / 26.903 的表格是历史记录。
 
-## 26.1103 最新安装身份
+## 26.1103 安装身份（历史）
 
 | 项目 | 值 |
 | --- | --- |
@@ -237,6 +243,10 @@ Windows 由 `apps/desktop/nsis-maker.ts` 写 `Software\Classes\Syntropy.<ext>` +
 
 ## 安装目录结构
 
+> 下面是 **26.903** 的目录树（历史）。26.1209 在 `app\resources\` 下新增
+> `webview.asar`（436.6 MB），`app.asar` 降到 27.4 MB 且只含主进程；
+> 当前体积与 hash 见 [manifest.json](manifest.json) 的 `files` 段。
+
 ```
 OpenAI.Codex_26.903.9818.0_x64__2p2nqsd0c76g0\
 ├── AppxManifest.xml            6,043 B
@@ -290,6 +300,10 @@ OpenAI.Codex_26.903.9818.0_x64__2p2nqsd0c76g0\
 ```
 
 ## app.asar 内部布局
+
+> 下表是 **26.903** 的布局。26.1209 的 `app.asar` 只含主进程
+> （`.vite/build/`、`preload.js`、worker、原生宿主脚本），渲染层在 `webview.asar`
+> （`webview/index.html`、`webview/assets/*`）。
 
 | 顶层                   |   文件数 |         大小 | 内容                                                                                                                                                                                                                                                                                         |
 | ---------------------- | -------: | -----------: | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

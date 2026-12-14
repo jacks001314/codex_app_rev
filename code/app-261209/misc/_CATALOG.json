@@ -1,0 +1,6143 @@
+{
+ "module": "misc",
+ "generated_at": "2026-12-14T03:26:42.738Z",
+ "files_scanned": 11,
+ "message_count": 570,
+ "messages": [
+  {
+   "id": "admin-invite.addEmailButton",
+   "text": "Add more",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "admin-invite.addEmailsFieldName.0",
+   "text": "Emails",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "admin-invite.duplicateEmailWarning",
+   "text": "This email is a duplicate.",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "admin-invite.emailInputPlaceholder",
+   "text": "Email",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "admin-invite.fileIncorrectTypeWarning",
+   "text": "Please upload a CSV file.",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "admin-invite.fileTooLargeWarning",
+   "text": "File is too large. Please upload a CSV file smaller than {maxSize}.",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "admin-invite.freeTrialInviteLimitWarning",
+   "text": "You can only invite 10 users while on an active free trial. Upgrade now to invite more.",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "admin-invite.freeTrialInviteLimitWarningAskAdmin",
+   "text": "You can only invite 10 users while on an active free trial. Ask your workspace admin to upgrade for more.",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "admin-invite.freeTrialInviteLimitWarningTitle",
+   "text": "Trial invite limit reached",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "admin-invite.importCSVButton",
+   "text": "Upload CSV",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "admin-invite.importCSVTooltip",
+   "text": "Upload a CSV file. Your file must include an email on each line.",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "admin-invite.invalidEmailWarning",
+   "text": "Please enter a valid email address.",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "admin-invite.inviteLimitWarning",
+   "text": "You can invite up to {maxInvites} people at a time. Extra emails were not added.",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "admin-invite.inviteMemberInviteSubmitButton",
+   "text": "Send invites",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "admin-invite.inviteMemberInviteSubmitButtonLoading",
+   "text": "Sending invites...",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "admin-invite.inviteMessageFailure",
+   "text": "Unable to invite {emailsStr}",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "admin-invite.inviteRoleAdmin",
+   "text": "Admin",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "admin-invite.inviteRoleAnalyticsViewer",
+   "text": "Analytics viewer",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "admin-invite.inviteRoleMember",
+   "text": "Member",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "admin-invite.inviteRoleOwner",
+   "text": "Owner",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "admin-invite.inviteSuccessCount",
+   "text": "Invited {count, plural, one {# user} other {# users}} to {workspaceName}",
+   "description": null,
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "admin-invite.inviteTableHeaderEmail",
+   "text": "Email",
+   "description": null,
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "admin-invite.inviteTableHeaderRole",
+   "text": "Role",
+   "description": null,
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "admin-invite.mismatchedDomainWarning",
+   "text": "Enter an email address with the {domain} domain.",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "admin-invite.prohibitedExternalEmailDescription",
+   "text": "The following emails are not a part of your organization's verified domains:",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "admin-invite.reimportCSVButton",
+   "text": "Re-upload CSV",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "admin-invite.upgradeButton",
+   "text": "Upgrade",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "appShell.detachedWindow.focusSource",
+   "text": "Focus chat",
+   "description": null,
+   "files": [
+    "819786.e2e59e1bfe.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "appShell.detachedWindow.focusSourceFailed",
+   "text": "Couldn\\u2019t show chat",
+   "description": null,
+   "files": [
+    "819786.e2e59e1bfe.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "appShell.detachedWindow.pin",
+   "text": "Keep window on top",
+   "description": null,
+   "files": [
+    "819786.e2e59e1bfe.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "appShell.detachedWindow.pinFailed",
+   "text": "Couldn\\u2019t change window order",
+   "description": null,
+   "files": [
+    "819786.e2e59e1bfe.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "appShell.detachedWindow.restore",
+   "text": "Restore to main window",
+   "description": null,
+   "files": [
+    "819786.e2e59e1bfe.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "appShell.detachedWindow.restoreFailed",
+   "text": "Couldn\\u2019t return this tab to the main window",
+   "description": null,
+   "files": [
+    "819786.e2e59e1bfe.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "appShell.detachedWindow.unpin",
+   "text": "Stop keeping window on top",
+   "description": null,
+   "files": [
+    "819786.e2e59e1bfe.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "appShell.singleTab.close",
+   "text": "Close panel",
+   "description": null,
+   "files": [
+    "819786.e2e59e1bfe.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "appShell.skipToContent",
+   "text": "Skip to content",
+   "description": null,
+   "files": [
+    "819786.e2e59e1bfe.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "appShell.tabPanel.worktreeProvisioning",
+   "text": "Available when the chat is ready",
+   "description": null,
+   "files": [
+    "819786.e2e59e1bfe.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "appShell.tabPanelRenderError.retry",
+   "text": "Try again",
+   "description": null,
+   "files": [
+    "819786.e2e59e1bfe.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "appShell.tabPanelRenderError.title",
+   "text": "Tab content couldn't render",
+   "description": null,
+   "files": [
+    "819786.e2e59e1bfe.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "appShell.tabs.detachedDescription",
+   "text": "This tab is open in a separate window",
+   "description": null,
+   "files": [
+    "819786.e2e59e1bfe.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "appShell.tabs.dragMoveChatCue",
+   "text": "Move to Chat",
+   "description": null,
+   "files": [
+    "819786.e2e59e1bfe.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "appShell.tabs.dragMoveNewChatCue",
+   "text": "Move to New chat",
+   "description": null,
+   "files": [
+    "819786.e2e59e1bfe.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "appShell.tabs.dragNewWindowCue",
+   "text": "Release to open in a new window",
+   "description": null,
+   "files": [
+    "819786.e2e59e1bfe.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "appShell.tabs.dragPinCue",
+   "text": "Pin tab",
+   "description": null,
+   "files": [
+    "819786.e2e59e1bfe.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "appShell.tabs.restoreToTab",
+   "text": "Restore tab",
+   "description": null,
+   "files": [
+    "819786.e2e59e1bfe.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "appShell.tabs.showDetachedWindow",
+   "text": "Show window",
+   "description": null,
+   "files": [
+    "819786.e2e59e1bfe.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "appShell.tabs.windowMoveFailed",
+   "text": "Couldn\\u2019t open this tab in a new window",
+   "description": null,
+   "files": [
+    "819786.e2e59e1bfe.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "appShell.tabs.windowRestoreFailed",
+   "text": "Couldn\\u2019t restore this tab",
+   "description": null,
+   "files": [
+    "819786.e2e59e1bfe.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.anchored-label",
+   "text": "{structure} \\xb7 {functionText}",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.animal",
+   "text": "animal",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.animal-option",
+   "text": "Animal",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.brief-function-cell-wall",
+   "text": "Support and protection",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.brief-function-central-vacuole",
+   "text": "Water storage",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.brief-function-chloroplast",
+   "text": "Photosynthesis",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.brief-function-cytoplasm",
+   "text": "Reaction space",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.brief-function-golgi",
+   "text": "Protein sorting",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.brief-function-lysosome",
+   "text": "Material breakdown",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.brief-function-mitochondria",
+   "text": "ATP production",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.brief-function-nucleus",
+   "text": "DNA storage",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.brief-function-plasma-membrane",
+   "text": "Selective barrier",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.brief-function-ribosomes",
+   "text": "Protein synthesis",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.brief-function-rough-er",
+   "text": "Protein processing",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.brief-function-smooth-er",
+   "text": "Lipid synthesis",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.cell-aria",
+   "text": "Cell type",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.cell-wall",
+   "text": "Cell wall",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.central-vacuole",
+   "text": "Central vacuole",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.chloroplast",
+   "text": "Chloroplast",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.controls-help",
+   "text": "Choose a cell type and a structure to locate it and learn its function.",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.cytoplasm",
+   "text": "Cytoplasm",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.er-ribosomes",
+   "text": "ribosomes on rough ER",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.feature-cell-wall",
+   "text": "rigid outer layer beyond the membrane",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.feature-central-vacuole",
+   "text": "large fluid-filled central compartment",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.feature-chloroplast",
+   "text": "internal stacks of photosynthetic membranes",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.feature-cytoplasm",
+   "text": "fluid-filled space around organelles",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.feature-golgi",
+   "text": "stacked membranes with budding vesicles",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.feature-lysosome",
+   "text": "small enzyme-filled sac",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.feature-mitochondria",
+   "text": "inner membrane folded into cristae",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.feature-nucleus",
+   "text": "nucleolus within the nuclear envelope",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.feature-plasma-membrane",
+   "text": "thin selective boundary around cytoplasm",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.feature-ribosomes",
+   "text": "small dots, free or on rough ER",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.feature-rough-er",
+   "text": "folded membranes studded with ribosomes",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.feature-smooth-er",
+   "text": "smooth membrane tubules",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.function-cell-wall",
+   "text": "Supports and protects the plant cell; the membrane just inside controls traffic",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.function-central-vacuole",
+   "text": "Stores water and other materials; helps maintain pressure and shape",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.function-chloroplast",
+   "text": "Captures light for photosynthesis; plant mitochondria still carry out respiration",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.function-cytoplasm",
+   "text": "Surrounds the organelles; many cellular activities happen here",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.function-golgi",
+   "text": "Modifies, sorts, and packages proteins into transport vesicles",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.function-lysosome",
+   "text": "Breaks down worn-out parts and other cellular material",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.function-mitochondria",
+   "text": "Carry out cellular respiration and supply ATP in animal and plant cells",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.function-nucleus",
+   "text": "Stores DNA; its instructions guide ribosomes to build proteins",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.function-plasma-membrane",
+   "text": "Controls what enters and leaves through the selective cell boundary",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.function-ribosomes",
+   "text": "Build proteins; rough-ER ribosomes make many membrane and secreted proteins",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.function-rough-er",
+   "text": "Processes proteins from its ribosomes, then sends them in vesicles to the Golgi",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.function-smooth-er",
+   "text": "Synthesizes lipids and has no attached ribosomes",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.golgi",
+   "text": "Golgi",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.lysosome",
+   "text": "Lysosome",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.mitochondria",
+   "text": "Mitochondria",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.nucleus",
+   "text": "Nucleus",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.plant",
+   "text": "plant",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.plant-option",
+   "text": "Plant",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.plasma-membrane",
+   "text": "Plasma membrane",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.protein-path-aria",
+   "text": "Protein path: nucleus to rough-ER ribosomes to a transport vesicle to the Golgi to a transport vesicle.",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.ribosomes",
+   "text": "Ribosomes",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.rough-er",
+   "text": "Rough ER",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.smooth-er",
+   "text": "Smooth ER",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.structure-aria",
+   "text": "Cell structure",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.vesicle",
+   "text": "vesicle",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "cell-organelles.visual-aria",
+   "text": "Typical {cellType} cell cutaway. Selected: {structure}; {feature}. {functionText}. {pathText}",
+   "description": null,
+   "files": [
+    "428051.e3d1dcb840.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "chatgptConversations.loadingConversation",
+   "text": "Loading ChatGPT conversation",
+   "description": null,
+   "files": [
+    "819786.e2e59e1bfe.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.appShell.resizeWorkspacePanes",
+   "text": "Resize workspace panes",
+   "description": null,
+   "files": [
+    "819786.e2e59e1bfe.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.business-onboarding.invite.toast.already_member",
+   "text": "{count, plural, one {Already a member \\u2014 no invitation sent} other {# people are already members \\u2014 no invitations sent}}",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.businessOnboarding.inviteFileReadError",
+   "text": "Unable to read this CSV file. Please try again.",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.businessOnboarding.invitePaymentRequired.member",
+   "text": "Invitations couldn't be sent because your workspace has an unpaid subscription. Ask a workspace owner to update the payment details, then try again.",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.businessOnboarding.invitePaymentRequired.owner",
+   "text": "Invitations couldn't be sent because your workspace has an unpaid subscription. Update your payment details, then try sending the invitations again.",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.businessOnboarding.invitePaymentRequired.updatePayment",
+   "text": "Update payment",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.businessOnboarding.inviteSendError",
+   "text": "Some invitations could not be sent. Please try again.",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.businessOnboarding.inviteSettingsError",
+   "text": "Unable to load invitation settings",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.businessOnboarding.loadingInvites",
+   "text": "Loading invitation settings\\u2026",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.businessOnboarding.removeInvite",
+   "text": "Remove invitation",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.businessOnboarding.retryInvites",
+   "text": "Retry",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.dialogLoadState.reload",
+   "text": "Reload the app and try again",
+   "description": null,
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.tabs.closeNamed",
+   "text": "Close {title} tab",
+   "description": null,
+   "files": [
+    "819786.e2e59e1bfe.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.tabs.contextMenu.close",
+   "text": "Close",
+   "description": null,
+   "files": [
+    "819786.e2e59e1bfe.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.tabs.contextMenu.closeAllTabs",
+   "text": "Close all tabs",
+   "description": null,
+   "files": [
+    "819786.e2e59e1bfe.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.tabs.contextMenu.closeOtherTabs",
+   "text": "Close other tabs",
+   "description": null,
+   "files": [
+    "819786.e2e59e1bfe.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.tabs.contextMenu.closeTabsToTheRight",
+   "text": "Close tabs to the right",
+   "description": null,
+   "files": [
+    "819786.e2e59e1bfe.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.tabs.contextMenu.pinToSidebar",
+   "text": "Pin to sidebar",
+   "description": null,
+   "files": [
+    "819786.e2e59e1bfe.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.tabs.contextMenu.unpinFromSidebar",
+   "text": "Unpin from sidebar",
+   "description": null,
+   "files": [
+    "819786.e2e59e1bfe.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.tabs.renameTitleAriaLabel",
+   "text": "Tab title",
+   "description": null,
+   "files": [
+    "819786.e2e59e1bfe.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.taskRow.title",
+   "text": "New chat",
+   "description": null,
+   "files": [
+    "819786.e2e59e1bfe.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "codex.workspaceInvite.title",
+   "text": "Invite members",
+   "description": null,
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composerTips.addToMessage.action",
+   "text": "Add to message",
+   "description": null,
+   "files": [
+    "892323.7bd384ed1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composerTips.badge",
+   "text": "TIP",
+   "description": null,
+   "files": [
+    "892323.7bd384ed1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composerTips.browserUse.action",
+   "text": "Install extension",
+   "description": null,
+   "files": [
+    "892323.7bd384ed1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composerTips.browserUse.content",
+   "text": "Let ChatGPT navigate websites and take action in your browser.",
+   "description": null,
+   "files": [
+    "892323.7bd384ed1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composerTips.calendar.action",
+   "text": "Connect Calendar",
+   "description": null,
+   "files": [
+    "892323.7bd384ed1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composerTips.calendar.content",
+   "text": "Connect your calendar to prepare for upcoming meetings.",
+   "description": null,
+   "files": [
+    "892323.7bd384ed1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composerTips.computerUse.action",
+   "text": "Set up",
+   "description": null,
+   "files": [
+    "892323.7bd384ed1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composerTips.computerUse.content",
+   "text": "Control apps on your computer using Computer Use.",
+   "description": null,
+   "files": [
+    "892323.7bd384ed1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composerTips.dismiss",
+   "text": "Dismiss tip",
+   "description": null,
+   "files": [
+    "892323.7bd384ed1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composerTips.documents.action",
+   "text": "Create document",
+   "description": null,
+   "files": [
+    "892323.7bd384ed1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composerTips.documents.content",
+   "text": "Turn your work into a document you can download and share.",
+   "description": null,
+   "files": [
+    "892323.7bd384ed1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composerTips.documents.prompt",
+   "text": "Turn this work into a document I can download and share.",
+   "description": null,
+   "files": [
+    "892323.7bd384ed1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composerTips.gmail.action",
+   "text": "Connect Gmail",
+   "description": null,
+   "files": [
+    "892323.7bd384ed1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composerTips.gmail.content",
+   "text": "Connect Gmail to summarize emails and draft replies.",
+   "description": null,
+   "files": [
+    "892323.7bd384ed1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composerTips.googleDrive.action",
+   "text": "Connect Drive",
+   "description": null,
+   "files": [
+    "892323.7bd384ed1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composerTips.googleDrive.content",
+   "text": "Connect Google Drive to find and work with your files.",
+   "description": null,
+   "files": [
+    "892323.7bd384ed1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composerTips.morningBriefing.content",
+   "text": "Get a morning briefing from your connected apps.",
+   "description": null,
+   "files": [
+    "892323.7bd384ed1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composerTips.multipleThreads.action",
+   "text": "Start new chat",
+   "description": null,
+   "files": [
+    "892323.7bd384ed1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composerTips.multipleThreads.content",
+   "text": "ChatGPT can work on multiple tasks at once",
+   "description": null,
+   "files": [
+    "892323.7bd384ed1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composerTips.notifications.action",
+   "text": "Enable notifications",
+   "description": null,
+   "files": [
+    "892323.7bd384ed1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composerTips.notifications.content",
+   "text": "Get notified when a task finishes or needs you.",
+   "description": null,
+   "files": [
+    "892323.7bd384ed1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composerTips.planMode.action",
+   "text": "Create plan",
+   "description": null,
+   "files": [
+    "892323.7bd384ed1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composerTips.planMode.content",
+   "text": "Ask ChatGPT to make a plan before starting a complex task.",
+   "description": null,
+   "files": [
+    "892323.7bd384ed1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composerTips.planMode.prompt",
+   "text": "Create a plan for this task before making changes.",
+   "description": null,
+   "files": [
+    "892323.7bd384ed1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composerTips.plugins.action",
+   "text": "Explore plugins",
+   "description": null,
+   "files": [
+    "892323.7bd384ed1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composerTips.plugins.content",
+   "text": "Explore plugins to connect more of the tools you use.",
+   "description": null,
+   "files": [
+    "892323.7bd384ed1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composerTips.presentations.action",
+   "text": "Create presentation",
+   "description": null,
+   "files": [
+    "892323.7bd384ed1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composerTips.presentations.content",
+   "text": "Turn your notes or research into a presentation.",
+   "description": null,
+   "files": [
+    "892323.7bd384ed1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composerTips.presentations.prompt",
+   "text": "Turn these notes and research into a presentation.",
+   "description": null,
+   "files": [
+    "892323.7bd384ed1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composerTips.recurringWork.content",
+   "text": "Save time by turning a repeated request into a scheduled task.",
+   "description": null,
+   "files": [
+    "892323.7bd384ed1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composerTips.scheduledTasks.content",
+   "text": "Create a scheduled task to handle recurring work automatically.",
+   "description": null,
+   "files": [
+    "892323.7bd384ed1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composerTips.scheduleTask.action",
+   "text": "Schedule task",
+   "description": null,
+   "files": [
+    "892323.7bd384ed1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composerTips.sites.content",
+   "text": "Ask ChatGPT to create a website from your idea.",
+   "description": null,
+   "files": [
+    "892323.7bd384ed1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composerTips.sites.prompt",
+   "text": "Create a website from this idea: ",
+   "description": null,
+   "files": [
+    "892323.7bd384ed1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composerTips.skills.action",
+   "text": "Explore skills",
+   "description": null,
+   "files": [
+    "892323.7bd384ed1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composerTips.skills.content",
+   "text": "Try a specialized skill for writing, research, or spreadsheets.",
+   "description": null,
+   "files": [
+    "892323.7bd384ed1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composerTips.spreadsheets.action",
+   "text": "Create spreadsheet",
+   "description": null,
+   "files": [
+    "892323.7bd384ed1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composerTips.spreadsheets.content",
+   "text": "Create a spreadsheet to organize data, formulas, and next steps.",
+   "description": null,
+   "files": [
+    "892323.7bd384ed1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composerTips.spreadsheets.prompt",
+   "text": "Turn this work into a spreadsheet with organized data, formulas, and next steps.",
+   "description": null,
+   "files": [
+    "892323.7bd384ed1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composerTips.steering.content",
+   "text": "Tell ChatGPT what to change while it\\u2019s working.",
+   "description": null,
+   "files": [
+    "892323.7bd384ed1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composerTips.steering.prompt",
+   "text": "Change the current approach by ",
+   "description": null,
+   "files": [
+    "892323.7bd384ed1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composerTips.voiceChat.action",
+   "text": "Start voice",
+   "description": null,
+   "files": [
+    "892323.7bd384ed1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composerTips.voiceChat.content",
+   "text": "Start a voice chat when it\\u2019s easier to talk things through.",
+   "description": null,
+   "files": [
+    "892323.7bd384ed1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composerTips.webSearch.action",
+   "text": "Search the web",
+   "description": null,
+   "files": [
+    "892323.7bd384ed1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composerTips.webSearch.content",
+   "text": "Search the web to bring current information into your work.",
+   "description": null,
+   "files": [
+    "892323.7bd384ed1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composerTips.webSearch.prompt",
+   "text": "Search the web for current information relevant to this work.",
+   "description": null,
+   "files": [
+    "892323.7bd384ed1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composerTips.workMode.action",
+   "text": "Try Work",
+   "description": null,
+   "files": [
+    "892323.7bd384ed1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "composerTips.workMode.content",
+   "text": "Switch to Work for tasks that involve multiple steps or files.",
+   "description": null,
+   "files": [
+    "892323.7bd384ed1c.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "emailsTextarea.placeholder",
+   "text": "Type an email and press enter...",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "emailsTextarea.removeMember",
+   "text": "Remove {member}",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.anchors.cardiovascular",
+   "text": "Heart \\xb7 arteries \\xb7 veins",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.anchors.digestive",
+   "text": "Mouth \\xb7 stomach \\xb7 liver \\xb7 intestines",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.anchors.endocrine",
+   "text": "Pituitary \\xb7 thyroid \\xb7 pancreas \\xb7 adrenal glands",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.anchors.integumentary",
+   "text": "Skin \\xb7 hair \\xb7 nails",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.anchors.lymphatic-immune",
+   "text": "Lymph nodes \\xb7 vessels \\xb7 spleen",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.anchors.muscular",
+   "text": "Shoulder \\xb7 arm \\xb7 trunk \\xb7 leg muscles",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.anchors.nervous",
+   "text": "Brain \\xb7 spinal cord \\xb7 peripheral nerves",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.anchors.reproductive",
+   "text": "Gonads \\xb7 reproductive organs",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.anchors.respiratory",
+   "text": "Nose \\xb7 trachea \\xb7 lungs",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.anchors.skeletal",
+   "text": "Skull \\xb7 ribs \\xb7 spine \\xb7 joints",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.anchors.urinary-excretory",
+   "text": "Kidneys \\xb7 ureters \\xb7 bladder",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.caption.movement",
+   "text": "Nerves signal muscles; muscles pull on bones to produce movement",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.caption.nutrient",
+   "text": "Intestines pass nutrients to blood and fats to lymph; vessels deliver both to tissues",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.caption.oxygen",
+   "text": "Lungs pass oxygen to blood; the heart and vessels carry it to body tissues",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.caption.waste",
+   "text": "Carbon dioxide leaves via lungs; dissolved wastes via urine; undigested material via the gut",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.controls.instructions",
+   "text": "Select an organ system and a bodily need to compare locations and trace how systems cooperate.",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.controls.need",
+   "text": "Need",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.controls.need-aria",
+   "text": "Select a bodily need",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.controls.system",
+   "text": "System",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.controls.system-aria",
+   "text": "Select an organ system",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.need-control.movement-response",
+   "text": "Move/respond",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.need-control.nutrient-delivery",
+   "text": "Nutrients",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.need-control.oxygen-delivery",
+   "text": "Oxygen",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.need-control.waste-removal",
+   "text": "Waste",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.need.movement-response",
+   "text": "Movement and response",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.need.nutrient-delivery",
+   "text": "Nutrient delivery",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.need.oxygen-delivery",
+   "text": "Oxygen delivery",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.need.waste-removal",
+   "text": "Waste removal",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.role.cardiovascular",
+   "text": "Blood moves gases, nutrients, signals, and wastes",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.role.digestive",
+   "text": "Breaks down food and absorbs nutrients",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.role.endocrine",
+   "text": "Hormones regulate body processes",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.role.integumentary",
+   "text": "Protects and senses the outside world",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.role.lymphatic-immune",
+   "text": "Returns fluid, transports dietary fats, and helps defend",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.role.muscular",
+   "text": "Pulls on bones to move and maintain posture",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.role.nervous",
+   "text": "Detects change and coordinates responses",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.role.reproductive",
+   "text": "Produces sex cells and hormones; supports reproduction",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.role.respiratory",
+   "text": "Exchanges oxygen and carbon dioxide with air",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.role.skeletal",
+   "text": "Supports and protects; bones are levers for movement",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.role.urinary-excretory",
+   "text": "Removes dissolved wastes and balances water",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.route.movement",
+   "text": "Stimulus \\u2192 nerves \\u2192 muscles pull on bones \\u2192 movement",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.route.nutrient-blood",
+   "text": "Many nutrients: food \\u2192 intestines \\u2192 blood \\u2192 body tissues",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.route.nutrient-lymph",
+   "text": "Dietary fats: food \\u2192 intestines \\u2192 lymph \\u2192 blood \\u2192 body tissues",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.route.oxygen",
+   "text": "Air \\u2192 lungs \\u2192 blood \\u2192 body tissues",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.route.waste-carbon-dioxide",
+   "text": "Carbon dioxide: tissues \\u2192 blood \\u2192 lungs \\u2192 air",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.route.waste-dissolved",
+   "text": "Dissolved wastes: tissues \\u2192 blood \\u2192 kidneys \\u2192 urine",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.route.waste-undigested",
+   "text": "Undigested material: intestines \\u2192 digestive tract \\u2192 out",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.system-control.cardiovascular",
+   "text": "Circulation",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.system-control.digestive",
+   "text": "Digestion",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.system-control.endocrine",
+   "text": "Hormones",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.system-control.integumentary",
+   "text": "Skin",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.system-control.lymphatic-immune",
+   "text": "Lymph/immune",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.system-control.muscular",
+   "text": "Muscles",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.system-control.nervous",
+   "text": "Nerves",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.system-control.reproductive",
+   "text": "Reproduction",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.system-control.respiratory",
+   "text": "Breathing",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.system-control.skeletal",
+   "text": "Skeleton",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.system-control.urinary-excretory",
+   "text": "Urinary",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.system.cardiovascular",
+   "text": "Cardiovascular",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.system.digestive",
+   "text": "Digestive",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.system.endocrine",
+   "text": "Endocrine",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.system.integumentary",
+   "text": "Integumentary",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.system.lymphatic-immune",
+   "text": "Lymphatic/immune",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.system.muscular",
+   "text": "Muscular",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.system.nervous",
+   "text": "Nervous",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.system.reproductive",
+   "text": "Reproductive",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.system.respiratory",
+   "text": "Respiratory",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.system.skeletal",
+   "text": "Skeletal",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.system.urinary-excretory",
+   "text": "Urinary/excretory",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.visualization.aria",
+   "text": "Human body systems map. {system} is selected: {anchors}. {role}. {need} involves {participants}. {routes}. {focusNote}",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.visualization.cooperating",
+   "text": "In this pathway",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "human-body-systems-map.visualization.inspection-aria",
+   "text": "{system} is shown for inspection and is not part of this pathway",
+   "description": null,
+   "files": [
+    "893235.534814fc1b.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "localConversation.loadingTask",
+   "text": "Loading chat\\u2026",
+   "description": null,
+   "files": [
+    "819786.e2e59e1bfe.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "lockedChats.title",
+   "text": "Locked chats",
+   "description": null,
+   "files": [
+    "807600.1cf785d66f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "oil-spill-fate.axis.days",
+   "text": "D",
+   "description": null,
+   "files": [
+    "122017.8e37c596d1.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "oil-spill-fate.axis.hours",
+   "text": "Hr",
+   "description": null,
+   "files": [
+    "122017.8e37c596d1.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "oil-spill-fate.axis.months",
+   "text": "Mo",
+   "description": null,
+   "files": [
+    "122017.8e37c596d1.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "oil-spill-fate.axis.weeks",
+   "text": "Wk",
+   "description": null,
+   "files": [
+    "122017.8e37c596d1.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "oil-spill-fate.axis.years",
+   "text": "Yr",
+   "description": null,
+   "files": [
+    "122017.8e37c596d1.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "oil-spill-fate.caption.heavy.days",
+   "text": "Water-in-oil emulsification peaks; surface residue can persist.",
+   "description": null,
+   "files": [
+    "122017.8e37c596d1.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "oil-spill-fate.caption.heavy.hours",
+   "text": "Spreading leads; evaporation and dispersion stay limited.",
+   "description": null,
+   "files": [
+    "122017.8e37c596d1.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "oil-spill-fate.caption.heavy.months",
+   "text": "Oxidation, biodegradation, and sediment association dominate.",
+   "description": null,
+   "files": [
+    "122017.8e37c596d1.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "oil-spill-fate.caption.heavy.weeks",
+   "text": "Emulsification tapers while residue and slower processes persist.",
+   "description": null,
+   "files": [
+    "122017.8e37c596d1.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "oil-spill-fate.caption.heavy.years",
+   "text": "Surface residue and possible sediment-associated sinking persist.",
+   "description": null,
+   "files": [
+    "122017.8e37c596d1.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "oil-spill-fate.caption.light.days",
+   "text": "Evaporation and dispersion remain prominent; slower processes begin.",
+   "description": null,
+   "files": [
+    "122017.8e37c596d1.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "oil-spill-fate.caption.light.hours",
+   "text": "Spreading, evaporation, and oil-in-water dispersion dominate early.",
+   "description": null,
+   "files": [
+    "122017.8e37c596d1.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "oil-spill-fate.caption.light.months",
+   "text": "Oxidation and biodegradation dominate; little surface residue remains.",
+   "description": null,
+   "files": [
+    "122017.8e37c596d1.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "oil-spill-fate.caption.light.weeks",
+   "text": "Early processes taper as oxidation and biodegradation grow.",
+   "description": null,
+   "files": [
+    "122017.8e37c596d1.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "oil-spill-fate.caption.light.years",
+   "text": "Oxidation and biodegradation still act on limited residue.",
+   "description": null,
+   "files": [
+    "122017.8e37c596d1.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "oil-spill-fate.caption.title",
+   "text": "{time} after the spill",
+   "description": null,
+   "files": [
+    "122017.8e37c596d1.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "oil-spill-fate.controls.help",
+   "text": "Select elapsed time and oil type to compare overlapping weathering processes.",
+   "description": null,
+   "files": [
+    "122017.8e37c596d1.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "oil-spill-fate.controls.oil",
+   "text": "Oil type",
+   "description": null,
+   "files": [
+    "122017.8e37c596d1.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "oil-spill-fate.controls.time",
+   "text": "Elapsed time after spill",
+   "description": null,
+   "files": [
+    "122017.8e37c596d1.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "oil-spill-fate.oil.heavy",
+   "text": "Heavy oil",
+   "description": null,
+   "files": [
+    "122017.8e37c596d1.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "oil-spill-fate.oil.light",
+   "text": "Light oil",
+   "description": null,
+   "files": [
+    "122017.8e37c596d1.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "oil-spill-fate.process.biodegradation",
+   "text": "Biodegradation",
+   "description": null,
+   "files": [
+    "122017.8e37c596d1.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "oil-spill-fate.process.dispersion",
+   "text": "Dispersion",
+   "description": null,
+   "files": [
+    "122017.8e37c596d1.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "oil-spill-fate.process.dispersion-hint",
+   "text": "oil \\u2192 water",
+   "description": null,
+   "files": [
+    "122017.8e37c596d1.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "oil-spill-fate.process.dissolution",
+   "text": "Dissolution",
+   "description": null,
+   "files": [
+    "122017.8e37c596d1.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "oil-spill-fate.process.emulsification",
+   "text": "Emulsification",
+   "description": null,
+   "files": [
+    "122017.8e37c596d1.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "oil-spill-fate.process.emulsification-hint",
+   "text": "water \\u2192 oil",
+   "description": null,
+   "files": [
+    "122017.8e37c596d1.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "oil-spill-fate.process.evaporation",
+   "text": "Evaporation",
+   "description": null,
+   "files": [
+    "122017.8e37c596d1.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "oil-spill-fate.process.oxidation",
+   "text": "Oxidation",
+   "description": null,
+   "files": [
+    "122017.8e37c596d1.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "oil-spill-fate.process.sedimentation",
+   "text": "Sedimentation / sinking",
+   "description": null,
+   "files": [
+    "122017.8e37c596d1.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "oil-spill-fate.process.sedimentation-compact",
+   "text": "Sedimentation",
+   "description": null,
+   "files": [
+    "122017.8e37c596d1.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "oil-spill-fate.process.spreading",
+   "text": "Spreading",
+   "description": null,
+   "files": [
+    "122017.8e37c596d1.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "oil-spill-fate.residue.limited",
+   "text": "limited",
+   "description": null,
+   "files": [
+    "122017.8e37c596d1.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "oil-spill-fate.residue.prominent",
+   "text": "prominent",
+   "description": null,
+   "files": [
+    "122017.8e37c596d1.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "oil-spill-fate.thumbnail.title",
+   "text": "Oil \\xb7 {time}",
+   "description": null,
+   "files": [
+    "122017.8e37c596d1.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "oil-spill-fate.time.days",
+   "text": "Days",
+   "description": null,
+   "files": [
+    "122017.8e37c596d1.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "oil-spill-fate.time.hours",
+   "text": "Hours",
+   "description": null,
+   "files": [
+    "122017.8e37c596d1.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "oil-spill-fate.time.months",
+   "text": "Months",
+   "description": null,
+   "files": [
+    "122017.8e37c596d1.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "oil-spill-fate.time.weeks",
+   "text": "Weeks",
+   "description": null,
+   "files": [
+    "122017.8e37c596d1.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "oil-spill-fate.time.years",
+   "text": "Years",
+   "description": null,
+   "files": [
+    "122017.8e37c596d1.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "oil-spill-fate.visual.aria",
+   "text": "{oilType}, {time} after the spill. The most prominent weathering processes are {processes}. The surface-residue cue is {residue}. Band widths show qualitative relative importance from hours to years, not mass fractions.",
+   "description": null,
+   "files": [
+    "122017.8e37c596d1.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "oil-spill-fate.visual.residue",
+   "text": "Oil residue",
+   "description": null,
+   "files": [
+    "122017.8e37c596d1.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "oil-spill-fate.visual.subtitle",
+   "text": "Band width = relative importance",
+   "description": null,
+   "files": [
+    "122017.8e37c596d1.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "orbit.entry.loading",
+   "text": "Loading your dot",
+   "description": null,
+   "files": [
+    "819786.e2e59e1bfe.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "phone.card.agent",
+   "text": "Agent",
+   "description": null,
+   "files": [
+    "847618.2599704c09.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "phone.card.agentEvent",
+   "text": "{event, select, keypad {Pressed {digits}} other {Ended the call}}",
+   "description": null,
+   "files": [
+    "847618.2599704c09.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "phone.card.callee",
+   "text": "Callee",
+   "description": null,
+   "files": [
+    "847618.2599704c09.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "phone.card.confirmationUnavailable",
+   "text": "Confirmation unavailable",
+   "description": null,
+   "files": [
+    "847618.2599704c09.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "phone.card.confirmationUnknown",
+   "text": "The call may have started. Check its status before placing another call.",
+   "description": null,
+   "files": [
+    "847618.2599704c09.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "phone.card.duration",
+   "text": "Call duration",
+   "description": null,
+   "files": [
+    "847618.2599704c09.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "phone.card.elapsed",
+   "text": "{minutes}:{seconds}",
+   "description": null,
+   "files": [
+    "847618.2599704c09.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "phone.card.end",
+   "text": "End call",
+   "description": null,
+   "files": [
+    "847618.2599704c09.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "phone.card.error",
+   "text": "{error, select, audio {Could not play call audio. Try turning the speaker on again.} persistence {Could not save the transcript view.} cancel {Cancellation was not confirmed. The call may still be active.} other {The call failed.}}",
+   "description": null,
+   "files": [
+    "847618.2599704c09.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "phone.card.label",
+   "text": "Phone call",
+   "description": null,
+   "files": [
+    "847618.2599704c09.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "phone.card.lifecycle",
+   "text": "{status, select, loading {Checking call status\\u2026} expired {Call request expired} accepted {Placing call} connecting {Connecting to call\\u2026} unavailable {Error connecting to call} ringing {Ringing\\u2026} active {Call in progress} ending {Ending call\\u2026} failed {Call failed} timed_out {Call timed out} other {Call ended}}",
+   "description": null,
+   "files": [
+    "847618.2599704c09.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "phone.card.listen",
+   "text": "{listening, select, true {Stop listening} other {Listen in}}",
+   "description": null,
+   "files": [
+    "847618.2599704c09.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "phone.card.log",
+   "text": "Call transcript",
+   "description": null,
+   "files": [
+    "847618.2599704c09.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "phone.card.ownerConfirmation",
+   "text": "By placing this call, you confirm the recipient agreed to receive an AI voice call on your behalf",
+   "description": null,
+   "files": [
+    "847618.2599704c09.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "phone.card.placeCall",
+   "text": "Place call",
+   "description": null,
+   "files": [
+    "847618.2599704c09.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "phone.card.rate",
+   "text": "Rate Call",
+   "description": null,
+   "files": [
+    "847618.2599704c09.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "phone.card.refreshStatus",
+   "text": "Check status",
+   "description": null,
+   "files": [
+    "847618.2599704c09.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "phone.card.retry",
+   "text": "Try again",
+   "description": null,
+   "files": [
+    "847618.2599704c09.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "phone.card.transcript",
+   "text": "{expanded, select, true {Hide transcript} other {Show transcript}}",
+   "description": null,
+   "files": [
+    "847618.2599704c09.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "phone.card.transcriptStatus",
+   "text": "{notice, select, loading {Loading transcript\\u2026} failed {Could not load transcript. Try again} unavailable {Transcript unavailable} partial {Transcript is incomplete.} truncated {Earlier transcript is unavailable.} collecting {Transcript is still being collected. Live updates are unavailable.} other {No speech was captured.}}",
+   "description": null,
+   "files": [
+    "847618.2599704c09.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "phone.card.unknownDestination",
+   "text": "Phone call",
+   "description": null,
+   "files": [
+    "847618.2599704c09.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "phone.card.viewConversation",
+   "text": "View conversation",
+   "description": null,
+   "files": [
+    "847618.2599704c09.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "phone.feedback.audioIssues",
+   "text": "Audio issues",
+   "description": null,
+   "files": [
+    "847618.2599704c09.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "phone.feedback.callFailed",
+   "text": "Call failed",
+   "description": null,
+   "files": [
+    "847618.2599704c09.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "phone.feedback.categories",
+   "text": "Categories (optional)",
+   "description": null,
+   "files": [
+    "847618.2599704c09.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "phone.feedback.failed",
+   "text": "Feedback could not be submitted. Please try again",
+   "description": null,
+   "files": [
+    "847618.2599704c09.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "phone.feedback.followed",
+   "text": "Followed instructions",
+   "description": null,
+   "files": [
+    "847618.2599704c09.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "phone.feedback.keypadIssues",
+   "text": "Keypad issues",
+   "description": null,
+   "files": [
+    "847618.2599704c09.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "phone.feedback.missed",
+   "text": "Missed instructions",
+   "description": null,
+   "files": [
+    "847618.2599704c09.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "phone.feedback.negative",
+   "text": "Bad",
+   "description": null,
+   "files": [
+    "847618.2599704c09.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "phone.feedback.placeholder",
+   "text": "Share details (required)",
+   "description": null,
+   "files": [
+    "847618.2599704c09.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "phone.feedback.positive",
+   "text": "Good",
+   "description": null,
+   "files": [
+    "847618.2599704c09.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "phone.feedback.rating",
+   "text": "Overall rating",
+   "description": null,
+   "files": [
+    "847618.2599704c09.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "phone.feedback.share",
+   "text": "Share call session with the team",
+   "description": null,
+   "files": [
+    "847618.2599704c09.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "phone.feedback.submit",
+   "text": "{pending, select, true {Submitting\\u2026} other {Submit}}",
+   "description": null,
+   "files": [
+    "847618.2599704c09.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "phone.feedback.taskIncomplete",
+   "text": "Task not completed",
+   "description": null,
+   "files": [
+    "847618.2599704c09.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "phone.feedback.thanks",
+   "text": "Thanks for your feedback",
+   "description": null,
+   "files": [
+    "847618.2599704c09.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "phone.feedback.title",
+   "text": "How did this call go?",
+   "description": null,
+   "files": [
+    "847618.2599704c09.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "projectsIndex.archiveProjectThreads",
+   "text": "Archive chats",
+   "description": null,
+   "files": [
+    "807600.1cf785d66f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "projectsIndex.chatGpt.chats.ariaLabel",
+   "text": "Chats in {projectName}",
+   "description": null,
+   "files": [
+    "807600.1cf785d66f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "projectsIndex.chatGpt.chats.empty",
+   "text": "No chats",
+   "description": null,
+   "files": [
+    "807600.1cf785d66f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "projectsIndex.chatGpt.chats.error",
+   "text": "Could not load chats",
+   "description": null,
+   "files": [
+    "807600.1cf785d66f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "projectsIndex.chatGpt.chats.showMore",
+   "text": "Show more",
+   "description": null,
+   "files": [
+    "807600.1cf785d66f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "projectsIndex.chatGpt.empty.subtitle",
+   "text": "Create a ChatGPT project to keep related chats, files, and instructions together",
+   "description": null,
+   "files": [
+    "807600.1cf785d66f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "projectsIndex.chatGpt.loadError",
+   "text": "Unable to load projects",
+   "description": null,
+   "files": [
+    "807600.1cf785d66f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "projectsIndex.chatGpt.localTasks.ariaLabel",
+   "text": "Local chats in {projectName}",
+   "description": null,
+   "files": [
+    "807600.1cf785d66f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "projectsIndex.chatGpt.openChat",
+   "text": "Open chat",
+   "description": null,
+   "files": [
+    "807600.1cf785d66f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "projectsIndex.chatGpt.pinProject",
+   "text": "Pin project",
+   "description": "Button label to pin a ChatGPT project from the projects index",
+   "files": [
+    "807600.1cf785d66f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "projectsIndex.chatGpt.retry",
+   "text": "Retry",
+   "description": null,
+   "files": [
+    "807600.1cf785d66f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "projectsIndex.chatGpt.startLocalProjectTask",
+   "text": "Start new local chat in project",
+   "description": null,
+   "files": [
+    "807600.1cf785d66f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "projectsIndex.chatGpt.startProjectChat",
+   "text": "Start new chat in project",
+   "description": null,
+   "files": [
+    "807600.1cf785d66f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "projectsIndex.chatGpt.toggleProject",
+   "text": "Toggle project",
+   "description": null,
+   "files": [
+    "807600.1cf785d66f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "projectsIndex.chatGpt.unpinProject",
+   "text": "Unpin project",
+   "description": "Button label to unpin a ChatGPT project from the projects index",
+   "files": [
+    "807600.1cf785d66f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "projectsIndex.column.modified",
+   "text": "Updated",
+   "description": null,
+   "files": [
+    "807600.1cf785d66f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "projectsIndex.column.name",
+   "text": "Name",
+   "description": null,
+   "files": [
+    "807600.1cf785d66f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "projectsIndex.editProject",
+   "text": "Edit project",
+   "description": null,
+   "files": [
+    "807600.1cf785d66f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "projectsIndex.empty",
+   "text": "No projects",
+   "description": null,
+   "files": [
+    "807600.1cf785d66f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "projectsIndex.empty.newProject",
+   "text": "New project",
+   "description": null,
+   "files": [
+    "807600.1cf785d66f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "projectsIndex.empty.subtitle",
+   "text": "Create a project to organize chats and give ChatGPT access to folders on your computer.",
+   "description": null,
+   "files": [
+    "807600.1cf785d66f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "projectsIndex.loading",
+   "text": "Loading projects",
+   "description": null,
+   "files": [
+    "807600.1cf785d66f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "projectsIndex.localProject.accessibleLabel",
+   "text": "Local project",
+   "description": null,
+   "files": [
+    "807600.1cf785d66f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "projectsIndex.localProject.tooltip",
+   "text": "ChatGPT works locally on your computer and can read and edit this project's contents",
+   "description": null,
+   "files": [
+    "807600.1cf785d66f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "projectsIndex.modified.never",
+   "text": "-",
+   "description": null,
+   "files": [
+    "807600.1cf785d66f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "projectsIndex.openThread",
+   "text": "Open chat",
+   "description": null,
+   "files": [
+    "807600.1cf785d66f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "projectsIndex.pinProject",
+   "text": "Pin project",
+   "description": null,
+   "files": [
+    "807600.1cf785d66f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "projectsIndex.projectActions",
+   "text": "Project actions",
+   "description": null,
+   "files": [
+    "807600.1cf785d66f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "projectsIndex.recentChats.ariaLabel",
+   "text": "Recent chats in {projectName}",
+   "description": null,
+   "files": [
+    "807600.1cf785d66f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "projectsIndex.recentChats.empty",
+   "text": "No chats",
+   "description": null,
+   "files": [
+    "807600.1cf785d66f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "projectsIndex.removeProject.menuItem.local",
+   "text": "Remove project",
+   "description": null,
+   "files": [
+    "807600.1cf785d66f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "projectsIndex.removeProject.menuItem.remote",
+   "text": "Remove project",
+   "description": null,
+   "files": [
+    "807600.1cf785d66f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "projectsIndex.search.chatGpt.error.full",
+   "text": "Couldn\\u2019t search ChatGPT chats",
+   "description": null,
+   "files": [
+    "807600.1cf785d66f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "projectsIndex.search.chatGpt.error.partial",
+   "text": "Some ChatGPT chats may be missing",
+   "description": null,
+   "files": [
+    "807600.1cf785d66f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "projectsIndex.search.chatGpt.loading",
+   "text": "Searching ChatGPT chats\\u2026",
+   "description": null,
+   "files": [
+    "807600.1cf785d66f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "projectsIndex.search.localTasks.ariaLabel",
+   "text": "Matching local chats in {projectName}",
+   "description": null,
+   "files": [
+    "807600.1cf785d66f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "projectsIndex.search.matches.ariaLabel",
+   "text": "Search matches in {projectName}",
+   "description": null,
+   "files": [
+    "807600.1cf785d66f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "projectsIndex.search.placeholder",
+   "text": "Search projects",
+   "description": null,
+   "files": [
+    "807600.1cf785d66f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "projectsIndex.startProjectChat",
+   "text": "Start new chat in project",
+   "description": null,
+   "files": [
+    "807600.1cf785d66f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "projectsIndex.title",
+   "text": "Projects",
+   "description": null,
+   "files": [
+    "807600.1cf785d66f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "projectsIndex.toggleProject",
+   "text": "Toggle project",
+   "description": null,
+   "files": [
+    "807600.1cf785d66f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "projectsIndex.unpinProject",
+   "text": "Unpin project",
+   "description": null,
+   "files": [
+    "807600.1cf785d66f.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sidebarElectron.pinnedOrder.saveError",
+   "text": "Couldn\\u2019t save pinned order",
+   "description": "Shown when saving task order in the Pinned sidebar fails and that order is restored",
+   "files": [
+    "819786.e2e59e1bfe.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.candidate.proposed",
+   "text": "Proposed row",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.candidate.rejected",
+   "text": "Rejected row",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.caption.accepted",
+   "text": "Accepted: all key constraints remain valid",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.caption.duplicate_proposed",
+   "text": "PK 10 already belongs to an existing department",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.caption.duplicate_rejected",
+   "text": "Rejected: PK 10 is already used; the stored rows stay unchanged",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.caption.insert_missing_proposed",
+   "text": "FK 99 has no matching department",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.caption.insert_missing_rejected",
+   "text": "Rejected: FK 99 has no parent; the stored rows stay unchanged",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.caption.insert_valid_accepted",
+   "text": "Accepted: employees 102 and 104 now share the valid FK 20",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.caption.insert_valid_proposed",
+   "text": "PK 104 is new; FK 20 matches an existing department",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.caption.null_fk_accepted",
+   "text": "Accepted: employee 104 has no department reference",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.caption.null_fk_proposed",
+   "text": "A nullable FK may be NULL; it creates no parent reference",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.caption.null_pk_proposed",
+   "text": "A primary key cannot be NULL",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.caption.null_pk_rejected",
+   "text": "Rejected: a primary key cannot be NULL",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.caption.parent_update_proposed",
+   "text": "Employees 101 and 103 still reference PK 10",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.caption.parent_update_rejected",
+   "text": "Rejected: PK 10 is still referenced by employees 101 and 103",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.caption.rejected",
+   "text": "Rejected: the stored rows stay unchanged",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.caption.update_missing_proposed",
+   "text": "Employee 102 cannot change its FK to the missing PK 99",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.caption.update_missing_rejected",
+   "text": "Rejected: employee 102 still references 20; no row is changed",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.caption.update_valid_accepted",
+   "text": "Accepted: employee 103 now references department 20",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.caption.update_valid_proposed",
+   "text": "Employee 103 can change its FK from 10 to the existing PK 20",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.column.dept_id",
+   "text": "id",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.column.emp_id",
+   "text": "id",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.column.employee_dept_id",
+   "text": "dept",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.column.employee_name",
+   "text": "name",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.column.name",
+   "text": "name",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.controls.apply",
+   "text": "Apply",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.controls.help",
+   "text": "Choose a proposed row change, apply it to test the key constraints, or restore the initial rows.",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.controls.mutation",
+   "text": "Proposed row change",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.controls.restore",
+   "text": "Reset",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.option.insert_duplicate",
+   "text": "Insert \\xb7 duplicate PK",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.option.insert_duplicate_aria",
+   "text": "Insert a duplicate parent key",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.option.insert_missing",
+   "text": "Insert \\xb7 missing FK",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.option.insert_missing_aria",
+   "text": "Insert a child with a missing parent",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.option.insert_null_fk",
+   "text": "Insert \\xb7 NULL FK",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.option.insert_null_fk_aria",
+   "text": "Insert a child with a nullable foreign key",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.option.insert_null_pk",
+   "text": "Insert \\xb7 NULL PK",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.option.insert_null_pk_aria",
+   "text": "Insert a child with a null primary key",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.option.insert_valid",
+   "text": "Insert \\xb7 valid FK",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.option.insert_valid_aria",
+   "text": "Insert a child with an existing parent",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.option.update_missing",
+   "text": "Update child \\xb7 missing",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.option.update_missing_aria",
+   "text": "Update a child to a missing parent",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.option.update_parent",
+   "text": "Update parent key",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.option.update_parent_aria",
+   "text": "Update a referenced parent key",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.option.update_valid",
+   "text": "Update child \\xb7 valid",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.option.update_valid_aria",
+   "text": "Update a child to another existing parent",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.row.ana",
+   "text": "Ana",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.row.bo",
+   "text": "Bo",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.row.cy",
+   "text": "Cy",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.row.dee",
+   "text": "Dee",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.row.design",
+   "text": "Design",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.row.ops",
+   "text": "Ops",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.row.sales",
+   "text": "Sales",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.row.support",
+   "text": "Support",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.status.accepted",
+   "text": "Accepted",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.status.proposed",
+   "text": "Proposed",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.status.rejected",
+   "text": "Rejected",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.table.departments",
+   "text": "Departments",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.table.departments_aria",
+   "text": "Stored departments and their primary keys",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.table.employees",
+   "text": "Employees",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.table.employees_aria",
+   "text": "Stored employees with foreign and primary keys",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "sql_key_constraints.visualization.aria",
+   "text": "{outcome}: {statement} {result}",
+   "description": null,
+   "files": [
+    "959765.45483ca236.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "threadWorkspace.contextMenu.moveToNewWindow",
+   "text": "Move to new window",
+   "description": null,
+   "files": [
+    "819786.e2e59e1bfe.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "threadWorkspace.tabList",
+   "text": "Chat tabs",
+   "description": null,
+   "files": [
+    "819786.e2e59e1bfe.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members-groups-roles.cancel",
+   "text": "Cancel",
+   "description": "Cancel button in a combined workspace page dialog.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members-groups-roles.invite.add-more",
+   "text": "Add more",
+   "description": "Button that adds another email row to the invite members dialog.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members-groups-roles.invite.allowed-domains",
+   "text": "You can invite people with email addresses at: {domains}",
+   "description": "Guidance in the invitation dialog when external-domain invites are disabled. Domains is a comma-separated list of verified email domains.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members-groups-roles.invite.auto-purchase.buy-seats-label",
+   "text": "Buy seats if needed",
+   "description": "Label for the optional switch that authorizes a seat purchase when someone accepts this invitation and no seat of their type is available.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members-groups-roles.invite.auto-purchase.description-with-optional-estimate",
+   "text": "Automatically purchase a seat when one of these invited teammates joins if no seats are available.{hasEstimate, select, true { With current settings, this could authorize a purchase for up to {amount}{tax, select, exclusive { + tax} other {}}.} other {}}",
+   "description": "Explains the automatic seat purchase switch. The second sentence is shown only when an estimate is available. Amount is the localized estimated total if all invited teammates need a paid seat. Exclusive means applicable tax is added to the amount.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members-groups-roles.invite.auto-purchase.recommendation",
+   "text": "Recommended",
+   "description": "Badge recommending the optional seat purchase switch in the workspace invitation form.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members-groups-roles.invite.auto-purchase.submit",
+   "text": "Invite and buy seats if needed",
+   "description": "Submit button when the owner has authorized automatic seat purchases for these invites.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members-groups-roles.invite.business-allowed-domains",
+   "text": "Only users from the following emails can be added to this workspace:",
+   "description": "Guidance in the Business invitation dialog when external-domain invites are disabled.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members-groups-roles.invite.confirmed-count",
+   "text": "{count, plural, one {# invitation confirmed.} other {# invitations confirmed.}} Confirmed addresses have been removed from this form.",
+   "description": "Summary of acknowledged invitations after a partially completed submission. Does not claim that email was delivered.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members-groups-roles.invite.continue-to-seat-review",
+   "text": "Continue",
+   "description": "Primary invitation button when the selected paid seats require a capacity review before any invitations can be sent. The review may cancel a scheduled removal instead of purchasing new seats.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members-groups-roles.invite.csv-file-too-large",
+   "text": "File is too large. Please upload a CSV file smaller than 25MB.",
+   "description": "Error shown when an invite CSV file is larger than 25 megabytes.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members-groups-roles.invite.csv-invalid-file-type",
+   "text": "Please upload a CSV file.",
+   "description": "Error shown when an invite upload is not a CSV file.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members-groups-roles.invite.csv-invalid-rows",
+   "text": "{count, plural, one {Skipped # row with a missing or invalid email address. Fix the CSV and re-upload to include it.} other {Skipped # rows with missing or invalid email addresses. Fix the CSV and re-upload to include them.}}",
+   "description": "Warning above the valid invitation rows imported from a CSV with invalid email addresses.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members-groups-roles.invite.csv-limit",
+   "text": "You can invite up to {limit} people at a time. Extra emails were not added.",
+   "description": "Warning shown when an invite CSV file exceeds the invitation row limit.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members-groups-roles.invite.csv-no-valid-emails",
+   "text": "No valid email addresses were found in this CSV file.",
+   "description": "Error shown when an invite CSV file contains no valid email addresses.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members-groups-roles.invite.domains.show-fewer",
+   "text": "Show fewer domains",
+   "description": "Collapse the remaining verified email domains in the invite dialog.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members-groups-roles.invite.domains.show-more",
+   "text": "{count, plural, one {Show # more domain} other {Show # more domains}}",
+   "description": "Expand the remaining verified email domains in the invite dialog.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members-groups-roles.invite.duplicate-email",
+   "text": "This email is a duplicate.",
+   "description": "Validation error for a duplicate email address in the invitation dialog.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members-groups-roles.invite.email-column",
+   "text": "Email",
+   "description": "Column label and accessible label for an email in the invite members dialog.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members-groups-roles.invite.emails-placeholder",
+   "text": "Email",
+   "description": "Placeholder for one email address in the invite members dialog.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members-groups-roles.invite.invalid-emails",
+   "text": "Please enter a valid email address.",
+   "description": "Validation error for one invalid email address in the invitation dialog.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members-groups-roles.invite.outside-allowed-domains",
+   "text": "Use an email address from one of the allowed domains.",
+   "description": "Validation error below an invitation email whose domain is not allowed by this workspace.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members-groups-roles.invite.partial",
+   "text": "Some invitations could not be sent. Review the addresses and try again.",
+   "description": "Toast shown when some workspace invitations are rejected.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members-groups-roles.invite.rejected-item",
+   "text": "{email}: {error}",
+   "description": "One rejected workspace invitation email address and its error.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members-groups-roles.invite.rejected-list",
+   "text": "Review these email addresses and try again:",
+   "description": "Heading above rejected workspace invitation email addresses.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members-groups-roles.invite.remove-row",
+   "text": "Remove {email}",
+   "description": "Accessible label for removing one invite row. The email value may be the localized Email placeholder when the row is empty.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members-groups-roles.invite.request-failed",
+   "text": "We couldn\\u2019t complete the invitation request. Your remaining invitations are saved here. Try again.",
+   "description": "In-dialog error when an invitation request fails unexpectedly; completed invitations are not retried.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members-groups-roles.invite.reupload-csv",
+   "text": "Re-upload CSV",
+   "description": "Button that replaces invite rows with rows from another CSV file.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members-groups-roles.invite.seat-capacity-warning.description",
+   "text": "We\\u2019ll check existing members, invitations, and seat capacity before sending invites. You\\u2019ll review any required seat changes.",
+   "description": "Explains why the Business invitation dialog's seat warning is provisional. The invitation preflight checks whether the recipients already belong to the workspace or have invitations and confirms current seat capacity; any required seat changes are reviewed before invitations are sent.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members-groups-roles.invite.seat-capacity-warning.title",
+   "text": "{kind, select, downgrade {{count, plural, one {One scheduled downgrade may be canceled} other {# scheduled downgrades may be canceled}}} removal {{count, plural, one {One scheduled removal may be canceled} other {# scheduled removals may be canceled}}} change {{count, plural, one {One scheduled seat change may be canceled} other {# scheduled seat changes may be canceled}}} mixed {Seat capacity changes may be needed} other {{count, plural, one {# additional seat may be needed} other {# additional seats may be needed}}}}",
+   "description": "Provisional warning title in the Business invitation dialog. Count is estimated from entered emails and the last loaded seat capacity; existing members and invitations have not yet been verified. The change and count must remain conditional in translation.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members-groups-roles.invite.seat.availability-unknown",
+   "text": "Availability unknown",
+   "description": "Shown beside a research workspace seat type when the available count is unknown.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members-groups-roles.invite.seat.available",
+   "text": "{count, plural, one {# available} other {# available}}",
+   "description": "Number of seats available for a specific research workspace seat type in the invitation menu.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members-groups-roles.invite.seat.default",
+   "text": "ChatGPT",
+   "description": "Default seat option in the invite members dialog.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members-groups-roles.invite.seat.exceeds-availability",
+   "text": "There aren\\u2019t enough seats in the selected tiers for everyone to join. You can add seats in Manage seats before they accept.",
+   "description": "Informational message when more people are invited to a research seat type than there are seats available. Manage seats is the title of the seat management dialog.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members-groups-roles.invite.seat.selection-unavailable",
+   "text": "Seat selection is unavailable. Reopen this dialog to start a new invitation.",
+   "description": "Shown when a previously selected research seat can no longer be requested from this invitation dialog.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members-groups-roles.invite.seat.standard",
+   "text": "Standard",
+   "description": "Default paid seat option in the Business invite members dialog when Premium seats are available.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members-groups-roles.invite.seat.workspace-default",
+   "text": "Workspace default",
+   "description": "Seat option that lets the workspace choose the default seat for this invitee.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members-groups-roles.invite.submit",
+   "text": "Send invites",
+   "description": "Submit button in the combined page invitation dialog.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members-groups-roles.invite.uncertain",
+   "text": "We couldn't confirm these invitations. They may still be processing. Close this dialog and check Pending invites and Active members before sending them again.",
+   "description": "Warning after an invitation request has an unknown outcome. Sending again is disabled in this dialog to avoid duplicate invitations.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members-groups-roles.invite.upload-csv",
+   "text": "Upload CSV",
+   "description": "Button that imports invite rows from a CSV file.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members-groups-roles.invite.upload-csv-help",
+   "text": "Upload a CSV file. Your file must include an email on each line.",
+   "description": "Accessible guidance for the Upload CSV button in the invite members dialog.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members-groups-roles.members.role-filter",
+   "text": "Role",
+   "description": "Default label and accessible label for the member role filter.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members-groups-roles.members.role.admin",
+   "text": "Admin",
+   "description": "Workspace admin role label.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members-groups-roles.members.role.analytics",
+   "text": "Analytics viewer",
+   "description": "Workspace analytics viewer role label.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members-groups-roles.members.role.member",
+   "text": "Member",
+   "description": "Workspace member role label.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members-groups-roles.members.role.owner",
+   "text": "Owner",
+   "description": "Workspace owner role label.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members-groups-roles.members.seat-type",
+   "text": "Seat type",
+   "description": "Seat type column in the combined workspace members table.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members-groups-roles.members.seat.premium",
+   "text": "Premium",
+   "description": "Label for a premium workspace seat.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members-groups-roles.members.seat.premium-unavailable",
+   "text": "Start with Standard seats. Add Premium seats or upgrade existing seats later.",
+   "description": "Guidance shown with a disabled Premium seat option when a Business workspace has only pay-as-you-go Codex seats and no paid seat subscription.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members-groups-roles.members.seat.usage",
+   "text": "Codex",
+   "description": "Option and current-value label for the usage-based seat type in the combined workspace members table and invitation dialog.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace-members.invite-suggestions.send-count",
+   "text": "{count, plural, one {Send # invite} other {Send # invites}}",
+   "description": "Send the currently populated recipient rows after reviewing suggestions.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace.members.inviteMethod.dialogTitle",
+   "text": "Invite team members",
+   "description": "Title of the invite dialog in Workspace Settings and Admin Console.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace.members.inviteMethod.email",
+   "text": "Invite by email",
+   "description": "Select the email invitation form in the Invite members dialog.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace.members.inviteMethod.label",
+   "text": "Invitation method",
+   "description": "Accessible label for the choice between inviting by email or by link.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspace.members.inviteMethod.link",
+   "text": "Invite by link",
+   "description": "Select the shareable invitation link in the Invite members dialog.",
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceInvite.suggestions.action",
+   "text": "Suggest teammates",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceInvite.suggestions.empty",
+   "text": "No suggestions found. You can enter emails manually.",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceInvite.suggestions.error",
+   "text": "Couldn't load suggestions. Try again or enter emails manually.",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceInvite.suggestions.historyDisclosure",
+   "text": "We\\u2019ll use your chat history and plugins to suggest people you should invite.",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceInvite.suggestions.loading",
+   "text": "Finding teammates\\u2026",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceInvite.suggestions.manual",
+   "text": "Enter emails manually",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceInvite.suggestions.readyCount",
+   "text": "{count, plural, one {# suggestion ready} other {# suggestions ready}}",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceInvite.suggestions.sendCount",
+   "text": "Send {count, plural, one {# invite} other {# invites}}",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "WorkspaceMembers.seatType",
+   "text": "Seat type",
+   "description": null,
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "WorkspaceMembers.seatTypeChatgpt",
+   "text": "ChatGPT",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "WorkspaceMembers.seatTypeChatgptSubtitle",
+   "text": "ChatGPT, ChatGPT Work, and Codex, fixed price per seat",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "WorkspaceMembers.seatTypeCodex",
+   "text": "Codex",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "WorkspaceMembers.seatTypeCodexSubtitle",
+   "text": "No fixed costs, pay as you go pricing",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "WorkspaceMembers.seatTypePremium",
+   "text": "Premium",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "WorkspaceMembers.seatTypePremiumPriceDescription.moreUsage",
+   "text": "{price}/month, more usage than Standard",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "WorkspaceMembers.seatTypePremiumUsageDescription.moreUsage",
+   "text": "More usage than Standard",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "WorkspaceMembers.seatTypeStandard",
+   "text": "Standard",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "WorkspaceMembers.seatTypeStandardPriceDescription",
+   "text": "{price}/month",
+   "description": null,
+   "files": [
+    "788687.9a60a9e7f4.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceOwnerHomeCards.invite.alreadyPresent",
+   "text": "{count, plural, one {# person already belongs to this workspace or has a pending invitation} other {# people already belong to this workspace or have pending invitations}}",
+   "description": null,
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceOwnerHomeCards.invite.optionalOfferUnavailable",
+   "text": "Invites sent. Couldn\\u2019t review seats. Check seats in workspace settings.",
+   "description": null,
+   "files": [
+    "217199.0e56d54041.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.authenticationRequired",
+   "text": "It looks like you're currently unable to access any of your accounts. Try waiting a minute and logging in again.",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.authenticationTitle",
+   "text": "No Accessible Workspaces",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.checkingDescription",
+   "text": "Your workspace must be checked before you can continue",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.checkingTitle",
+   "text": "Checking workspace\\u2026",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.createPersonal",
+   "text": "Create a personal workspace",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.createPersonalExplanation",
+   "text": "Because your workspace has been deactivated, you need to create a personal workspace to continue using ChatGPT",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.createPersonalTitle",
+   "text": "Create a personal workspace to continue",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.deactivated.anotherAccount",
+   "text": "Log in to another account",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.deactivated.bringTeamBack",
+   "text": "Bring your team back to ChatGPT",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.deactivated.businessData",
+   "text": "Business data isn't used for training by default",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.deactivated.collaborateInChatGPTSpace",
+   "text": "Collaborate with your team and agents in ChatGPT Space",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.deactivated.handOffToAgents",
+   "text": "Hand off work to always-on agents for Premium seats",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.deactivated.memberHeading",
+   "text": "Ask your workspace owner to bring your team back to ChatGPT",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.deactivated.namedHeading",
+   "text": "Your {workspaceName} workspace has been deactivated",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.deactivated.namedStatus",
+   "text": "Your {workspaceName} workspace is deactivated",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.deactivated.pickerBack",
+   "text": "Back",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.deactivated.reactivate",
+   "text": "Reactivate your workspace",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.deactivated.restoreWork",
+   "text": "Restore past chats and continue building with Codex",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.deactivated.status",
+   "text": "Your workspace is deactivated",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.deactivated.switchPersonal",
+   "text": "Switch to personal account",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.deactivated.teamPhoto",
+   "text": "A team working together around a table",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.deactivated.teamPhotoWithNames",
+   "text": "A team working together around a table, with cursors for {names}",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.deactivated.wordmark",
+   "text": "ChatGPT",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.description",
+   "text": "Choose how to continue after this workspace was deactivated",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.error",
+   "text": "We couldn\\u2019t complete that request",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.historyUnavailable",
+   "text": "Your chat history and settings will not be available",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.launchWorkspace",
+   "text": "Launch a workspace",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.logIn",
+   "text": "Log in",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.logInWithSso",
+   "text": "Log in with SSO",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.logOut",
+   "text": "Log out",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.manageSubscription",
+   "text": "Manage subscription",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.noSsoSuggestion",
+   "text": "Logging in without SSO may fix these issues",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.openWorkspace",
+   "text": "Open",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.otherWorkspaces",
+   "text": "You will still be able to use ChatGPT with the other workspaces associated with this email address",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.outstandingPayment",
+   "text": "Resolve the outstanding payment to reactivate your workspace",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.personalAccount",
+   "text": "Personal account",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.personalAccountFallback",
+   "text": "Personal account",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.pickerUnavailable",
+   "text": "Unavailable with this sign-in",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.purchaseSubscription",
+   "text": "Purchase a new subscription to reactivate your workspace",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.purchaseSubscriptionButton",
+   "text": "Purchase subscription",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.renewalPayment",
+   "text": "Payment failed when we tried to renew your subscription. Resolve the outstanding payment to reactivate your workspace.",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.retrySignIn",
+   "text": "Try again",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.seatIncreasePayment",
+   "text": "{additionalPaidSeats, plural, one {<b># seat</b> was} other {<b># seats</b> were}} recently added to your organization, and payment failed when we tried to charge you. Resolve the outstanding payment to reactivate your workspace.",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.selectWorkspace",
+   "text": "Select a workspace to continue",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.signInError",
+   "text": "We couldn\\u2019t sign you in. Please try again.",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.signInErrorTitle",
+   "text": "Oops!",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.signInToAnotherWorkspace",
+   "text": "Sign in to another workspace",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.ssoSuggestion",
+   "text": "Logging in with SSO may fix these issues",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.switchError",
+   "text": "We couldn\\u2019t switch workspaces. Please try again.",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.title",
+   "text": "Your workspace has been deactivated",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.unavailableTitle",
+   "text": "Workspace unavailable",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.unnamedWorkspace",
+   "text": "Unnamed workspace",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  },
+  {
+   "id": "workspaceRecovery.workspaceCount",
+   "text": "{email} has access to {count, plural, one {# workspace} other {# workspaces}}",
+   "description": null,
+   "files": [
+    "252537.db57a83787.js"
+   ],
+   "file_count": 1
+  }
+ ],
+ "imports": [],
+ "hot_props": [
+  {
+   "name": "children",
+   "count": 848
+  },
+  {
+   "name": "id",
+   "count": 688
+  },
+  {
+   "name": "className",
+   "count": 644
+  },
+  {
+   "name": "defaultMessage",
+   "count": 586
+  },
+  {
+   "name": "y",
+   "count": 184
+  },
+  {
+   "name": "x",
+   "count": 182
+  },
+  {
+   "name": "width",
+   "count": 106
+  },
+  {
+   "name": "null",
+   "count": 93
+  },
+  {
+   "name": "height",
+   "count": 89
+  },
+  {
+   "name": "fill",
+   "count": 87
+  },
+  {
+   "name": "color",
+   "count": 86
+  },
+  {
+   "name": "value",
+   "count": 82
+  },
+  {
+   "name": "role",
+   "count": 80
+  },
+  {
+   "name": "disabled",
+   "count": 80
+  },
+  {
+   "name": "style",
+   "count": 74
+  },
+  {
+   "name": "strokeWidth",
+   "count": 73
+  },
+  {
+   "name": "onClick",
+   "count": 68
+  },
+  {
+   "name": "type",
+   "count": 67
+  },
+  {
+   "name": "description",
+   "count": 67
+  },
+  {
+   "name": "ref",
+   "count": 67
+  },
+  {
+   "name": "action",
+   "count": 65
+  },
+  {
+   "name": "d",
+   "count": 64
+  },
+  {
+   "name": "size",
+   "count": 60
+  },
+  {
+   "name": "name",
+   "count": 53
+  },
+  {
+   "name": "signal",
+   "count": 53
+  },
+  {
+   "name": "stroke",
+   "count": 46
+  },
+  {
+   "name": "content",
+   "count": 45
+  },
+  {
+   "name": "path",
+   "count": 43
+  },
+  {
+   "name": "variant",
+   "count": 41
+  },
+  {
+   "name": "label",
+   "count": 34
+  },
+  {
+   "name": "cx",
+   "count": 34
+  },
+  {
+   "name": "cy",
+   "count": 34
+  },
+  {
+   "name": "values",
+   "count": 33
+  },
+  {
+   "name": "email",
+   "count": 33
+  },
+  {
+   "name": "data",
+   "count": 31
+  },
+  {
+   "name": "r",
+   "count": 31
+  },
+  {
+   "name": "to",
+   "count": 30
+  },
+  {
+   "name": "title",
+   "count": 30
+  },
+  {
+   "name": "status",
+   "count": 30
+  },
+  {
+   "name": "seatType",
+   "count": 29
+  },
+  {
+   "name": "kind",
+   "count": 29
+  },
+  {
+   "name": "get",
+   "count": 29
+  },
+  {
+   "name": "icon",
+   "count": 29
+  },
+  {
+   "name": "after",
+   "count": 29
+  },
+  {
+   "name": "from",
+   "count": 28
+  },
+  {
+   "name": "accountId",
+   "count": 27
+  },
+  {
+   "name": "viewBox",
+   "count": 25
+  },
+  {
+   "name": "enabled",
+   "count": 25
+  },
+  {
+   "name": "asset",
+   "count": 25
+  },
+  {
+   "name": "key",
+   "count": 23
+  },
+  {
+   "name": "opacity",
+   "count": 23
+  },
+  {
+   "name": "inert",
+   "count": 23
+  },
+  {
+   "name": "ariaLabel",
+   "count": 22
+  },
+  {
+   "name": "e",
+   "count": 22
+  },
+  {
+   "name": "count",
+   "count": 22
+  },
+  {
+   "name": "userId",
+   "count": 22
+  },
+  {
+   "name": "isEligible",
+   "count": 22
+  },
+  {
+   "name": "onChange",
+   "count": 21
+  },
+  {
+   "name": "open",
+   "count": 21
+  },
+  {
+   "name": "message",
+   "count": 21
+  },
+  {
+   "name": "controller",
+   "count": 21
+  },
+  {
+   "name": "badgeLabel",
+   "count": 21
+  },
+  {
+   "name": "actionLabel",
+   "count": 21
+  },
+  {
+   "name": "endTangent",
+   "count": 20
+  },
+  {
+   "name": "scope",
+   "count": 19
+  },
+  {
+   "name": "workspace",
+   "count": 19
+  },
+  {
+   "name": "frame",
+   "count": 18
+  },
+  {
+   "name": "tab",
+   "count": 18
+  },
+  {
+   "name": "surface",
+   "count": 17
+  },
+  {
+   "name": "importance",
+   "count": 16
+  },
+  {
+   "name": "t",
+   "count": 16
+  },
+  {
+   "name": "query",
+   "count": 16
+  },
+  {
+   "name": "radius",
+   "count": 16
+  },
+  {
+   "name": "target",
+   "count": 16
+  },
+  {
+   "name": "row",
+   "count": 16
+  },
+  {
+   "name": "loading",
+   "count": 15
+  },
+  {
+   "name": "parameters",
+   "count": 15
+  },
+  {
+   "name": "queryKey",
+   "count": 15
+  },
+  {
+   "name": "staleTime",
+   "count": 15
+  },
+  {
+   "name": "onSelect",
+   "count": 15
+  },
+  {
+   "name": "direction",
+   "count": 15
+  },
+  {
+   "name": "animate",
+   "count": 15
+  },
+  {
+   "name": "left",
+   "count": 14
+  },
+  {
+   "name": "top",
+   "count": 14
+  },
+  {
+   "name": "isActive",
+   "count": 14
+  },
+  {
+   "name": "actions",
+   "count": 13
+  },
+  {
+   "name": "onOpenChange",
+   "count": 13
+  },
+  {
+   "name": "rows",
+   "count": 13
+  },
+  {
+   "name": "a",
+   "count": 13
+  },
+  {
+   "name": "bounds",
+   "count": 13
+  },
+  {
+   "name": "duration",
+   "count": 13
+  },
+  {
+   "name": "right",
+   "count": 13
+  },
+  {
+   "name": "projectId",
+   "count": 13
+  },
+  {
+   "name": "state",
+   "count": 13
+  },
+  {
+   "name": "placement",
+   "count": 13
+  },
+  {
+   "name": "fillOpacity",
+   "count": 12
+  },
+  {
+   "name": "transform",
+   "count": 12
+  },
+  {
+   "name": "isLoading",
+   "count": 12
+  },
+  {
+   "name": "error",
+   "count": 12
+  },
+  {
+   "name": "strokeLinecap",
+   "count": 12
+  },
+  {
+   "name": "before",
+   "count": 12
+  },
+  {
+   "name": "projectName",
+   "count": 12
+  },
+  {
+   "name": "hostId",
+   "count": 12
+  },
+  {
+   "name": "isDragging",
+   "count": 12
+  },
+  {
+   "name": "default",
+   "count": 11
+  },
+  {
+   "name": "maxWidth",
+   "count": 11
+  },
+  {
+   "name": "tabIndex",
+   "count": 11
+  },
+  {
+   "name": "header",
+   "count": 11
+  },
+  {
+   "name": "onClose",
+   "count": 11
+  },
+  {
+   "name": "hover",
+   "count": 11
+  },
+  {
+   "name": "queryFn",
+   "count": 11
+  },
+  {
+   "name": "account_id",
+   "count": 11
+  },
+  {
+   "name": "source",
+   "count": 11
+  },
+  {
+   "name": "additionalHeaders",
+   "count": 11
+  },
+  {
+   "name": "bottom",
+   "count": 11
+  },
+  {
+   "name": "rx",
+   "count": 11
+  },
+  {
+   "name": "thumbnail",
+   "count": 11
+  },
+  {
+   "name": "element",
+   "count": 11
+  },
+  {
+   "name": "electron",
+   "count": 11
+  },
+  {
+   "name": "itemId",
+   "count": 11
+  },
+  {
+   "name": "p",
+   "count": 10
+  },
+  {
+   "name": "checked",
+   "count": 10
+  },
+  {
+   "name": "anchors",
+   "count": 10
+  },
+  {
+   "name": "active",
+   "count": 10
+  },
+  {
+   "name": "event",
+   "count": 10
+  },
+  {
+   "name": "align",
+   "count": 10
+  },
+  {
+   "name": "tabId",
+   "count": 10
+  },
+  {
+   "name": "options",
+   "count": 9
+  },
+  {
+   "name": "required",
+   "count": 9
+  },
+  {
+   "name": "standard",
+   "count": 9
+  },
+  {
+   "name": "premium",
+   "count": 9
+  },
+  {
+   "name": "hidden",
+   "count": 9
+  },
+  {
+   "name": "onSubmit",
+   "count": 9
+  },
+  {
+   "name": "side",
+   "count": 9
+  },
+  {
+   "name": "minimumSeats",
+   "count": 9
+  },
+  {
+   "name": "canvas",
+   "count": 9
+  },
+  {
+   "name": "inkBounds",
+   "count": 9
+  },
+  {
+   "name": "visualBounds",
+   "count": 9
+  },
+  {
+   "name": "paint",
+   "count": 9
+  },
+  {
+   "name": "optical",
+   "count": 9
+  },
+  {
+   "name": "shape",
+   "count": 9
+  },
+  {
+   "name": "center",
+   "count": 9
+  },
+  {
+   "name": "insets",
+   "count": 9
+  },
+  {
+   "name": "ink",
+   "count": 9
+  },
+  {
+   "name": "foreground",
+   "count": 9
+  },
+  {
+   "name": "capabilities",
+   "count": 9
+  },
+  {
+   "name": "body",
+   "count": 9
+  },
+  {
+   "name": "isPinned",
+   "count": 9
+  },
+  {
+   "name": "project",
+   "count": 9
+  },
+  {
+   "name": "lines",
+   "count": 9
+  },
+  {
+   "name": "leading",
+   "count": 9
+  },
+  {
+   "name": "expanded",
+   "count": 9
+  },
+  {
+   "name": "items",
+   "count": 9
+  },
+  {
+   "name": "isVisible",
+   "count": 9
+  },
+  {
+   "name": "destination",
+   "count": 9
+  },
+  {
+   "name": "transition",
+   "count": 9
+  },
+  {
+   "name": "threadIds",
+   "count": 9
+  },
+  {
+   "name": "text",
+   "count": 9
+  },
+  {
+   "name": "departmentId",
+   "count": 9
+  },
+  {
+   "name": "__scopeSwitch",
+   "count": 8
+  },
+  {
+   "name": "md",
+   "count": 8
+  },
+  {
+   "name": "invalid",
+   "count": 8
+  },
+  {
+   "name": "placeholder",
+   "count": 8
+  },
+  {
+   "name": "subscription",
+   "count": 8
+  },
+  {
+   "name": "l",
+   "count": 8
+  },
+  {
+   "name": "href",
+   "count": 8
+  },
+  {
+   "name": "selected",
+   "count": 8
+  },
+  {
+   "name": "availablePaidSeatCounts",
+   "count": 8
+  },
+  {
+   "name": "threadKeys",
+   "count": 8
+  },
+  {
+   "name": "onDoubleClick",
+   "count": 8
+  },
+  {
+   "name": "phase",
+   "count": 8
+  },
+  {
+   "name": "insetInlineStart",
+   "count": 8
+  },
+  {
+   "name": "actionId",
+   "count": 8
+  },
+  {
+   "name": "dropCue",
+   "count": 8
+  },
+  {
+   "name": "f",
+   "count": 8
+  },
+  {
+   "name": "min",
+   "count": 7
+  },
+  {
+   "name": "max",
+   "count": 7
+  },
+  {
+   "name": "step",
+   "count": 7
+  },
+  {
+   "name": "preventScroll",
+   "count": 7
+  },
+  {
+   "name": "container",
+   "count": 7
+  },
+  {
+   "name": "onKeyDown",
+   "count": 7
+  },
+  {
+   "name": "form",
+   "count": 7
+  },
+  {
+   "name": "workspaceId",
+   "count": 7
+  },
+  {
+   "name": "o",
+   "count": 7
+  },
+  {
+   "name": "retry",
+   "count": 7
+  },
+  {
+   "name": "seat_type",
+   "count": 7
+  },
+  {
+   "name": "quantity",
+   "count": 7
+  },
+  {
+   "name": "$type",
+   "count": 7
+  },
+  {
+   "name": "start",
+   "count": 7
+  },
+  {
+   "name": "pending",
+   "count": 7
+  },
+  {
+   "name": "fallback",
+   "count": 7
+  },
+  {
+   "name": "ry",
+   "count": 7
+  },
+  {
+   "name": "modifiedAt",
+   "count": 7
+  },
+  {
+   "name": "threadId",
+   "count": 7
+  },
+  {
+   "name": "navigation",
+   "count": 7
+  },
+  {
+   "name": "isContentFullWidth",
+   "count": 7
+  },
+  {
+   "name": "entries",
+   "count": 7
+  },
+  {
+   "name": "node",
+   "count": 7
+  },
+  {
+   "name": "initial",
+   "count": 7
+  },
+  {
+   "name": "prompt",
+   "count": 7
+  },
+  {
+   "name": "completed",
+   "count": 7
+  },
+  {
+   "name": "preserveAspectRatio",
+   "count": 6
+  },
+  {
+   "name": "F",
+   "count": 6
+  },
+  {
+   "name": "defaultChecked",
+   "count": 6
+  },
+  {
+   "name": "intl",
+   "count": 6
+  },
+  {
+   "name": "empty",
+   "count": 6
+  },
+  {
+   "name": "limit",
+   "count": 6
+  },
+  {
+   "name": "dir",
+   "count": 6
+  },
+  {
+   "name": "expectedIdentity",
+   "count": 6
+  },
+  {
+   "name": "maxSeats",
+   "count": 6
+  },
+  {
+   "name": "contentClassName",
+   "count": 6
+  },
+  {
+   "name": "owner",
+   "count": 6
+  },
+  {
+   "name": "nucleus",
+   "count": 6
+  },
+  {
+   "name": "ribosomes",
+   "count": 6
+  },
+  {
+   "name": "golgi",
+   "count": 6
+  },
+  {
+   "name": "mitochondria",
+   "count": 6
+  },
+  {
+   "name": "cytoplasm",
+   "count": 6
+  },
+  {
+   "name": "lysosome",
+   "count": 6
+  },
+  {
+   "name": "chloroplast",
+   "count": 6
+  },
+  {
+   "name": "rotate",
+   "count": 6
+  },
+  {
+   "name": "scale",
+   "count": 6
+  },
+  {
+   "name": "cancel",
+   "count": 6
+  },
+  {
+   "name": "projectCrudStatus",
+   "count": 6
+  },
+  {
+   "name": "entry",
+   "count": 6
+  },
+  {
+   "name": "conversationFilter",
+   "count": 6
+  },
+  {
+   "name": "searchForcedExpanded",
+   "count": 6
+  },
+  {
+   "name": "selectAfterClose",
+   "count": 6
+  },
+  {
+   "name": "shellHeaderControlsSpacer",
+   "count": 6
+  },
+  {
+   "name": "presentation",
+   "count": 6
+  },
+  {
+   "name": "contentPaneWidth",
+   "count": 6
+  },
+  {
+   "name": "hasTitlebarHeader",
+   "count": 6
+  },
+  {
+   "name": "desktopPlacement",
+   "count": 6
+  },
+  {
+   "name": "isAttached",
+   "count": 6
+  },
+  {
+   "name": "scrollTabsWithWheel",
+   "count": 6
+  },
+  {
+   "name": "mainContentWidth",
+   "count": 6
+  },
+  {
+   "name": "dark",
+   "count": 6
+  },
+  {
+   "name": "call_id",
+   "count": 6
+  },
+  {
+   "name": "beacon",
+   "count": 6
+  },
+  {
+   "name": "outcome",
+   "count": 6
+  },
+  {
+   "name": "elapsedStage",
+   "count": 5
+  },
+  {
+   "name": "oilType",
+   "count": 5
+  },
+  {
+   "name": "fillRule",
+   "count": 5
+  },
+  {
+   "name": "passive",
+   "count": 5
+  },
+  {
+   "name": "onCheckedChange",
+   "count": 5
+  },
+  {
+   "name": "control",
+   "count": 5
+  },
+  {
+   "name": "position",
+   "count": 5
+  },
+  {
+   "name": "P",
+   "count": 5
+  },
+  {
+   "name": "completionDomain",
+   "count": 5
+  },
+  {
+   "name": "mode",
+   "count": 5
+  },
+  {
+   "name": "suggestedCount",
+   "count": 5
+  }
+ ],
+ "literal_count": 3669,
+ "literals_file": ".work/261209/literals/misc.json"
+}

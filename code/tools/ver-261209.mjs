@@ -1,0 +1,16 @@
+import fs from "node:fs";
+export const INSTALL_ROOT = "C:/Program Files/WindowsApps/OpenAI.Codex_26.1209.2433.0_x64__2p2nqsd0c76g0";
+export const APP_ASAR = INSTALL_ROOT + "/app/resources/app.asar";
+export const WEBVIEW_ASAR = INSTALL_ROOT + "/app/resources/webview.asar";
+export const RUNTIME_ROOT = "C:/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1209-1414-0_26.1209.1414.0_x64__3k8sg7r9htsxt";
+export const APP_VERSION = "26.1209.21633";
+export const BUILD_NUMBER = "38623";
+export const MSIX_VERSION = "26.1209.2433.0";
+export const RUNTIME_VERSION = "26.1209.1414.0";
+export const INVENTORY = "inventories/inventory-261209.json";
+export const WORK = ".work/261209";
+export const OUT = "code/app-261209";
+export const PREV_VERSION = "26.1117.41037";
+export const PREV_OUT = "code/app-261117";
+export const PREV_INVENTORY = "inventories/inventory-261117.json";
+export const PREV_WORK = ".work/261117";

@@ -1,0 +1,566 @@
+{
+ "module": "settings",
+ "generated_at": "2026-12-14T03:07:23.734Z",
+ "archives": [
+  "app.asar",
+  "webview.asar"
+ ],
+ "app_version": "26.1209.21633",
+ "files": [
+  {
+   "archive_path": "webview/assets/async/905476.459162c504.js",
+   "archive": "webview.asar",
+   "file": "905476.459162c504.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 349883,
+   "formatted_bytes": 521142,
+   "formatter": "prettier",
+   "sha256_raw": "e4cbc0a5c0c4b43aac2685946e93e905d4f2587ee8f7cb50c49187ae27cd4a64",
+   "message_count": 1163,
+   "namespace_score": 493,
+   "namespaces": [
+    "settings.chatGpt:174",
+    "onboarding.health_department:145",
+    "settings.general:117",
+    "settings.agent:83"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/961101.d68d0658d6.js",
+   "archive": "webview.asar",
+   "file": "961101.d68d0658d6.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 192228,
+   "formatted_bytes": 370568,
+   "formatter": "prettier",
+   "sha256_raw": "e3c90c9036b71e5f3e646cf2055c2dcadcdaea97a3f50d8b1cf4460cd9ce0520",
+   "message_count": 281,
+   "namespace_score": 255,
+   "namespaces": [
+    "settings.remoteConnections:185",
+    "settings.remoteControlConnections:38",
+    "settings.chatGpt:32",
+    "codex.projectAppearance:9"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/186224.25b6f31ecb.js",
+   "archive": "webview.asar",
+   "file": "186224.25b6f31ecb.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 242243,
+   "formatted_bytes": 447357,
+   "formatter": "prettier",
+   "sha256_raw": "01e831a4b376e82ca6da1b3a51ad142a3ccf3492952c6c1d4f86d120d93c2955",
+   "message_count": 387,
+   "namespace_score": 253,
+   "namespaces": [
+    "settings.chatGpt:236",
+    "chatgpt.settings:31",
+    "settingsModal.accountPin:17",
+    "siwc.enterprise_funded_api_usage:15"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/526419.962d13c712.js",
+   "archive": "webview.asar",
+   "file": "526419.962d13c712.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 211636,
+   "formatted_bytes": 375810,
+   "formatter": "prettier",
+   "sha256_raw": "3655f645b49c7a4564d0e5a98c252e55908b683b7054c3bde7d919f50c12b3e2",
+   "message_count": 300,
+   "namespace_score": 247,
+   "namespaces": [
+    "settings.general:163",
+    "settings.appearance:44",
+    "settings.agent:22",
+    "composer.mode:10"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/681719.502b43e71a.js",
+   "archive": "webview.asar",
+   "file": "681719.502b43e71a.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 172732,
+   "formatted_bytes": 308402,
+   "formatter": "prettier",
+   "sha256_raw": "9196865fa45472532d689b65d2a6fee8c6a758a95850953d86a9f16917d35e71",
+   "message_count": 288,
+   "namespace_score": 214,
+   "namespaces": [
+    "settings.browserUse:207",
+    "browser.bookmarks:25",
+    "downloads.popover:17",
+    "downloads.status:12"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/775803.126f5c0e58.js",
+   "archive": "webview.asar",
+   "file": "775803.126f5c0e58.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 183827,
+   "formatted_bytes": 333442,
+   "formatter": "prettier",
+   "sha256_raw": "15294fe85eb7e5c0673b88c9fe08745131a39286ff6495497090796d3d020d55",
+   "message_count": 239,
+   "namespace_score": 190,
+   "namespaces": [
+    "settings.consumerBilling:67",
+    "settings.nav:53",
+    "settingsModal.transactionHistory:28",
+    "settings.invoiceExpensing:27"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/223933.9bf050ed1d.js",
+   "archive": "webview.asar",
+   "file": "223933.9bf050ed1d.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 82691,
+   "formatted_bytes": 169833,
+   "formatter": "prettier",
+   "sha256_raw": "188fcafa027378233030efd71ecce6917fac6ab5c69347d5e63f22f74a64c57c",
+   "message_count": 204,
+   "namespace_score": 185,
+   "namespaces": [
+    "settings.cloudEnvironments:113",
+    "settings.nav:53",
+    "settings.section:15",
+    "restricted.cloudComputer:5"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/567689.6e923c9519.js",
+   "archive": "webview.asar",
+   "file": "567689.6e923c9519.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 120124,
+   "formatted_bytes": 214959,
+   "formatter": "prettier",
+   "sha256_raw": "54c4fa8536852cb01c2b741ae4861798868dc9660a5b84ba86747d308ff23bfd",
+   "message_count": 164,
+   "namespace_score": 163,
+   "namespaces": [
+    "settings.codeReview:128",
+    "settings.codeNavigation:28",
+    "settings.usage:3",
+    "settings.git:3"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/709474.2f52f02195.js",
+   "archive": "webview.asar",
+   "file": "709474.2f52f02195.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 221787,
+   "formatted_bytes": 422860,
+   "formatter": "prettier",
+   "sha256_raw": "cd2d2d59c564cccda9e700d6c3f8306b3ab0c0b1125755b09da407bbf3f8ef10",
+   "message_count": 168,
+   "namespace_score": 160,
+   "namespaces": [
+    "settings.usage:160",
+    "codex.rateLimitResetModal:4",
+    "consumerUsage.legend:2",
+    "common.retry:1"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/555256.30f110fb99.js",
+   "archive": "webview.asar",
+   "file": "555256.30f110fb99.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 102935,
+   "formatted_bytes": 188148,
+   "formatter": "prettier",
+   "sha256_raw": "58dd7a4b03cdd59214ff0421e82026cb41fd14f851967a0211084a0f5034ecad",
+   "message_count": 163,
+   "namespace_score": 154,
+   "namespaces": [
+    "settings.computerUse:122",
+    "settings.browserUse:23",
+    "settings.pluginControls:7",
+    "plugins.browserExtension:4"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/22207.d94a4f1a8c.js",
+   "archive": "webview.asar",
+   "file": "22207.d94a4f1a8c.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 143832,
+   "formatted_bytes": 278168,
+   "formatter": "prettier",
+   "sha256_raw": "956b758aefc601abe2b4e4926d73e760438ec8930ef171d003b4a62fac1681d4",
+   "message_count": 218,
+   "namespace_score": 152,
+   "namespaces": [
+    "settings.usage:105",
+    "settings.computerUse:25",
+    "usageCenter.thread:22",
+    "consumerAnalyticsPreview.limitHistory:19"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/860002.34a8496164.js",
+   "archive": "webview.asar",
+   "file": "860002.34a8496164.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 119137,
+   "formatted_bytes": 209600,
+   "formatter": "prettier",
+   "sha256_raw": "e00d8fc02e233b9061422fe39a4da5fc64135835297deacae40911d4ea602c3e",
+   "message_count": 149,
+   "namespace_score": 147,
+   "namespaces": [
+    "settings.chronicle:146",
+    "electron.onboarding:1",
+    "codex.dialog:1",
+    "settings.overview:1"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/499448.4f883282ef.js",
+   "archive": "webview.asar",
+   "file": "499448.4f883282ef.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 312804,
+   "formatted_bytes": 569454,
+   "formatter": "prettier",
+   "sha256_raw": "7c412c108205e2950e45bed4ede7636b605c3f08180b06236147c04357b3a4c8",
+   "message_count": 251,
+   "namespace_score": 136,
+   "namespaces": [
+    "settings.nav:53",
+    "settings.voice:27",
+    "settings.chatGpt:25",
+    "settings.general:16"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/992291.dd03560a33.js",
+   "archive": "webview.asar",
+   "file": "992291.dd03560a33.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 79473,
+   "formatted_bytes": 139095,
+   "formatter": "prettier",
+   "sha256_raw": "ab977f6e6c3e15afbed24c59b0ce1c0406960607b90284a432a92f485786d128",
+   "message_count": 146,
+   "namespace_score": 133,
+   "namespaces": [
+    "settings.browserUse:65",
+    "settings.nav:53",
+    "settings.section:15",
+    "restricted.cloudComputer:5"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/409850.346c53ed95.js",
+   "archive": "webview.asar",
+   "file": "409850.346c53ed95.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 95208,
+   "formatted_bytes": 170744,
+   "formatter": "prettier",
+   "sha256_raw": "cc194e847db7ed669a457178f98bd3bb9afa91742795339e889b9ffe34e032d5",
+   "message_count": 156,
+   "namespace_score": 130,
+   "namespaces": [
+    "settings.voice:58",
+    "settings.general:48",
+    "settings.chatGpt:24",
+    "dictation.recovery:9"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/28554.68ddb5dc9a.js",
+   "archive": "webview.asar",
+   "file": "28554.68ddb5dc9a.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 99182,
+   "formatted_bytes": 180600,
+   "formatter": "prettier",
+   "sha256_raw": "181b6d662da029ca1f282d6fc0c89a1b3b866bbb573ff404dcbe48d1f08da332",
+   "message_count": 151,
+   "namespace_score": 130,
+   "namespaces": [
+    "settings.chatGpt:105",
+    "settings.ads:13",
+    "settings.dataControls:11",
+    "chatgpt.settings:9"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/313967.69238c07cb.js",
+   "archive": "webview.asar",
+   "file": "313967.69238c07cb.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 134929,
+   "formatted_bytes": 230364,
+   "formatter": "prettier",
+   "sha256_raw": "979627e9c7fb1421a23d3972b5c9e0dc2c6bab07a9d465c13ca6e2e98ae75dac",
+   "message_count": 247,
+   "namespace_score": 130,
+   "namespaces": [
+    "settings.nav:53",
+    "settings.chatGpt:49",
+    "teamDot.passwords:19",
+    "settings.section:15"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/744837.5111a2e357.js",
+   "archive": "webview.asar",
+   "file": "744837.5111a2e357.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 140393,
+   "formatted_bytes": 251105,
+   "formatter": "prettier",
+   "sha256_raw": "ed149928aaab9ae647415c46856cc5dd789f1792b09f5e9a71d97b9dc26f3dd7",
+   "message_count": 229,
+   "namespace_score": 127,
+   "namespaces": [
+    "settings.teams:127",
+    "teams.icons:100",
+    "teams.spaces:1",
+    "sharing.dotLabel:1"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/323384.4bf0868370.js",
+   "archive": "webview.asar",
+   "file": "323384.4bf0868370.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 60910,
+   "formatted_bytes": 106002,
+   "formatter": "prettier",
+   "sha256_raw": "36ce1a4a6a48ffb6e06f07b33010d8517a4143398241d4b25be58a2ce937b5e9",
+   "message_count": 144,
+   "namespace_score": 123,
+   "namespaces": [
+    "settings.general:56",
+    "settings.keyboardShortcuts:47",
+    "settings.agent:7",
+    "settings.toys:5"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/578167.c0467596bb.js",
+   "archive": "webview.asar",
+   "file": "578167.c0467596bb.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 127673,
+   "formatted_bytes": 234415,
+   "formatter": "prettier",
+   "sha256_raw": "28552191780269fd8924a04c8b4148ff89edf258df141d22ce44bed2bafd6459",
+   "message_count": 183,
+   "namespace_score": 122,
+   "namespaces": [
+    "settings.agent:103",
+    "settings.general:12",
+    "composer.mode:10",
+    "settings.configuration:7"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/944234.d2c49e39ce.js",
+   "archive": "webview.asar",
+   "file": "944234.d2c49e39ce.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 113296,
+   "formatted_bytes": 198966,
+   "formatter": "prettier",
+   "sha256_raw": "d9912bb6e0fbe12c4a59c2a8bebfc10117226fe0d63a719f006c92fa401af3bd",
+   "message_count": 160,
+   "namespace_score": 115,
+   "namespaces": [
+    "settings.nav:53",
+    "settings.codeReview:36",
+    "codeReview.setup:30",
+    "settings.section:15"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/103493.6be1443098.js",
+   "archive": "webview.asar",
+   "file": "103493.6be1443098.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 100718,
+   "formatted_bytes": 189192,
+   "formatter": "prettier",
+   "sha256_raw": "e2a0f4ef2ba57e481f9c2fac977bd28d629956d421dd07e65c685915b6b4c0a5",
+   "message_count": 107,
+   "namespace_score": 105,
+   "namespaces": [
+    "settings.import:85",
+    "settings.agent:20",
+    "common.close:1",
+    "externalAgentImport.review:1"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/754281.d4807a5f33.js",
+   "archive": "webview.asar",
+   "file": "754281.d4807a5f33.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 70697,
+   "formatted_bytes": 141576,
+   "formatter": "prettier",
+   "sha256_raw": "588217b075a95c9216be79d6340649cb40fbd439b107ea2622f5b604a17a816a",
+   "message_count": 107,
+   "namespace_score": 98,
+   "namespaces": [
+    "settings.localEnvironments:93",
+    "settings.unsavedChanges:4",
+    "toolbarBreadcrumb.label:1",
+    "localEnvironment.needsAttention:1"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/436644.6e3dde1a41.js",
+   "archive": "webview.asar",
+   "file": "436644.6e3dde1a41.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 361371,
+   "formatted_bytes": 683538,
+   "formatter": "prettier",
+   "sha256_raw": "80ff616f40b98912283f09d926de899d7c37f4bfbf4f894242f955b4b364da83",
+   "message_count": 313,
+   "namespace_score": 91,
+   "namespaces": [
+    "settings.localEnvironments:69",
+    "codex.localConversation:67",
+    "usageCenter.thread:22",
+    "restricted.environmentSetup:16"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/257497.50e4f71fe6.js",
+   "archive": "webview.asar",
+   "file": "257497.50e4f71fe6.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 147512,
+   "formatted_bytes": 290797,
+   "formatter": "prettier",
+   "sha256_raw": "03b18b41f0a2b6150af18971822a566650ae9ab4fa28345428a5f7fe19203ca9",
+   "message_count": 198,
+   "namespace_score": 87,
+   "namespaces": [
+    "skills.appsPage:63",
+    "settings.mcp:55",
+    "settings.browserUse:17",
+    "settings.chronicle:15"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/55485.734f18bb51.js",
+   "archive": "webview.asar",
+   "file": "55485.734f18bb51.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 138656,
+   "formatted_bytes": 258042,
+   "formatter": "prettier",
+   "sha256_raw": "c0dfd0138c8eae842174cafceb151b34155d17c4c25061ebf307c3f91f234ff1",
+   "message_count": 179,
+   "namespace_score": 79,
+   "namespaces": [
+    "appgenSettings.customDomains:38",
+    "appgenSettings.accessRequest:14",
+    "appgenSettings.general:11",
+    "appgenSettings.unpublish:8"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/862354.66c11db6b7.js",
+   "archive": "webview.asar",
+   "file": "862354.66c11db6b7.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 104470,
+   "formatted_bytes": 187929,
+   "formatter": "prettier",
+   "sha256_raw": "d420fb1b3ba8149e84e12f5296735b7eddd528f88a0e496272b5c473a374594d",
+   "message_count": 151,
+   "namespace_score": 77,
+   "namespaces": [
+    "settings.chatGpt:68",
+    "chatgpt.settings:57",
+    "settings.account:7",
+    "chatgpt.moderation:3"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/65289.3db415a62f.js",
+   "archive": "webview.asar",
+   "file": "65289.3db415a62f.js",
+   "selected_by": "namespace-score",
+   "raw_bytes": 72347,
+   "formatted_bytes": 128893,
+   "formatter": "prettier",
+   "sha256_raw": "9314c3e00b652b2bb794b06be9c565308d5710abf31ad9efc57257ec7790bf34",
+   "message_count": 82,
+   "namespace_score": 76,
+   "namespaces": [
+    "settings.chatGpt:76",
+    "accountSecurity.card:5",
+    "codex.ui:1"
+   ]
+  },
+  {
+   "archive_path": "webview/assets/async/897228.23e5da3446.js",
+   "archive": "webview.asar",
+   "file": "897228.23e5da3446.js",
+   "selected_by": "settings-descriptors",
+   "raw_bytes": 2487679,
+   "formatted_bytes": 3297401,
+   "formatter": "light",
+   "sha256_raw": "1454e830dc8069d4e7beadf253754dfc2cf859162638f5ac7050a6076ea26e66",
+   "message_count": 0,
+   "namespace_score": 0,
+   "namespaces": []
+  },
+  {
+   "archive_path": "webview/assets/async/925098.35be929f0b.js",
+   "archive": "webview.asar",
+   "file": "925098.35be929f0b.js",
+   "selected_by": "settings-loader",
+   "raw_bytes": 1850691,
+   "formatted_bytes": 2575276,
+   "formatter": "light",
+   "sha256_raw": "35e78febd531301ab1f7a49da7d661b8733401898a13265eb31a1c2863da1742",
+   "message_count": 0,
+   "namespace_score": 0,
+   "namespaces": []
+  },
+  {
+   "archive_path": "webview/assets/async/610328.76ea21ce4f.js",
+   "archive": "webview.asar",
+   "file": "610328.76ea21ce4f.js",
+   "selected_by": "settings-nav",
+   "raw_bytes": 95211,
+   "formatted_bytes": 162169,
+   "formatter": "prettier",
+   "sha256_raw": "049e106f21cb4eb10bbe2c658815e2fb05cf13b2f9bedc94a8e9e16933a5d749",
+   "message_count": 0,
+   "namespace_score": 0,
+   "namespaces": []
+  },
+  {
+   "archive_path": "webview/assets/async/545487.b340e25ff0.js",
+   "archive": "webview.asar",
+   "file": "545487.b340e25ff0.js",
+   "selected_by": "settings-visibility",
+   "raw_bytes": 140188,
+   "formatted_bytes": 195592,
+   "formatter": "prettier",
+   "sha256_raw": "c1e5d70ac3dd81fc16d2e4521448f7b374536891f868d8fce15c5483952b1e76",
+   "message_count": 0,
+   "namespace_score": 0,
+   "namespaces": []
+  }
+ ]
+}
